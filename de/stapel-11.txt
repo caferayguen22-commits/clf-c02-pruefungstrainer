@@ -1,0 +1,910 @@
+@pe-21-1
+Ein Nutzer will schnell eine nicht relationale Datenbank auf AWS bereitstellen, ohne Hardware oder Datenbanksoftware zu verwalten. <br/> Welcher Service passt?
+=
+=
+=
+=
+@pe-21-2
+Ein Cloud Practitioner plant die Notfallwiederherstellung und will Daten zwischen mehreren geografischen Gebieten replizieren.<br/> Was erfüllt das?
+AWS-Regionen
+=
+Edge-Standorte
+AWS-Konten
+@pe-21-3
+Welche Funktionen und Vorteile bietet AWS Organizations? (Wähle zwei.)
+Konsolidierte Abrechnung umsetzen
+Die Steuerung (Governance) von AWS-Konten durchsetzen
+Den Einsatz von NoSQL-Datenbanken erleichtern
+Echtzeit-Kommunikation im Team einrichten
+Automatische Sicherheitsprüfungen bieten
+@pe-21-4
+Welches Werkzeug eignet sich am besten, um die Abrechnung bisher unabhängiger AWS-Konten zusammenzuführen?
+=
+Detaillierter Abrechnungsbericht
+Kostenzuordnungsbericht
+Consolidated Billing
+@pe-21-5
+Wozu dient der AWS TCO Calculator?
+Berichte mit Aufschlüsselung der Rechenkosten nach Dauer, Ressource oder Tags erhalten
+die Ersparnis gegenüber dem eigenen Rechenzentrum schätzen
+Abrechnungswarnungen aktivieren, um Ist- und Schätzkosten zu vergleichen
+die Monatsrechnung der genutzten Ressourcen schätzen
+! Der TCO Calculator ist eingestellt; heute nutzt man Migration Evaluator.
+@pe-21-6
+Wozu dient der AWS Total Cost of Ownership (TCO) Calculator?
+Berichte mit Aufschlüsselung der Rechenkosten nach Dauer, Ressource oder Tags erhalten
+die Ersparnis gegenüber dem eigenen Rechenzentrum schätzen
+die Monatsrechnung der genutzten Ressourcen schätzen
+Abrechnungswarnungen aktivieren, um Ist- und Schätzkosten zu vergleichen
+! Der TCO Calculator ist eingestellt; heute nutzt man Migration Evaluator.
+@pe-21-7
+Welcher Service bietet eine verwaltete, serverlose Apache-Spark-Umgebung für interaktive Datenanalysen?
+AWS Glue
+Amazon Redshift
+=
+Amazon Athena
+! Fragwürdig: Die interaktive serverlose Spark-Umgebung bietet auch bzw. vor allem Amazon Athena (Antwort D).
+@pe-21-8
+Was ist der NIEDRIGSTE Support-Plan mit Zugriff auf die AWS Support API?
+=
+=
+=
+=
+@pe-21-9
+Ein Unternehmen will einen Data Lake auf S3 bauen und Berechtigungen und Data Governance zentral verwalten. Welchen Service sollte es nutzen?
+=
+AWS Glue
+=
+Amazon Athena
+@pe-21-10
+Ein Unternehmen betreibt mehrere relationale Datenbanken auf EC2. Monatlich gibt es neue Sicherheitspatches des Herstellers. <br/> Wie spielt man sie am EFFIZIENTESTEN ein?
+Sich monatlich mit jeder Instance verbinden und die Patches einspielen.
+Automatisches Patchen in der RDS-Konsole aktivieren.
+In AWS Config eine Regel für den geforderten Patch-Stand anlegen.
+Mit AWS Systems Manager das Patchen nach Zeitplan automatisieren.
+@pe-21-11
+Ein Unternehmen hat Nutzer in Australien und Brasilien. Die Infrastruktur läuft in Sydney, die brasilianischen Nutzer haben hohe Latenz. <br/> Was sollte es tun?
+Zusätzliche EC2-Instances in Sydney starten
+AWS Direct Connect für die Nutzer in Brasilien einrichten
+Ressourcen in der Region Südamerika (São Paulo) bereitstellen.
+Mit AWS Transit Gateway die Nutzer schnell zur Anwendung leiten
+@pe-21-12
+Eine EC2-Instance läuft nur bei Bedarf, muss aber bis zum Ende des Vorgangs aktiv bleiben. <br/> Welche Kaufoption passt am besten?
+Spot-Instances
+On-Demand-Instances
+Dedicated Instances
+Reserved Instances
+@pe-21-13
+Welches AWS-Dashboard zeigt wichtige aktuelle Informationen zu laufenden Ereignissen und warnt vorab vor geplanten Aktivitäten?
+=
+=
+AWS-Trusted-Advisor-Dashboard
+Amazon-CloudWatch-Dashboard
+@pe-21-14
+Welcher Service bietet eine verwaltete Kubernetes-Steuerungsebene für Microservices über mehrere Availability Zones?
+=
+=
+=
+=
+@pe-21-15
+Was wirkt als virtuelle Firewall auf Ebene der EC2-Instance?
+Zugriffsschlüssel
+Security Groups
+Access Control Lists (ACL)
+Virtual Private Gateways
+@pe-21-16
+Wie verbindet man am effizientesten das eigene Rechenzentrum mit mehreren VPCs in verschiedenen Regionen?
+AWS Client VPN verwenden
+Ein AWS Transit Gateway verwenden
+AWS Direct Connect verwenden
+AWS VPN verwenden
+@pe-21-17
+Welcher Support-Plan bietet Architektur- und Betriebsprüfungen sowie 24/7 Zugang zu Senior Cloud Support Engineers per E-Mail, Chat und Telefon?
+=
+=
+=
+=
+@pe-21-18
+Womit schränkt man ein, welche Services, Ressourcen und API-Aktionen Benutzer und Rollen in Mitgliedskonten nutzen dürfen?
+=
+=
+=
+=
+@pe-21-19
+Wo findet ein Nutzer am besten Compliance-Informationen und Berichte zu AWS?
+=
+=
+=
+=
+@pe-21-20
+Welche S3-Speicherklasse ist für Daten mit geringeren Anforderungen an die Ausfallsicherheit, aber schnellem Zugriff gedacht, z. B. Zweitsicherungen?
+=
+=
+=
+=
+@pe-21-21
+Was ist eine Availability Zone in AWS?
+Ein Rechenzentrum mit nur einer Strom- und Netzanbindung
+Ein oder mehrere physische Rechenzentren
+Ein oder mehrere Edge-Standorte weltweit
+Ein völlig isolierter geografischer Ort
+@pe-21-22
+Welche AWS-Services kann man zur Automatisierung der Infrastruktur nutzen? (Wähle zwei.)
+=
+Amazon CloudFront
+=
+=
+=
+@pe-21-23
+Mit welchem Service kann man Kopien von Ressourcen in mehreren Regionen erstellen?
+=
+=
+=
+=
+@pe-21-24
+Ein Nutzer will Daten verschlüsseln, die AWS CloudTrail empfängt, speichert und verwaltet. <br/> Welcher Service kann das?
+=
+AWS Certificate Manager
+=
+=
+@pe-21-25
+Ein Entwickler will private Docker-Container-Images in AWS speichern, versionieren und bereitstellen. Welchen Service nutzt er?
+=
+=
+=
+=
+@pe-21-26
+Welcher Service bietet ein verwaltetes Repository für Softwarepakete wie npm, Maven und PyPI?
+=
+=
+AWS CodeBuild
+=
+@pe-21-27
+Welche sind AWS-Rechenservices? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-21-28
+Wie trennt ein Unternehmen die Kosten für Netzwerk, EC2, S3 und andere Services nach Abteilungen?
+Für jede Abteilung eine eigene VPC anlegen
+Für jede Abteilung ein eigenes AWS-Konto anlegen
+Jeder Ressource Abteilungs-Tags geben
+AWS Organizations nutzen
+@pe-21-29
+Was ist ein Vorteil der konsolidierten Abrechnung?
+Zentrales AWS IAM
+Bessere Kontosicherheit
+Mengenrabatte durch zusammengezählte Nutzung
+Zugang zum AWS Personal Health Dashboard
+@pe-21-30
+Mit welchem Service setzt man eigene Kosten- und Nutzungsgrenzen mit Warnung bei Überschreitung?
+=
+=
+=
+=
+@pe-21-31
+Welcher Service erkennt versehentliche Lecks von personenbezogenen Daten und Anmeldedaten?
+=
+=
+=
+=
+@pe-21-32
+Mit welchem Werkzeug überwacht man AWS-Service-Limits?
+=
+=
+=
+=
+@pe-21-33
+Ein Unternehmen verteilt seinen Workload auf AWS und eigene Server. <br/> Welche Art von Architektur ist das?
+Hybrid Cloud
+Virtual Private Cloud
+Private Cloud
+Virtual Private Network
+@pe-21-34
+Welche Best Practice für Sicherheit kann man mit AWS IAM umsetzen?
+AWS-Anmeldedaten auf EC2-Instances speichern
+Für jeden IAM-Benutzer Secret Keys erzeugen
+Allen Benutzern den Konsolenzugriff sperren
+Rechte nur denen geben, die die Aufgabe ausführen müssen
+@pe-21-35
+Mit welchem Service betreibt man Windows-File-Server in der Cloud mit SMB und Active Directory?
+=
+=
+=
+=
+@pe-21-36
+Womit skaliert man die Verbindungen zwischen Tausenden VPCs einfach?
+=
+=
+=
+=
+@pe-21-37
+Ein Unternehmen braucht Schutz vor großen DDoS-Angriffen auf seine Website und Hilfe durch AWS-Experten. <br/> Welcher verwaltete Service passt?
+=
+=
+=
+=
+@pe-21-38
+Eine Anwendung hat flexible Start- und Endzeiten. <br/> Welches EC2-Preismodell ist am KOSTENGÜNSTIGSTEN?
+=
+=
+=
+=
+@pe-21-39
+Welcher Service bietet ein paralleles Hochleistungs-Dateisystem für Machine Learning, HPC und Finanzmodelle?
+=
+=
+=
+=
+@pe-21-40
+Was ist im Modell der geteilten Verantwortung Aufgabe des Kunden?
+Physische und Umgebungssicherheit
+Physische Netzwerkgeräte einschließlich Firewalls
+Ausmustern von Speichergeräten
+Sicherheit der Daten bei der Übertragung
+Authentifizierung der Datenintegrität
+! Fragwürdig: Die Quelle nennt nur D; auch E (Datenintegrität) ist Kundenaufgabe.
+@pe-21-41
+Welcher AWS-Container-Service hilft, die Cluster-Verwaltung zu installieren, zu betreiben und zu skalieren?
+=
+=
+=
+=
+@pe-21-42
+Womit schreibt eine Anwendung auf EC2 sicher in einen S3-Bucket, ohne langlebige Anmeldedaten?
+=
+=
+AWS-IAM-Rolle
+Access Key eines IAM-Benutzers
+@pe-21-43
+Ein Unternehmen mit Developer Support kann sich nicht mit seiner RDS-Datenbank verbinden. <br/> Wen sollte der Entwickler kontaktieren?
+=
+AWS Technical Account Manager
+AWS-Beratungspartner
+AWS Support per Supportfall
+@pe-21-44
+Wozu dient ein Internet Gateway in einer VPC?
+Um eine VPN-Verbindung zur VPC aufzubauen
+Um Internetverkehr auf EC2-Instances zu verteilen
+Um die Bandbreite des Internetverkehrs zu begrenzen
+Um die Kommunikation zwischen VPC und Internet zu ermöglichen
+@pe-21-45
+Der Endpunkt einer Datenbank soll nach dem Ausfall einer Availability Zone gleich bleiben, ohne manuelles Eingreifen. <br/> Wie geht das?
+Einen Network Load Balancer vor mehrere CloudFront-Ursprünge setzen.
+Mehrere Route-53-Routen zu einem Standby auf AWS Storage Gateway nutzen.
+Mehrere Application Load Balancer und die Datenbank mit Elastic Beanstalk bereitstellen.
+Amazon RDS Multi-AZ mit automatischem Failover auf den Standby einrichten.
+@pe-21-46
+Welcher verwaltete Service verteilt Verkehr auf eine oder mehrere EC2-Instances?
+=
+=
+=
+=
+@pe-21-47
+Wozu gibt AWS Trusted Advisor Empfehlungen? (Wähle zwei.)
+Kostenoptimierung
+Serverlose Architektur
+Skalierbarkeit
+Leistung
+Prüfungen (Auditing)
+@pe-21-48
+Welche Aufgaben gehen nur mit den Anmeldedaten des Root-Benutzers? (Wähle zwei.)
+Eine Rolle an eine EC2-Instance hängen
+Ein AWS-Konto schließen
+Eine neue IAM-Richtlinie erstellen
+AWS-Support-Plan ändern
+Access Keys für IAM-Benutzer erzeugen
+@pe-21-49
+Was bedeutet Fehlertoleranz?
+wie gut und schnell verlorene Daten wiederhergestellt werden
+die eingebaute Redundanz der Komponenten einer Anwendung
+wie sicher die Anwendung ist
+die Fähigkeit, ohne Designänderung zu wachsen
+@pe-22-1
+Ein Unternehmen braucht getrennte Rechnungen für Entwicklung, Test und Produktion. <br/> Wie geht das?
+Mehrere AWS-Konten nutzen
+Ressourcen-Tags nutzen
+Cost Explorer nutzen
+Mehrere VPCs nutzen
+@pe-22-2
+Welcher Service kann beim Bereitstellen von Anwendungen genutzt werden?
+AWS DataSync
+=
+=
+=
+@pe-22-3
+Wie senkt man die Kosten laufender EC2-Instances?
+Spot-Instances für zustandslose, flexible Workloads
+Speicheroptimierte Instances für rechenintensive Workloads
+On-Demand-Instances für teure Dauer-Workloads
+Reserved Instances für Dauer-Workloads
+Ausgabenlimits mit AWS Budgets
+! Fragwürdig: Die Quelle nennt nur A; auch D senkt die Kosten.
+@pe-22-4
+Ein Online-Shop verarbeitet Kreditkartendaten und braucht AWS-Compliance-Berichte und Vereinbarungen. <br/> Welcher Service liefert sie jederzeit?
+=
+=
+=
+=
+@pe-22-5
+Womit steuert man Anwendungsverkehr über mehrere Regionen?
+=
+=
+=
+=
+@pe-22-6
+Mit welchem Service verfolgt man unerlaubte API-Aufrufe?
+=
+=
+=
+=
+@pe-22-7
+Ein Nutzer will die Konfiguration aller Ressourcen regelmäßig prüfen, nicht konforme Konten erkennen und bei Änderungen benachrichtigt werden. <br/> Welcher Service passt?
+=
+=
+=
+=
+@pe-22-8
+Ein Unternehmen will ein Transit Gateway mit 10 Konten teilen, ohne es zu verdoppeln. Welcher Service ermöglicht das?
+=
+=
+=
+AWS Organizations
+@pe-22-9
+Geschäftskritische Daten liegen in S3 und sollen in eine andere Region gesichert werden. <br/> Wie geht das?
+Mit AWS Backup die Daten in eine andere Region sichern
+S3-Bucket-Snapshots erstellen und kopieren
+Daten mit CloudFront weltweit zwischenspeichern
+Regionsübergreifende S3-Replikation einrichten
+@pe-22-10
+Welcher Service warnt, wenn eigene Ausgabengrenzen überschritten werden?
+=
+=
+=
+=
+@pe-22-11
+Wie beantragt man laut Quelle Penetrationstests auf AWS?
+Das Formular für Penetrationstests ausfüllen
+Den AWS-Vertrieb kontaktieren
+Einen Supportfall eröffnen
+Den Technical Account Manager darum bitten
+! Veraltet: Für viele Services braucht es keine Genehmigung mehr, und das Formular gibt es nicht mehr.
+@pe-22-12
+Ein Nutzer will sensible Daten in S3 automatisch finden, einordnen und schützen. <br/> Welcher Service passt?
+=
+=
+=
+=
+@pe-22-13
+Was braucht man für eine Site-to-Site-VPN-Verbindung auf AWS? (Wähle zwei.)
+=
+=
+Virtual Private Gateway
+Customer Gateway
+=
+! Antworten C und D sind in der Quelle abgeschnitten.
+@pe-22-14
+Welche EC2-Option eignet sich für kurzfristige, schwankende Workloads ohne Unterbrechung?
+Reserved Instances
+Spot-Instances
+=
+On-Demand-Instances
+@pe-22-15
+Welches Architekturprinzip besagt, dass Systeme Abhängigkeiten verringern sollen?
+Einzelne Ausfallpunkte entfernen
+Lose Kopplung
+Skalierbarkeit
+Services statt Server
+@pe-22-16
+Womit bleibt man am BESTEN über AWS-Sicherheitsmeldungen informiert?
+=
+=
+=
+=
+@pe-22-17
+Welcher Service bietet dauerhaften Speicher für ein Dateisystem?
+=
+=
+=
+Instance Store von EC2
+@pe-22-18
+Womit verwalten AWS-Nutzer die Kostenzuordnung in der Abrechnung?
+Ressourcen taggen
+Eine zweite Zahlungsart hinzufügen
+Einschränken, wer Ressourcen erstellen darf
+Alles in einem einzigen Konto betreiben
+@pe-22-19
+Mit welchem Service lädt man jederzeit Sicherheits- und Compliance-Berichte zur AWS-Infrastruktur herunter?
+=
+=
+=
+=
+@pe-22-20
+Welcher der folgenden AWS-Services ist serverlos?
+=
+=
+=
+=
+=
+! Fragwürdig: Die Quelle nennt nur A; auch Amazon DynamoDB (D) ist serverlos.
+@pe-22-21
+Womit erweitert man das eigene Rechenzentrum ins AWS-Netz? (Wähle zwei.)
+=
+=
+=
+AWS Direct Connect
+=
+! Antwort D ist in der Quelle abgeschnitten.
+@pe-22-22
+Was muss erfüllt sein, damit ein Mitgliedskonto aus AWS Organizations gelöst werden kann?
+Haupt- und Mitgliedskonto müssen je einen Supportfall eröffnen.
+Das Mitgliedskonto muss die Anforderungen eines eigenständigen Kontos erfüllen.
+Das Konto muss SOC-konform sein.
+Das Hauptkonto muss das Konto entfernen.
+@pe-22-23
+Welcher AWS-Vorteil meint Anwendungen, die je nach Nachfrage hoch- und herunterskalieren?
+Elastizität
+Sicherheit
+Agilität
+Skalierbarkeit
+@pe-22-24
+Ein Prüfer braucht den AWS-SOC-2-Bericht. <br/> Über welchen Service bekommt man ihn?
+=
+=
+=
+=
+@pe-22-25
+Ein Workload soll hochverfügbar sein und auch den Ausfall einer ganzen Region überstehen. <br/> Welche Konfiguration erfüllt das?
+Zwei Availability Zones einer Region, Notfallstandort in einer Local Region.
+Zwei AWS-Regionen, Notfallstandort in einer dritten Region.
+Zwei Availability Zones einer Region, Notfallstandort in einer anderen Region.
+Zwei Availability Zones einer Region, Notfallstandort in weiteren Zonen derselben Region.
+@pe-22-26
+Welcher Service betreibt eine verwaltete PostgreSQL-Datenbank für Transaktionsverarbeitung (OLTP)?
+=
+=
+=
+=
+@pe-22-27
+Was hilft, Kosten nach Abteilungen zu erkennen? (Wähle zwei.)
+Tags an Ressourcen nutzen
+Mehrere AWS-Konten nutzen
+AWS Trusted Advisor nutzen
+Consolidated Billing nutzen
+Einen Account Manager nutzen
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-22-28
+Ein Benutzer soll vollen Zugriff auf einen S3-Bucket bekommen. <br/> Welches Element der Bucket-Richtlinie benennt, wer Zugriff braucht?
+Statement
+Resource
+Principal
+Action
+@pe-22-29
+Welcher Service ermöglicht wirksames Kostenmanagement für mehrere Konten?
+=
+=
+=
+=
+@pe-22-30
+Ein Unternehmen testet einen Monat lang eine neue Anwendung auf EC2. <br/> Welches Preismodell passt?
+Spot-Instances
+Reserved Instances
+On-Demand-Instances
+=
+@pe-22-31
+Welches AWS-Werkzeug sagt künftige Kosten automatisch voraus?
+=
+=
+=
+=
+@pe-22-32
+Welcher Service prüft laufend Container-Images in ECR und EC2-Instances auf bekannte Schwachstellen (CVEs) und Netzwerkerreichbarkeit?
+Amazon GuardDuty
+=
+=
+AWS WAF
+@pe-22-33
+Was ist im Modell der geteilten Verantwortung Aufgabe von AWS?
+Serverseitige Verschlüsselung für S3-Objekte aktivieren
+IAM-Sicherheitsrichtlinien anwenden
+Das Betriebssystem einer EC2-Instance patchen
+Updates des Hypervisors einspielen
+@pe-22-34
+„Betrieb als Code“ ist ein Entwurfsprinzip welcher Säule des Well-Architected Framework?
+Leistungseffizienz
+Zuverlässigkeit
+Sicherheit
+Betriebliche Exzellenz
+@pe-22-35
+Welcher Service bietet allen AWS-Kunden DDoS-Schutz ohne Aufpreis?
+=
+=
+=
+=
+@pe-22-36
+Was ist eine Eigenschaft von Convertible Reserved Instances?
+Man kann sie gegen Convertible RIs einer anderen Instance-Familie mit gleichem oder höherem Wert tauschen.
+Man kann sie gegen Convertible RIs in anderen Regionen tauschen.
+Man kann die Laufzeit durch automatisches Zusammenlegen verkürzen.
+Man kann sie im AWS Marketplace verkaufen und kaufen.
+@pe-22-37
+Mit welchem Service verwaltet man Firewall-Regeln zentral über mehrere Konten in AWS Organizations?
+=
+=
+=
+AWS Config
+@pe-22-38
+Eine Architektur nutzt EC2, Elastic Load Balancer und RDS. <br/> Wie schätzt man die Monatskosten am BESTEN?
+Die veröffentlichten Preise sammeln und selbst rechnen.
+Mit dem AWS Simple Monthly Calculator schätzen.
+Mit dem AWS TCO Calculator schätzen.
+Einen Supportfall mit der Architektur eröffnen.
+! Der Simple Monthly Calculator ist eingestellt; heute nutzt man den AWS Pricing Calculator.
+@pe-22-39
+Was sind Vorteile von Amazon RDS gegenüber Datenbanken auf EC2? (Wähle zwei.)
+Automatische Sicherungen
+Indizieren von Tabellen
+Schemaverwaltung
+ETL-Verwaltung (Extract, Transform, Load)
+Patchen der Software
+@pe-22-40
+Was bietet die Speicherklasse S3 Intelligent-Tiering?
+Automatische Einsparungen, indem Objekte je nach Zugriffsmuster zwischen Stufen verschoben werden
+Flexible Zahlung durch Reservieren von Speicher
+Sicheren, haltbaren, günstigsten Speicher für Archive
+Langzeitaufbewahrung durch Kopieren auf ein verschlüsseltes EBS-Volume
+@pe-22-41
+Ein Unternehmen will Daten aus vielen Quellen in einem Data Warehouse zusammenführen. <br/> Welcher Service passt?
+=
+=
+=
+=
+@pe-22-42
+Mit welchem Service verfolgt man Ressourcenänderungen und stellt Compliance her?
+=
+=
+=
+=
+@pe-22-43
+Eigene Ressourcen im Rechenzentrum sind schlecht ausgelastet. <br/> Welches Cloud-Konzept löst das am BESTEN?
+Hochverfügbarkeit
+Lose Kopplung
+Elastizität
+Sicherheit
+@pe-22-44
+Ein zustandsbehafteter Workload läuft die nächsten 3 Jahre auf EC2. <br/> Welches Preismodell ist am KOSTENGÜNSTIGSTEN?
+On-Demand-Instances
+Spot-Instances
+Reserved Instances
+Dedicated Instances
+@pe-22-45
+Eine EC2-Instance soll 7 Stunden ohne Unterbrechung laufen. <br/> Was ist am passendsten und günstigsten?
+Dedicated Host
+Reserved Instance
+On-Demand-Instance
+Spot-Instance
+@pe-22-46
+Was sind Vorteile von AWS Trusted Advisor? (Wähle zwei.)
+Schlecht ausgelastete Ressourcen erkennen und Kosten sparen
+Verpflichtendes Tagging durchsetzen
+Leistungsfähige Container-Orchestrierung bieten
+Die Sicherheit durch vorausschauende Überwachung der Umgebung verbessern
+Verschlüsselungsschlüssel erstellen und wechseln
+! Antwort D ist in der Quelle abgeschnitten.
+@pe-22-47
+Ein neu eingestellter Entwickler braucht AWS-Anmeldedaten. <br/> Welche Best Practices gelten? (Wähle zwei.)
+Die Passwortrichtlinie soll eine Mindestlänge verlangen.
+Eine Richtlinie, die das Ändern des Passworts verhindert.
+Nur Zugriff auf die für die Arbeit nötigen Ressourcen geben.
+Den Entwickler in die Administratorgruppe aufnehmen.
+Die Root-Anmeldedaten mit dem Entwickler teilen.
+@pe-22-48
+Mit welchem Service betreibt man ein Data Warehouse in der AWS Cloud?
+=
+=
+=
+=
+@pe-23-1
+Ein Nutzer migriert einen Workload in die AWS Cloud. <br/> Welche Kontrolle übernimmt danach AWS?
+Bestimmte Anwendungen patchen
+Kommunikation schützen und Zonensicherheit pflegen
+Das Gast-Betriebssystem patchen
+Physische und Umgebungskontrollen pflegen
+@pe-23-2
+Mit welchen Services kann man Anwendungen auf AWS bereitstellen? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-23-3
+Welcher Service bietet ein Contact Center in der Cloud nach Bedarf?
+=
+=
+=
+=
+@pe-23-4
+Mit welchem Werkzeug schätzen Kunden ohne AWS-Konto die Kosten fast aller AWS-Services?
+TCO Calculator
+=
+=
+=
+@pe-23-5
+Was muss an eine VPC angehängt werden, damit eingehender Internetzugriff möglich ist?
+VPN-Verbindung
+VPC Endpoint
+NAT Gateway
+Internet Gateway
+@pe-23-6
+Welches Preismodell spart am meisten bei einem Datenbankserver, der ein Jahr online sein muss?
+Reserved Instance ohne Vorauszahlung
+On-Demand-Instance
+Spot-Instance
+Reserved Instance mit teilweiser Vorauszahlung
+@pe-23-7
+Eine MySQL-Datenbank läuft auf einer einzelnen EC2-Instance und soll höher verfügbar werden. <br/> Was erfüllt das?
+EC2 Auto Recovery so einrichten, dass die Instance in eine andere Zone verschoben wird
+Einen Application Load Balancer davorschalten
+Zu Amazon RDS migrieren und Multi-AZ aktivieren
+Den Beendigungsschutz der Instance aktivieren
+@pe-23-8
+Ein Unternehmen will Anforderungen an die Passwortkomplexität für Konsolen-Nutzer durchsetzen. <br/> Wie geht das?
+Mit einem AWS-Security-Hub-Insight
+Mit einer Service Control Policy (SCP)
+Mit der IAM-Passwortrichtlinie des Kontos
+Mit einer IAM-Benutzerrichtlinie
+@pe-23-9
+Welcher Service sammelt Sicherheitsfunde aus GuardDuty, Inspector und Macie in einem priorisierten Dashboard?
+=
+AWS Config
+AWS CloudTrail
+=
+@pe-23-10
+Was ist nötig, um einen PCI-konformen Workload auf AWS zu betreiben?
+Einen PCI-fähigen Service nutzen und per Supportticket die Konformität der Anwendung aktivieren
+Einen beliebigen Service nutzen und per Supportticket PCI aktivieren
+Einen beliebigen Service nutzen und PCI-Kontrollen in der Anwendung umsetzen
+Einen PCI-fähigen (in scope) Service nutzen und die PCI-Kontrollen auf Anwendungsebene umsetzen
+@pe-23-11
+Eine Anwendung soll Nachrichten zwischen Komponenten senden, speichern und empfangen und in FIFO-Reihenfolge verarbeiten. <br/> Welchen Service nutzt man?
+=
+=
+=
+=
+@pe-23-12
+AnyCompany hat Example Corp. gekauft und will eine gemeinsame Rechnung.  <br/> Was ermöglicht das?
+Vom Hauptkonto in AWS Organizations eine Einladung an Example Corp. senden.
+VPCs, EC2-Instances und Ressourcen von Example Corp. in das AnyCompany-Konto migrieren.
+Einen Supportfall zum Zusammenlegen der Rechnungen eröffnen.
+Example Corp. bittet Solutions Architect oder TAM, die Konten zu verknüpfen.
+@pe-23-13
+Womit erstellt man Warnungen, wenn tatsächliche oder erwartete Kosten einen Schwellenwert übersteigen?
+=
+=
+=
+=
+@pe-23-14
+Ein Nutzer mit wenig AWS-Wissen will schnell eine skalierbare Node.js-Anwendung bereitstellen. <br/> Welchen Service nimmt man?
+=
+=
+=
+=
+@pe-23-15
+Welche Trusted-Advisor-Prüfungen stehen allen AWS-Nutzern zur Verfügung?
+Alle Prüfungen
+Prüfungen zur Kostenoptimierung
+Prüfungen zur Fehlertoleranz
+Basisprüfungen (Core Checks)
+@pe-23-16
+Ein Webentwickler fürchtet einen DDoS-Angriff. <br/> Was hilft beim Schutz? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-23-17
+Welcher Service bietet einen verwalteten, serverlosen Event Bus zwischen AWS-Services und SaaS-Anwendungen?
+=
+=
+=
+=
+@pe-23-18
+Ein Mitarbeiter soll Zugriff auf RDS bekommen, aber nur über AWS CLI und SDKs. <br/> Welche Schritte erfüllen das nach dem Prinzip der geringsten Rechte? (Wähle zwei.)
+Eine IAM-Richtlinie für RDS erstellen und an den IAM-Benutzer hängen.
+Einen IAM-Benutzer nur mit Konsolenzugriff anlegen.
+Eine Richtlinie mit Administratorzugriff an den Benutzer hängen.
+Eine IAM-Rolle nur mit Konsolenzugriff anlegen.
+Einen IAM-Benutzer nur mit programmgesteuertem Zugriff anlegen.
+@pe-23-19
+Ein Unternehmen muss Konfigurationsänderungen aufzeichnen, bewerten und korrigieren. <br/> Welchen Service nutzt es?
+=
+=
+=
+=
+@pe-23-20
+Was sind Vorteile, EC2-Instances in mehreren Availability Zones zu betreiben? (Wähle zwei.)
+Einen einzelnen Ausfallpunkt vermeiden
+Die Betriebskosten senken
+Die Verfügbarkeit erhöhen
+Nutzer in anderen Regionen mit geringer Latenz bedienen
+Die Last der Anwendung erhöhen
+@pe-23-21
+Ein Workload läuft auf absehbare Zeit mit gleichbleibend vielen EC2-Instances. <br/> Was minimiert die Kosten und hält die Kapazität verfügbar?
+=
+=
+=
+=
+@pe-23-22
+Womit erkennt man geplante Änderungen an der AWS-Infrastruktur?
+Billing Dashboard
+=
+=
+=
+@pe-23-23
+Was ist bei Amazon RDS Aufgabe des Kunden?
+Sicherungen für zeitpunktgenaue Wiederherstellung ausführen
+Den Datenverkehr zur Datenbank mit Security Groups steuern
+Das Betriebssystem der Hardware patchen
+Ausgefallene DB-Instances ersetzen
+@pe-23-24
+Was ist bei AWS Lambda Aufgabe des Kunden?
+Verschlüsselung des Codes
+Konfiguration des Betriebssystems
+Verwaltung der Plattform
+Verwaltung der Anwendung
+@pe-23-25
+Ein Unternehmen will benachrichtigt werden, wenn Kosten oder Nutzung Grenzwerte überschreiten. <br/> Welcher Service passt?
+=
+=
+=
+=
+@pe-23-26
+Mit welchem Service hostet man eine NoSQL-Datenbank in der AWS Cloud?
+=
+=
+=
+=
+@pe-23-27
+Womit kauft man ungenutzte EC2-Kapazität oft stark vergünstigt?
+=
+=
+=
+=
+@pe-23-28
+Für welchen Service braucht man einen Internetanbieter und eine Colocation-Einrichtung?
+=
+=
+=
+=
+! Fragwürdig formuliert: Gemeint ist Direct Connect (Standort/Partner nötig, kein normaler Internetanschluss).
+@pe-23-29
+Welche Services bieten Rechenleistung? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-23-30
+Womit erkennt ein Cloud Practitioner Sicherheitslücken eines AWS-Kontos?
+=
+AWS Secrets Manager
+=
+=
+@pe-23-31
+Die Infrastruktur soll auch bei Umweltereignissen fehlertolerant sein. <br/> Worüber sollte man replizieren?
+Edge-Standorte
+Regionen
+Availability Zones
+Amazon Route 53
+@pe-23-32
+Womit verschickt man aus verteilten Anwendungen SMS und E-Mails?
+Amazon-CloudWatch-Warnungen
+=
+=
+=
+@pe-23-33
+Welche Entwurfsprinzipien erhöhen die Zuverlässigkeit? (Wähle zwei.)
+Monolithische Architektur nutzen
+Automatisch wiederherstellen
+Wiederherstellungsabläufe testen
+Ein Verbrauchsmodell einführen
+Die Gesamteffizienz messen
+@pe-23-34
+Welcher Service bietet serverlose, interaktive BI-Dashboards mit Bezahlung je Sitzung?
+=
+=
+=
+=
+@pe-23-35
+Ein Büro soll privat mit geringer Latenz mit AWS verbunden werden. <br/> Was wird empfohlen?
+AWS Direct Connect nutzen.
+Eine Verbindung per VPC Peering aufbauen.
+Über das öffentliche Internet verbinden
+Einen VPN-Tunnel aufbauen
+@pe-23-36
+Welcher Service bietet einen generativen KI-Assistenten für Firmenwissen und Entwickler-Workflows?
+=
+=
+=
+=
+@pe-23-37
+Mit welchem Service ruft man Compliance-Berichte nach Bedarf ab?
+=
+=
+=
+=
+@pe-23-38
+Wie stellt man eine Webanwendung hochverfügbar bereit?
+Auf einer EC2-Instance in einer Auto Scaling Group.
+Auf einer rechenoptimierten Instance in nur einer Availability Zone.
+Mehrere Instances der Anwendung in mehreren Availability Zones.
+Mehrere Instances der Anwendung in einer Availability Zone.
+@pe-23-39
+Eine selbst verwaltete Oracle-Datenbank auf EC2 läuft gleichmäßig. <br/> Womit spart man über 3 Jahre am meisten?
+EC2 Dedicated Instances
+EC2 On-Demand-Instances
+EC2 Spot-Instances
+EC2 Reserved Instances
+@pe-23-40
+Ein Prüfer will eine Liste aller IAM-Benutzer mit Status der Anmeldedaten und Access Keys. <br/> Was ist am EINFACHSTEN?
+Dem Prüfer einen IAM-Benutzer mit Administratorrechten geben.
+Von jeder Benutzerseite ein Bildschirmfoto machen und übergeben.
+Den IAM Credential Report herunterladen und übergeben.
+Den Trusted-Advisor-Bericht herunterladen und übergeben.
+@pe-23-41
+Was sind Vorteile der konsolidierten Abrechnung? (Wähle zwei.)
+Eine Rechnung für mehrere Konten
+Ratenzahlung
+Eine kleine Zusatzgebühr
+Mengenrabatte
+Eigene Kosten- und Nutzungsbudgets anlegen
+@pe-23-42
+Ein Unternehmen erwartet kurzzeitig viel Verkehr, darf nicht unterbrochen werden und will günstig und flexibel bleiben. <br/> Welcher EC2-Typ passt?
+=
+On-Demand-Instances
+Spot-Instances
+Reserved Instances
+@pe-23-43
+Ein Unternehmen will Konfigurationsänderungen aus Compliance-Gründen verfolgen. <br/> Welche Funktion passt?
+=
+=
+=
+=
+@pe-23-44
+Eine Anwendung soll Bilder und Videos weltweit mit geringer Latenz liefern. <br/> Was ist kostengünstig?
+Ein VPN über mehrere Regionen aufbauen.
+Die Inhalte über AWS PrivateLink liefern.
+Die Inhalte über Amazon CloudFront liefern.
+Die Inhalte in S3 speichern und regionsübergreifend replizieren.
+@pe-23-45
+Die IAM-Best-Practice für geringste Rechte ist:
+eine IAM-Richtlinie nur den Benutzern geben, die sie brauchen.
+eine Richtlinie an eine Gruppe hängen und die Gruppe klein halten.
+jedem Benutzer mit anderen Rechten mehrere Passwörter geben.
+MFA für alle IAM-Benutzer verlangen.
+@pe-23-46
+Die IAM-Best-Practice für geringste Rechte ist?
+eine Richtlinie an eine Gruppe hängen und die Gruppe klein halten.
+MFA für alle IAM-Benutzer verlangen.
+jedem Benutzer mit anderen Rechten mehrere Passwörter geben.
+eine IAM-Richtlinie nur den Benutzern geben, die sie brauchen.
+@pe-23-47
+Welcher Cloud-Vorteil zeigt sich, wenn AWS durch große Einkaufsmengen niedrigere variable Kosten bietet?
+Pay-as-you-go-Preise
+Hochverfügbarkeit
+Weltweite Reichweite
+Größenvorteile (Economies of Scale)
+@pe-23-48
+Wie hilft AWS, Ausgaben bei unvorhersehbar wechselnder Nutzung zu kontrollieren?
+Die Anwendung kann automatisch je nach Bedarf hoch- und herunterskalieren
+CloudWatch sagt automatisch voraus, was gebraucht wird.
+AWS erstattet die Differenz beim Wechsel auf größere Server.
+Spot-Instances werden automatisch genutzt, wenn sie günstiger sind.
+@pe-23-49
+Womit verhindert man SQL-Injection-Angriffe?
+Security Groups
+=
+Network ACLs
+IAM-Richtlinie

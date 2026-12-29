@@ -1,0 +1,622 @@
+@pe-13-1
+Welcher vollständig verwaltete Service stellt Foundation-Modelle führender KI-Firmen und von Amazon über eine einzige API bereit, um generative KI-Anwendungen zu bauen?
+=
+=
+=
+=
+@pe-13-2
+Ein Unternehmen will ein vortrainiertes Foundation-Modell per Retrieval-Augmented Generation (RAG) mit eigenen Daten anpassen, ohne GPU-Cluster zu verwalten. Welchen Service sollte es nutzen?
+=
+=
+=
+Amazon EMR.
+@pe-13-3
+Welcher Service bietet eine vollständig verwaltete Umgebung, um eigene Machine-Learning-Modelle in großem Maßstab zu bauen, zu trainieren und bereitzustellen?
+=
+=
+Amazon SageMaker
+=
+! Antwort C ist in der Quelle abgeschnitten („Amazon SageMaker“).
+@pe-13-4
+Mit welcher verwalteten Docker-Container-Registry kann man Container-Images einfach speichern, verwalten, teilen und bereitstellen?
+=
+Amazon Elastic Container Registry (Amazon ECR)
+=
+=
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-13-5
+Welche verwaltete NoSQL-Dokumentdatenbank ist mit MongoDB-Workloads kompatibel?
+=
+=
+=
+Amazon DynamoDB
+@pe-13-6
+Welcher verwaltete Service für Continuous Integration kompiliert Code, führt Tests aus und erzeugt fertige Softwarepakete?
+=
+=
+=
+=
+@pe-13-7
+Welcher KI-Service wandelt geschriebenen Text in natürlich klingende Sprache um?
+=
+=
+=
+=
+@pe-13-8
+Eine Podcast-Plattform will aus hochgeladenen Audiodateien automatisch durchsuchbare Texte erzeugen. Welcher AWS-Service passt?
+=
+=
+=
+=
+@pe-13-9
+Welcher kostenlose Dienst zur Migrationsplanung hilft, einen datenbasierten Business Case und eine TCO-Schätzung zu erstellen?
+=
+=
+=
+=
+@pe-13-10
+Welches Werkzeug wandelt vor der Migration Schemas kommerzieller Datenbanken (z. B. Oracle, SQL Server) für PostgreSQL oder MySQL um?
+=
+=
+=
+=
+@pe-13-11
+Welche Netzwerkfunktion bietet private Verbindungen zwischen VPCs, AWS-Services und eigenen Netzwerken ohne das öffentliche Internet?
+=
+=
+=
+=
+@pe-13-12
+Welcher Service baut einen verschlüsselten IPsec-Tunnel über das Internet zwischen dem eigenen Gateway und einer VPC auf?
+Dedizierte AWS-Direct-Connect-Verbindung
+=
+=
+=
+@pe-13-13
+Welcher Sicherheitsservice hilft mit Machine Learning und Graphentheorie, die Ursache von Sicherheitsfunden zu untersuchen und darzustellen?
+=
+Amazon GuardDuty
+Amazon Inspector
+Amazon Macie
+@pe-13-14
+Mit welchem Service teilt man AWS-Ressourcen (z. B. Transit Gateways, Subnetze) sicher über mehrere Konten?
+=
+=
+=
+AWS Organizations
+@pe-13-15
+Welcher Service bietet zentrales Single Sign-on (SSO) für mehrere AWS-Konten und Geschäftsanwendungen?
+=
+=
+AWS IAM Identity Center
+=
+! Antwort C ist in der Quelle abgeschnitten.
+@pe-13-16
+Welches Abrechnungswerkzeug liefert die vollständigste Aufschlüsselung aller Positionen direkt in einen S3-Bucket?
+=
+AWS Budgets
+AWS Pricing Calculator
+AWS Cost Explorer
+@pe-13-17
+Welcher serverlose Business-Intelligence-Service erstellt interaktive Dashboards aus AWS-Daten?
+=
+=
+=
+=
+@pe-13-18
+Welche Säule des Well-Architected Framework befasst sich mit dem Betreiben und Überwachen von Systemen und der laufenden Verbesserung von Prozessen?
+Zuverlässigkeit
+Betriebliche Exzellenz
+Nachhaltigkeit
+Leistungseffizienz
+! Antwort B ist in der Quelle abgeschnitten („Operational Excellence“).
+@pe-13-19
+Welche Säule betont den Schutz von Informationen, Systemen und Werten durch Risikobewertungen?
+Kostenoptimierung
+Betriebliche Exzellenz
+Sicherheit
+Zuverlässigkeit
+@pe-13-20
+Bei welcher Säule geht es darum, dass ein Workload seine Aufgabe korrekt und beständig erfüllt und sich von Ausfällen erholt?
+Nachhaltigkeit
+Leistungseffizienz
+Betriebliche Exzellenz
+Zuverlässigkeit
+@pe-13-21
+Welche Säule befasst sich mit der effizienten Nutzung von Rechenressourcen, auch wenn sich der Bedarf ändert?
+Zuverlässigkeit
+Leistungseffizienz
+Kostenoptimierung
+Betriebliche Exzellenz
+! Antwort B ist in der Quelle abgeschnitten („Performance Efficiency“).
+@pe-13-22
+Bei welcher Säule geht es darum, unnötige Kosten zu vermeiden und zu verstehen, wofür Geld ausgegeben wird?
+Sicherheit
+Kostenoptimierung
+Leistungseffizienz
+Nachhaltigkeit
+@pe-13-23
+Welche Säule befasst sich damit, die Umweltauswirkungen von Cloud-Workloads zu minimieren?
+Nachhaltigkeit
+Zuverlässigkeit
+Betriebliche Exzellenz
+Kostenoptimierung
+@pe-13-24
+Welches Entwurfsprinzip empfiehlt Infrastruktur als Code und häufige, kleine, umkehrbare Änderungen?
+Kostenoptimierung
+Sicherheit
+Nachhaltigkeit
+Betriebliche Exzellenz
+! Antwort D ist in der Quelle abgeschnitten („Operational Excellence“).
+@pe-13-25
+Welche Perspektive des AWS Cloud Adoption Framework (CAF) richtet Cloud-Investitionen auf Geschäftsergebnisse aus und misst den ROI?
+Plattform (Platform)
+Betrieb (Operations)
+Steuerung (Governance)
+Geschäft (Business)
+@pe-13-26
+Welche CAF-Perspektive sorgt dafür, dass Cloud-Vorhaben Compliance-, Risiko- und Prüfanforderungen erfüllen?
+Menschen (People)
+Geschäft (Business)
+Sicherheit (Security)
+Steuerung (Governance)
+! Antwort D ist in der Quelle abgeschnitten („Governance“).
+@pe-13-27
+Welche CAF-Perspektive hilft, eine skalierbare hybride Cloud-Plattform für Unternehmen aufzubauen?
+Plattform (Platform)
+Sicherheit (Security)
+Menschen (People)
+Betrieb (Operations)
+@pe-13-28
+Welche CAF-Perspektive befasst sich mit Kultur, Organisationsstruktur und dem Wandel der Belegschaft?
+Steuerung (Governance)
+Menschen (People)
+Geschäft (Business)
+Betrieb (Operations)
+@pe-13-29
+Welches der „7 Rs“ der Migration verschiebt eine Anwendung ohne Codeänderung in die Cloud (Lift-and-Shift)?
+Repurchase (Neukauf)
+Replatform (Plattform anpassen)
+Refactor (umbauen)
+Rehost (umziehen)
+@pe-13-30
+Welches der „7 Rs“ nimmt kleine Cloud-Optimierungen vor (z. B. Datenbank nach RDS), ohne die Kernarchitektur zu ändern?
+Replatform (Plattform anpassen)
+Refactor (umbauen)
+Rehost (umziehen)
+Retire (stilllegen)
+! Antwort A ist in der Quelle abgeschnitten („Replatform“).
+@pe-13-31
+Welches der „7 Rs“ entwirft die Architektur einer Anwendung neu, meist mit Cloud-nativen Funktionen wie Serverless?
+Refactor (umbauen)
+Relocate (verlagern)
+Retain (behalten)
+Rehost (umziehen)
+! Antwort A ist in der Quelle abgeschnitten („Refactor“).
+@pe-13-32
+Welches der „7 Rs“ bedeutet den Wechsel von einer klassischen Dauerlizenz zu einem SaaS-Produkt?
+Repurchase (Neukauf)
+Replatform (Plattform anpassen)
+Rehost (umziehen)
+Retire (stilllegen)
+! Antwort A ist in der Quelle abgeschnitten („Repurchase“).
+@pe-13-33
+Welches der „7 Rs“ verschiebt Workloads auf VMware Cloud on AWS, ohne Anwendungen umzuschreiben?
+Rehost (umziehen)
+Refactor (umbauen)
+Relocate (verlagern)
+Retain (behalten)
+! Antwort C ist in der Quelle abgeschnitten („Relocate“).
+@pe-13-34
+Welches der „7 Rs“ bedeutet, Anwendungen vorerst im eigenen Rechenzentrum zu behalten?
+Repurchase (Neukauf)
+Rehost (umziehen)
+Retire (stilllegen)
+Retain (behalten)
+@pe-13-35
+Welches der „7 Rs“ bedeutet, nicht mehr benötigte Anwendungen abzuschalten?
+Repurchase (Neukauf)
+Retire (stilllegen)
+Retain (behalten)
+Relocate (verlagern)
+@pe-13-36
+Was bedeutet in der Cloud-Ökonomie „Investitionsausgaben (CapEx) gegen variable Ausgaben (OpEx) tauschen“?
+Für alle Workloads Reserved Instances für 3 Jahre kaufen
+Nur für verbrauchte Rechenressourcen zahlen, statt vorab zu investieren
+Physische Server kaufen und über 5 Jahre abschreiben
+Unabhängig von der Nutzung eine feste Monatsgebühr zahlen
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-13-37
+Was bedeutet bei AWS „undifferentiated heavy lifting“ (schwere Arbeit ohne Wettbewerbsvorteil)?
+Eigene Geschäftslogik für die Anwendung schreiben
+Infrastrukturaufgaben wie Server in Racks einbauen
+Die CIDR-Blöcke der VPC entwerfen
+IAM-Richtlinien nach dem Prinzip der geringsten Rechte einrichten
+@pe-13-38
+Welches Bereitstellungsmodell verbindet eigene Infrastruktur mit Ressourcen der AWS Cloud?
+Community Cloud
+Hybrid Cloud
+Private Cloud
+Public Cloud
+@pe-13-39
+Mit welchem Service betreibt man Workloads im eigenen Rechenzentrum mit derselben AWS-Hardware und denselben APIs wie in der Cloud?
+=
+=
+=
+=
+@pe-13-40
+Welches AWS-Angebot bringt Rechen- und Speicherressourcen näher an Ballungszentren für Latenzen im einstelligen Millisekundenbereich?
+AWS-Regionen
+=
+Edge-Standorte
+AWS Local Zones
+! Antwort D ist in der Quelle abgeschnitten („AWS Local Zones“).
+@pe-13-41
+Welches Angebot bringt AWS-Rechen- und Speicherservices in die 5G-Netze von Telekom-Anbietern für extrem niedrige Latenz?
+=
+=
+=
+=
+@pe-13-42
+Warum sollte eine geschäftskritische Anwendung über mehrere Availability Zones bereitgestellt werden?
+Um Inhalte automatisch in mehrere Sprachen zu übersetzen
+Um die IAM-Anmeldung zu umgehen
+Für Hochverfügbarkeit und Fehlertoleranz, falls eine Zone ausfällt
+Um die S3-Speicherkosten um 50 % zu senken
+! Antwort C ist in der Quelle abgeschnitten.
+@pe-13-43
+Was ist bei der Regionswahl für personenbezogene Daten von EU-Bürgern am WICHTIGSTEN?
+Ob die Region Amazon Lumberyard unterstützt
+Vorgaben zu Datenstandort und Compliance
+Die Farbe der AWS Management Console
+Die Anzahl der Edge-Standorte in Südamerika
+@pe-13-44
+Welches Paar von AWS-Services wird oft genutzt, um Microservices asynchron zu entkoppeln?
+=
+=
+=
+Amazon SQS und Amazon SNS
+@pe-13-45
+Wer patcht im Modell der geteilten Verantwortung bei Amazon RDS das Host-Betriebssystem und den Hypervisor?
+Der Datenbankadministrator
+=
+Externe Prüfer
+Der Kunde
+@pe-13-46
+Welcher Service bietet jederzeit Zugriff auf Sicherheits- und Compliance-Berichte wie SOC 2, ISO 27001 und PCI DSS?
+=
+=
+=
+=
+@pe-13-47
+Welcher Service hilft, laufend automatisch Nachweise für Compliance-Audits zu sammeln?
+AWS Shield
+Amazon Inspector
+=
+AWS Artifact
+@pe-13-48
+Welcher Service bietet eine einheitliche Sicht auf wichtige Sicherheitswarnungen und den Compliance-Status mehrerer Konten?
+=
+=
+Amazon GuardDuty
+=
+@pe-13-49
+Welcher Service überwacht laufend CloudTrail, VPC Flow Logs und DNS-Protokolle mit Machine Learning auf bösartige Aktivitäten?
+=
+Amazon Macie
+Amazon Inspector
+AWS Shield
+@pe-13-50
+Welcher Service prüft laufend EC2-Instances, Container-Images in ECR und Lambda-Funktionen auf Softwareschwachstellen?
+AWS Config
+Amazon GuardDuty
+=
+=
+@pe-14-1
+Welcher Sicherheitsservice findet und schützt mit Machine Learning sensible Daten (z. B. personenbezogene) in Amazon S3?
+=
+=
+=
+=
+@pe-14-2
+Welcher Service schützt Webanwendungen vor Angriffen wie SQL-Injection und Cross-Site-Scripting (XSS)?
+=
+=
+=
+=
+@pe-14-3
+Welcher verwaltete DDoS-Schutz ist in der Stufe „Standard“ für alle AWS-Kunden kostenlos aktiv?
+=
+=
+=
+=
+@pe-14-4
+Was bietet AWS Shield Advanced zusätzlich zu Shield Standard?
+24/7-Zugang zum AWS Shield Response Team
+Kostenlose EC2 Reserved Instances
+Automatische Verschlüsselung von S3-Buckets
+Eingebaute Blockade von SQL-Injection
+! Antwort A ist in der Quelle abgeschnitten.
+@pe-14-5
+Womit verwaltet man WAF-Regeln, Shield-Advanced-Schutz und VPC Security Groups zentral über AWS Organizations?
+=
+=
+=
+AWS Config
+@pe-14-6
+Mit welchem Service erstellt und kontrolliert man Schlüssel zum Verschlüsseln von Daten in AWS-Services?
+=
+=
+=
+=
+@pe-14-7
+Welcher Service bietet eigene Hardware-Sicherheitsmodule (HSM) nur für einen Kunden, für strenge Vorgaben zur Schlüsselspeicherung?
+=
+=
+=
+=
+@pe-14-8
+Welcher Service speichert, rotiert und liefert sicher Datenbank-Anmeldedaten, API-Schlüssel und andere Secrets?
+=
+=
+=
+=
+@pe-14-9
+Welcher Service stellt SSL/TLS-Zertifikate für Services wie CloudFront und ALB bereit und verwaltet sie?
+AWS Artifact
+=
+=
+=
+@pe-14-10
+Was ist die empfohlene Best Practice für den Root-Benutzer des AWS-Kontos?
+Das Root-Passwort mit allen Entwicklern teilen
+MFA aktivieren und ihn möglichst nicht für den Alltag nutzen
+Den Root-Benutzer für alle CLI-Automatisierungen nutzen
+Dauerhafte Access Keys für den Root-Benutzer erstellen
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-14-11
+Welches IAM-Prinzip besagt, dass Benutzer und Anwendungen nur die für ihre Aufgabe nötigen Rechte bekommen?
+Geteilte Verantwortung
+Verteidigung in mehreren Schichten (Defense in Depth)
+Zero-Trust-Netzwerk
+Prinzip der geringsten Berechtigung
+! Antwort D ist in der Quelle abgeschnitten („Principle of least privilege“).
+@pe-14-12
+Was ist der Unterschied zwischen IAM-Benutzer und IAM-Rolle?
+Eine Rolle kann nur der Root-Benutzer verwenden
+Eine Rolle hat ein dauerhaftes Passwort und ein MFA-Gerät
+An einen Benutzer kann man keine Richtlinien hängen
+Eine Rolle liefert temporäre Anmeldedaten
+! Antwort D ist in der Quelle abgeschnitten.
+@pe-14-13
+Welcher Service zeichnet alle API-Aufrufe im Konto für Governance, Compliance und Prüfung auf?
+=
+=
+=
+=
+@pe-14-14
+Welcher Service überwacht und speichert laufend Ressourcen-Konfigurationen und bewertet sie nach Compliance-Regeln?
+=
+=
+=
+=
+@pe-14-15
+Mit welcher Funktion von AWS Organizations legt man Obergrenzen für die Rechte der Mitgliedskonten fest?
+Security Groups
+IAM-Rollen
+Ressourcenbasierte Richtlinien
+Service Control Policies (SCPs)
+! Antwort D ist in der Quelle abgeschnitten.
+@pe-14-16
+Wie unterscheiden sich Security Groups und Network ACLs (NACLs) in einer VPC?
+Security Groups sind zustandslos, NACLs zustandsbehaftet
+NACLs wirken auf Ebene der EC2-Instance
+Security Groups sind zustandsbehaftet und wirken auf Instance-Ebene; NACLs sind zustandslos und wirken auf Subnetz-Ebene
+Security Groups erlauben ausdrückliche Deny-Regeln, NACLs nur Allow-Regeln
+! Antwort C ist in der Quelle abgeschnitten.
+@pe-14-17
+Welcher Service bietet Registrierung, Anmeldung und Zugriffssteuerung für Web- und Mobile-Apps?
+=
+=
+=
+=
+@pe-14-18
+Mit welchem Service betreibt man ein verwaltetes Microsoft Active Directory in der AWS Cloud?
+=
+AWS Organizations
+=
+=
+@pe-14-19
+Was schützt S3-Objekte vor versehentlichem oder böswilligem Löschen, indem jede Version erhalten bleibt?
+=
+=
+S3-Versionierung
+=
+@pe-14-20
+Was bietet Amazon S3 Object Lock?
+Automatische Bildkomprimierung
+SQL-Abfragen in Echtzeit
+Regionsübergreifendes DNS-Routing
+Einmal schreiben, oft lesen (WORM, unveränderbar)
+@pe-14-21
+Welcher Service bietet eine verwaltete, zustandsbehaftete Netzwerk-Firewall am Rand der VPC?
+AWS WAF
+Amazon GuardDuty
+=
+AWS Shield
+@pe-14-22
+Welche zwei Maßnahmen verbessern die Sicherheit eines AWS-Kontos? (Wähle zwei.)
+Access Keys regelmäßig wechseln oder IAM-Rollen nutzen
+Allen Entwicklern AdministratorAccess geben
+CloudTrail deaktivieren, um Speicherkosten zu sparen
+Mehr-Faktor-Authentifizierung (MFA) für alle Benutzer aktivieren
+AWS Access Keys in öffentlichen GitHub-Repositories speichern
+@pe-14-23
+Mit welchem Rechenservice führt man Code ohne Server aus und zahlt nur die verbrauchte Rechenzeit?
+=
+=
+=
+=
+@pe-14-24
+Welche serverlose Rechen-Engine für Container funktioniert mit ECS und EKS, ohne EC2-Knoten zu verwalten?
+=
+=
+=
+=
+@pe-14-25
+Welcher Service ist für einfache, vorhersehbare Monatspreise für virtuelle Server, Datenbanken und Netzwerk gedacht?
+=
+=
+AWS Fargate
+=
+@pe-14-26
+Mit welchem Service führen Entwickler Hunderttausende Batch-Jobs aus, wobei Rechenressourcen dynamisch bereitgestellt werden?
+=
+=
+=
+=
+@pe-14-27
+Welcher Service stellt containerisierte Webanwendungen und APIs direkt aus Quellcode oder Image bereit, ganz ohne Infrastrukturverwaltung?
+=
+=
+=
+=
+@pe-14-28
+Welche EC2-Familie ist für hohe sequentielle Lese- und Schreibzugriffe auf sehr große Datenmengen im lokalen Speicher optimiert?
+Allzweck (General Purpose)
+Speicheroptimiert (Storage Optimized)
+Rechenoptimiert (Compute Optimized)
+Arbeitsspeicheroptimiert (Memory Optimized)
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-14-29
+Welche EC2-Familie eignet sich am besten für leistungsstarke Datenbanken, In-Memory-Caches und Echtzeit-Big-Data-Analysen?
+Burstable (kurzzeitige Spitzen)
+Arbeitsspeicheroptimiert (Memory Optimized)
+Rechenoptimiert (Compute Optimized)
+Allzweck (General Purpose)
+@pe-14-30
+Wo kann man AWS-Compliance- und Zertifizierungsberichte herunterladen?
+=
+=
+=
+=
+@pe-14-31
+Welche EC2-Familie ist ideal für CPU-intensive Aufgaben wie wissenschaftliche Modelle, Spieleserver und leistungsstarke Webserver?
+Beschleunigtes Computing (Accelerated Computing)
+Arbeitsspeicheroptimiert (Memory Optimized)
+Rechenoptimiert (Compute Optimized)
+Speicheroptimiert (Storage Optimized)
+@pe-14-32
+Welche EC2-Familie nutzt Hardwarebeschleuniger (GPUs/FPGAs) für Machine Learning und Grafik?
+Arbeitsspeicheroptimiert (Memory Optimized)
+Beschleunigtes Computing (Accelerated Computing)
+Speicheroptimiert (Storage Optimized)
+Allzweck (General Purpose)
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-14-33
+Was macht Amazon EC2 Auto Scaling?
+Fügt je nach Bedarf automatisch EC2-Instances hinzu oder entfernt sie
+Verschlüsselt EBS-Volumes
+Wandelt EC2-Instances automatisch in Lambda-Funktionen um
+Migriert eigene virtuelle Maschinen zu AWS
+! Antwort A ist in der Quelle abgeschnitten.
+@pe-14-34
+Welcher Load Balancer arbeitet auf Schicht 7 (HTTP/HTTPS) und unterstützt pfad- und hostbasiertes Routing?
+=
+=
+=
+=
+@pe-14-35
+Welcher Load Balancer arbeitet auf Schicht 4 (TCP/UDP) und schafft Millionen Anfragen pro Sekunde mit sehr niedriger Latenz?
+=
+=
+=
+=
+@pe-14-36
+Welche S3-Speicherklasse ist für häufig genutzte Daten mit Zugriff in Millisekunden und hoher Haltbarkeit gedacht?
+=
+=
+=
+=
+@pe-14-37
+Welche S3-Speicherklasse verschiebt Objekte automatisch zwischen Zugriffsstufen, wenn das Zugriffsmuster unbekannt ist?
+=
+=
+=
+=
+@pe-14-38
+Welche S3-Klasse ist am günstigsten für Archivdaten, die ein- bis zweimal im Jahr gebraucht werden und 12 Stunden Abrufzeit vertragen?
+=
+=
+S3 Glacier Deep Archive
+=
+! Antwort C ist in der Quelle abgeschnitten.
+@pe-14-39
+Welche S3-Klasse speichert selten genutzte Daten in nur einer Availability Zone, günstiger als S3 Standard-IA?
+=
+=
+=
+=
+@pe-14-40
+Welcher Service bietet dauerhafte Blockspeicher-Volumes für EC2-Instances?
+=
+=
+=
+=
+@pe-14-41
+Welcher Speicherservice bietet ein serverloses, elastisches NFS-Dateisystem für Tausende EC2-Instances in mehreren Zonen?
+=
+=
+Amazon Elastic File System (Amazon EFS)
+=
+! Antwort C ist in der Quelle abgeschnitten.
+@pe-14-42
+Was passiert mit Daten auf einem EC2 Instance Store, wenn die Instance gestoppt oder beendet wird?
+Sie bleiben, bis man sie löscht
+Sie wandern nach Amazon EFS
+Sie gehen verloren, weil der Instance Store flüchtig ist
+Sie werden automatisch nach S3 gesichert
+! Antwort C ist in der Quelle abgeschnitten.
+@pe-14-43
+Welches hybride Speicher-Gateway lässt Anwendungen im eigenen Rechenzentrum per NFS, SMB oder iSCSI auf Cloud-Speicher zugreifen?
+=
+=
+=
+=
+@pe-14-44
+Welcher Service automatisiert und beschleunigt das Online-Verschieben großer Datenmengen zwischen eigenem Speicher und AWS?
+=
+=
+=
+=
+@pe-14-45
+Mit welchem Service baut man serverlose Workflows, die mehrere AWS-Services als Zustandsautomaten koordinieren?
+=
+=
+=
+AWS CodePipeline
+@pe-14-46
+Was wird im Modell der geteilten Verantwortung vollständig von AWS übernommen?
+MFA durchsetzen
+Betriebssystemsoftware patchen
+Daten verschlüsseln
+Die physischen Anlagen der Rechenzentren prüfen
+@pe-14-47
+Welcher Service automatisiert und verwaltet Sicherungen zentral per Richtlinie über EBS, RDS, DynamoDB, EFS und FSx?
+=
+=
+=
+=
+@pe-14-48
+Welche S3-Funktion kopiert Objekte automatisch und asynchron in Buckets anderer Regionen?
+S3 Lifecycle
+Cross-Region Replication (CRR)
+S3-Versionierung
+=
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-14-49
+Welcher vollständig verwaltete relationale Datenbankservice unterstützt MySQL, PostgreSQL, MariaDB, Oracle und SQL Server?
+=
+=
+=
+=

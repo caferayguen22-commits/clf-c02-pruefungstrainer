@@ -1,0 +1,649 @@
+@pe-17-1
+Was ist die Kategorie „Always Free“ im AWS Free Tier?
+Angebote, die nur 30 Tage gelten
+Angebote nur für Kunden mit Enterprise Support
+Angebote, die nie ablaufen und allen AWS-Kunden offenstehen
+Angebote, die 12 Monate nach Kontoerstellung ablaufen
+! Antwort C ist in der Quelle abgeschnitten.
+@pe-17-2
+Welche Kosten gehören in den TCO-Vergleich zwischen AWS und eigenem Rechenzentrum?
+Sicherheit des Rechenzentrums
+Geschäftsanalyse
+Projektmanagement
+Betriebssystemverwaltung
+@pe-17-3
+Wofür ist AWS laut Modell der geteilten Verantwortung zuständig?
+Amazon VPC konfigurieren
+Anwendungscode verwalten
+Anwendungsverkehr pflegen
+Netzwerkinfrastruktur verwalten
+@pe-17-4
+Womit schätzt man die Kosten eines neuen Projekts auf AWS?
+=
+AWS Cost Explorer API
+=
+=
+! Der Simple Monthly Calculator ist eingestellt; heute nutzt man den AWS Pricing Calculator.
+@pe-17-5
+Welches Werkzeug erkennt Security Groups, die bestimmte Ports unbeschränkt für das Internet öffnen?
+=
+Amazon-EC2-Dashboard
+=
+=
+@pe-17-6
+Womit erzeugt man Warnungen anhand der geschätzten Monatsrechnung?
+=
+=
+Audit-Protokolle von AWS CloudTrail
+=
+@pe-17-7
+Mit welchem Service betreibt man Container serverlos, ohne Cluster, Load Balancer oder Skalierungsregeln zu verwalten?
+=
+=
+=
+Amazon EMR
+@pe-17-8
+Was ist Aufgabe von AWS?
+Gast-Betriebssysteme patchen
+Speichermedien am Lebensende physisch zerstören
+IAM-Benutzer und -Gruppen einrichten
+Sicherheitseinstellungen auf EC2-Instances konfigurieren
+@pe-17-9
+Was ist ein Vorteil von AWS?
+Man muss den Kapazitätsbedarf nicht raten.
+AWS übernimmt die Compliance.
+Daten sind automatisch sicher.
+AWS prüft die Nutzerdaten.
+@pe-17-10
+Welchen Service nutzt man mit einer statischen Website für geringere Latenz und hohe Übertragungsraten?
+=
+=
+=
+=
+@pe-17-11
+Welche Services verwalten und automatisieren die Bereitstellung von Anwendungen? (Wähle zwei.)
+=
+=
+=
+AWS CloudFormation
+AWS Elastic Beanstalk
+! Antwort E ist in der Quelle abgeschnitten.
+@pe-17-12
+Welcher Service bietet eine Cloud-Entwicklungsumgebung (IDE) im Browser zum Schreiben, Ausführen und Debuggen von Code?
+=
+=
+=
+=
+@pe-17-13
+Mit welchen Prinzipien entwirft man zuverlässige Anwendungen in der AWS Cloud? (Wähle zwei.)
+Änderungen über dokumentierte Prozesse steuern
+Mehrere Availability Zones nutzen
+Auf automatische Wiederherstellung nach Ausfällen auslegen
+Sicherungen ins eigene Rechenzentrum zurückspielen
+Mit mäßiger Last testen, um Zuverlässigkeit zu sichern
+@pe-17-14
+Was sollte ein Kunde tun, wenn er ein kompromittiertes AWS-Konto vermutet? (Wähle zwei.)
+Ressourcen in eine andere Region verschieben.
+CloudTrail-Ressourcen löschen.
+Den AWS Support kontaktieren.
+Passwörter und Access Keys wechseln.
+MFA-Token entfernen.
+@pe-17-15
+Was ist ein Beispiel für Hochverfügbarkeit in der AWS Cloud?
+Mit AWS-Regionen überall auf der Welt bereitstellen
+Jederzeit den technischen Support fragen können
+Jeden Service nach Bedarf bezahlen und nutzen können
+Die Anwendung bleibt erreichbar, auch wenn eine Ressource ausfällt
+@pe-17-16
+Welches Entwurfsprinzip empfiehlt, sich automatisch von Ausfällen zu erholen und Wiederherstellung zu testen?
+Zuverlässigkeit
+Kostenoptimierung
+Leistungseffizienz
+Betriebliche Exzellenz
+@pe-17-17
+Ein Unternehmen will die CPU-Auslastung seiner EC2-Ressourcen überwachen. <br/> Welchen Service sollte es nutzen?
+=
+=
+=
+=
+@pe-17-18
+Welcher Service bietet ein verwaltetes Blockchain-Netzwerk mit Hyperledger Fabric oder Ethereum?
+=
+=
+=
+Amazon Managed Blockchain
+! Antwort D ist in der Quelle abgeschnitten.
+@pe-17-19
+Welche Vorteile haben Reserved Instances? (Wähle zwei.)
+Kunden können auf neue Instance-Typen upgraden.
+Kunden können Kapazität in einer Availability Zone reservieren.
+Sie bieten Rabatt gegenüber On-Demand.
+Sie bieten zusätzliche Netzwerkfähigkeiten.
+Sie bieten Zugang zu zusätzlichen Instance-Typen.
+@pe-17-20
+Eine Finanzanwendung braucht eine verwaltete, serverlose Zeitreihen-Datenbank für IoT- und Betriebsmetriken. Welcher Service ist dafür gebaut?
+=
+=
+Amazon Redshift
+Amazon DynamoDB
+@pe-17-21
+Womit baut und trainiert man Machine-Learning-Modelle per SQL direkt in Amazon Redshift?
+=
+=
+=
+=
+@pe-17-22
+Ein Unternehmen will eine intelligente Unternehmenssuche über S3, SharePoint und Confluence. Welcher Service ist dafür gedacht?
+=
+=
+=
+=
+@pe-17-23
+Welche Services stellen Rechenressourcen bereit? (Wähle zwei.)
+=
+=
+Amazon Elastic Compute Cloud (EC2)
+=
+=
+! Antwort C ist in der Quelle abgeschnitten.
+@pe-17-24
+Mit welchem Service stellt man Infrastruktur als Code automatisiert bereit?
+AWS Data Pipeline
+=
+=
+=
+@pe-17-25
+Welcher Service bietet automatische Code-Reviews und Leistungsprofile, um teure Codezeilen zu finden?
+=
+=
+=
+=
+@pe-17-26
+Womit richtet man eine eigene Netzwerkverbindung vom internen Netz zu AWS ein?
+=
+=
+=
+=
+@pe-17-27
+Welche Services nutzen AWS-Edge-Standorte? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-17-28
+Welcher Service stellt die Netzwerkverbindung in einer Hybrid-Architektur mit der AWS Cloud her?
+=
+=
+=
+=
+@pe-17-29
+Womit vergleicht man die Kosten einer Webanwendung im klassischen Hosting mit AWS?
+=
+=
+=
+AWS Cost and Usage Report
+! Der TCO Calculator ist eingestellt; heute nutzt man Migration Evaluator.
+@pe-17-30
+Was bringt Software aus dem AWS Marketplace gegenüber selbst installierter Software auf EC2? (Wähle zwei.)
+Man kann Drittsoftware ohne Tests bereitstellen.
+Die Verschlüsselung verwaltet ein Drittanbieter.
+Upgrades auf neue Versionen werden unnötig.
+Man kann Anwendungen mit 1-Click starten.
+Man bezahlt Software je nach Lizenz stunden- oder monatsweise.
+@pe-17-31
+Welcher Service bietet einen verwalteten Apache-Kafka-Cluster für Echtzeit-Datenströme?
+=
+Amazon MSK (Managed Streaming for Apache Kafka)
+=
+=
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-17-32
+Welcher Service lädt Datenströme automatisch in Data Lakes, Datenspeicher und Analysedienste wie S3, Redshift und OpenSearch?
+AWS Glue
+=
+=
+=
+@pe-17-33
+Mit welchem Service prüft und überwacht man Änderungen an AWS-Ressourcen?
+=
+=
+=
+=
+@pe-17-34
+Ein Unternehmen will ein VPC-Subnetz mit einem anderen Konto derselben Organisation teilen, ohne die VPC zu verdoppeln. Welcher Service ermöglicht das?
+=
+AWS Resource Access Manager (RAM)
+=
+=
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-17-35
+Welcher verwaltete, hochverfügbare NAT-Service bringt Instances im privaten Subnetz ins Internet?
+=
+=
+=
+=
+@pe-17-36
+Über wie viele Availability Zones kann sich eine VPC höchstens erstrecken?
+Alle AZs innerhalb einer AWS-Region
+Mehrere AWS-Regionen
+Höchstens zwei Availability Zones
+Nur eine Availability Zone
+! Antwort A ist in der Quelle abgeschnitten.
+@pe-17-37
+Welcher Vorteil der AWS Cloud hilft, das Ressourcenangebot an wechselnde Last anzupassen?
+Zuverlässigkeit
+Sicherheit
+Elastizität
+Hochverfügbarkeit
+@pe-17-38
+Ein Nutzer merkt, dass IP-Adressen von AWS an einem DDoS-Angriff beteiligt sind. <br/> Wen sollte er ZUERST kontaktieren?
+AWS-Abuse-Team (Missbrauch)
+=
+=
+=
+@pe-17-39
+Welche Vorteile hat das Hosting in der AWS Cloud? (Wähle zwei.)
+AWS übernimmt die gesamte Sicherheit in der Cloud.
+Nutzer können Ressourcen nach Bedarf bereitstellen.
+Nutzer haben kostenlosen, unbegrenzten Speicher.
+Nutzer kontrollieren die physische Infrastruktur
+Es gibt keine Vorabverpflichtungen.
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-17-40
+Mit welchem Service verwaltet man Zugriffsrichtlinien zentral über mehrere Konten?
+=
+=
+=
+=
+@pe-17-41
+Welche zwei Services sind von Haus aus serverlos? (Wähle zwei.)
+=
+=
+Amazon EMR
+=
+=
+@pe-17-42
+Womit kann ein Unternehmen AWS-Kosten und -Nutzung über die Zeit darstellen, verstehen und steuern?
+=
+Consolidated Billing
+=
+=
+@pe-17-43
+Welche zwei Aussagen zu Amazon S3 stimmen? (Wähle zwei.)
+S3 ist ein Objektspeicher mit sehr hoher Haltbarkeit
+S3 ist ein Blockspeicher für EC2
+Bei S3 muss man Speicherkapazität vorab bereitstellen
+Auf S3 kann man nur aus einer einzigen VPC zugreifen
+S3-Bucket-Namen müssen weltweit eindeutig sein
+! Antworten A und E sind in der Quelle abgeschnitten.
+@pe-17-44
+Welche zwei Faktoren bestimmen die Kosten von Amazon-S3-Speicher? (Wähle zwei.)
+Größe des VPC-CIDR-Blocks
+Datenübertragung ins Internet und Anfragen
+Anzahl der IAM-Benutzer im Konto
+Anzahl der Availability Zones in der Region
+Speicherklasse und gesamte Datenmenge
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-17-45
+Welcher Service übernimmt Kapazität, Lastverteilung, Auto Scaling und Zustandsüberwachung bei der Bereitstellung?
+Amazon CloudFront
+=
+=
+=
+@pe-17-46
+Welcher Service bietet eingehende und ausgehende Network ACLs, um die Verbindungen zu EC2 abzusichern?
+=
+=
+=
+=
+@pe-17-47
+Wenn ein Unternehmen Webserver in mehreren Regionen bereitstellt, was wird erhöht?
+Verfügbarkeit
+Haltbarkeit
+Sicherheit
+Kopplung
+@pe-17-48
+Das Pay-as-you-go-Preismodell von AWS?
+verringert Investitionsausgaben.
+verlangt Vorauszahlung für AWS-Services.
+gilt nur für EC2, S3 und RDS.
+verringert Betriebsausgaben.
+@pe-17-49
+Welche zwei Services helfen, Benutzeraktivität und Ressourcenänderungen zu überwachen und zu prüfen? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-17-50
+Welche zwei Services sind global (nicht an eine Region gebunden)? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-18-1
+Welche zwei Services schützen ruhende Daten durch Verschlüsselung? (Wähle zwei.)
+Amazon Route 53
+AWS Shield
+AWS WAF
+=
+=
+@pe-18-2
+Welche zwei AWS-Werkzeuge helfen, Cloud-Kosten zu optimieren? (Wähle zwei.)
+=
+AWS Artifact
+=
+=
+AWS CodeDeploy
+@pe-18-3
+Welche zwei Services gehören zu den AWS Developer Tools? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-18-4
+Welche Zahlungsoption bringt bei einer EC2-Dedicated-Host-Reservierung den größten Rabatt?
+Ohne Vorauszahlung
+Stündliche On-Demand-Zahlung
+Komplette Vorauszahlung
+Teilweise Vorauszahlung
+@pe-18-5
+Welche zwei Services dienen der Anwendungsintegration und Entkopplung? (Wähle zwei.)
+Amazon Redshift
+=
+=
+=
+=
+@pe-18-6
+Ein Cloud Practitioner wird gefragt, wie man die Kosten einer neuen Anwendung auf AWS schätzt. <br/> Was ist die PASSENDSTE Antwort?
+Amazon AppStream 2.0 für Preisanalysen in Echtzeit nutzen.
+Sagen, dass AWS On-Demand-Preise anbietet.
+Für eine Schätzung auf den AWS Simple Monthly Calculator verweisen.
+Mit Amazon QuickSight die Ausgaben im eigenen Rechenzentrum analysieren.
+! Der Simple Monthly Calculator ist eingestellt; heute nutzt man den AWS Pricing Calculator.
+@pe-18-7
+Welche zwei Services bieten verwalteten Dateispeicher? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-18-8
+Eine Webanwendung wird von wiederkehrenden IP-Adressen mit bösartigen Anfragen überflutet. <br/> Welcher Service schützt sie und blockt den Verkehr?
+=
+=
+=
+=
+@pe-18-9
+Infrastruktur als Code in der AWS Cloud erlaubt es Nutzern?
+die Migration eigener Hardware in AWS-Rechenzentren zu automatisieren.
+ein Audit der AWS-Infrastruktur von Dritten automatisieren zu lassen.
+den Anwendungscode an AWS zu übergeben, damit er dort läuft.
+die Bereitstellung der Infrastruktur zu automatisieren.
+@pe-18-10
+Ein Unternehmen braucht eine eigene Netzwerkverbindung zwischen seinen Servern und der AWS Cloud. <br/> Welcher Service ist richtig?
+=
+=
+=
+=
+@pe-18-11
+Welche zwei Services dienen der Container-Orchestrierung? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-18-12
+AWS CloudFormation hilft dem Nutzer dabei?
+Ressourcen zu modellieren und bereitzustellen.
+Anwendungscode zu aktualisieren.
+Data Lakes einzurichten.
+Abrechnungsberichte zu erstellen.
+@pe-18-13
+Welches ist ein AWS-Datenbankservice?
+=
+=
+=
+=
+@pe-18-14
+Welche zwei Services bieten verwaltete NoSQL-Datenbanken? (Wähle zwei.)
+=
+Amazon RDS für MySQL
+=
+=
+=
+@pe-18-15
+Welche zwei Services können eine statische Website hosten? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-18-16
+Ein Nutzer braucht einen automatischen Sicherheitsbericht zu ungewolltem Netzwerkzugriff und Schwachstellen auf EC2-Instances. <br/> Welcher Service liefert ihn?
+EC2 Security Groups
+=
+=
+=
+@pe-18-17
+Wie trennt ein Unternehmen die Kosten von Produktiv- und Test-Workloads?
+Mit CloudWatch die Nutzung der Services überwachen.
+Getrennte Konten für Produktiv- und Nicht-Produktiv-Ausgaben nutzen.
+EC2 für Nicht-Produktiv und andere Services für Produktiv nutzen.
+IAM-Rollen für Produktiv- und Nicht-Produktiv-Workloads anlegen.
+@pe-18-18
+Wo finden Nutzer einen Katalog von AWS anerkannter Anbieter von Sicherheitslösungen?
+=
+=
+=
+=
+@pe-18-19
+Daten müssen aus rechtlichen Gründen 7 Jahre gespeichert werden. <br/> Welcher Service erfüllt das am GÜNSTIGSTEN?
+=
+=
+=
+=
+@pe-18-20
+Was sind unmittelbare Vorteile der AWS Cloud? (Wähle zwei.)
+AWS ist für die Sicherheit in der Cloud verantwortlich.
+Mehr Agilität.
+Investitionsausgaben werden zu variablen Ausgaben.
+Nutzerkontrolle über die Infrastruktur.
+Mehr IT-Personal.
+@pe-18-21
+Welche zwei Services helfen beim Bauen und Bereitstellen generativer KI-Anwendungen? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-18-22
+Wozu dient AWS Storage Gateway?
+Es sorgt für 99,999999999 % Haltbarkeit des eigenen Speichers.
+Es transportiert Petabytes zu und von AWS.
+Es verbindet den eigenen Speicher mit der AWS Cloud.
+Es verbindet sich mit mehreren EC2-Instances.
+@pe-18-23
+Was sollten Nutzer tun, wenn eine Anwendung an geografisch getrennten Orten laufen soll?
+Die Anwendung mit mehreren Internet Gateways installieren.
+Die Anwendung in mehreren AWS-Regionen bereitstellen.
+Die Anwendung in einer Amazon VPC bereitstellen.
+Die Anwendung mit mehreren NAT Gateways konfigurieren.
+@pe-18-24
+Ein System in der AWS Cloud verkraftet den Ausfall einer oder mehrerer Komponenten. <br/> Wofür ist das ein Beispiel?
+Skalierbarkeit
+Agilität
+Elastizität
+Hochverfügbarkeit
+@pe-18-25
+Ein Cloud Practitioner braucht eine gleichbleibende, eigene Verbindung zwischen AWS und dem eigenen System. <br/> Welcher Service erfüllt das?
+=
+=
+=
+=
+@pe-18-26
+Welche zwei Services wandeln Sprache in Text oder Text in Sprache um? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-18-27
+Um die AWS CLI zu nutzen, müssen Nutzer was erzeugen?
+eine Passwortrichtlinie.
+einen Access Key / Secret Key.
+eine verwaltete Richtlinie.
+einen API-Schlüssel.
+@pe-18-28
+Welcher Service liefert die Verschlüsselung für Amazon EBS?
+=
+=
+=
+=
+@pe-18-29
+Wie rechnet AWS Lambda nach Ablauf des Free Tier ab? (Wähle zwei.)
+Nach der Anzahl der Lambda-Funktionen im Konto.
+Nach der Ausführungszeit der Funktion.
+Nach der verwendeten Programmiersprache.
+Nach der Anzahl der Versionen einer Funktion.
+Nach der Anzahl der Aufrufe einer Funktion.
+@pe-18-30
+Was beschreibt das Verhältnis von Regionen, Availability Zones und Edge-Standorten? (Wähle zwei.)
+Es gibt mehr Edge-Standorte als Regionen.
+Es gibt mehr AZs als Regionen.
+Es gibt mehr Regionen als Edge-Standorte.
+Ein Edge-Standort ist eine Availability Zone.
+Es gibt mehr Regionen als Availability Zones
+@pe-18-31
+Was bietet AWS Shield Standard?
+WAF-Regeln
+DDoS-Schutz
+IAM-Berechtigungen und Zugriff auf Ressourcen
+Datenverschlüsselung
+@pe-18-32
+Ein Unternehmen will neue Workloads in der AWS Cloud statt auf eigenen Ressourcen bauen. <br/> Welche Kosten sinken dadurch?
+Hardware für neue Anwendungen
+Penetrationstests für die Sicherheit
+Kosten für eigenen Java- oder Node.js-Code
+Testfälle für Drittanwendungen schreiben.
+@pe-18-33
+Was können Nutzer mit dem AWS Marketplace tun? (Wähle zwei.)
+AWS-Sicherheits- und Compliance-Dokumente kaufen.
+Software von Drittanbietern kaufen, die auf AWS läuft.
+Ungenutzte Spot-Instances verkaufen.
+Lösungen an andere AWS-Nutzer verkaufen.
+AWS Snowball bestellen.
+@pe-18-34
+Was bedeutet eine Hybrid-Cloud-Architektur mit AWS?
+Ein Teil läuft On-Premises, ein Teil im Colocation-Center.
+Alles läuft in der AWS Cloud.
+Ein Teil läuft On-Premises, ein Teil in der AWS Cloud.
+Alles läuft auf eigener Infrastruktur.
+@pe-18-35
+Welche zwei Services gehören zur Kategorie „AWS Migration & Transfer“? (Wähle zwei.)
+=
+=
+Amazon CloudWatch
+AWS WAF
+=
+@pe-18-36
+Welche zwei Services helfen beim Verwalten hybrider Umgebungen? (Wähle zwei.)
+=
+=
+=
+=
+AWS Artifact
+@pe-18-37
+Welche zwei Services bieten VPN-Verbindungen? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-18-38
+Welche zwei Services erkennen Sicherheitsbedrohungen und Schwachstellen? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-18-39
+Welche zwei Services helfen, Softwarelizenzen und Service-Limits zu verwalten? (Wähle zwei.)
+AWS CodeBuild
+=
+=
+=
+Amazon Macie
+@pe-18-40
+Welche zwei Services dienen Business Intelligence und Log-Analysen? (Wähle zwei.)
+AWS Shield
+=
+=
+AWS KMS
+=
+@pe-18-41
+Welche zwei Services bieten End User Computing (virtuelle Desktops oder App-Streaming)? (Wähle zwei.)
+=
+=
+Amazon Redshift
+=
+=
+@pe-18-42
+Was gibt Nutzern weltweit eine geringere Latenz?
+Mit Edge-Standorten Inhalte näher an alle Nutzer bringen
+Eine zweite Availability Zone in der genutzten Region verwenden
+Eine Region wählen, die zentral für alle Nutzer liegt
+Caching in der genutzten Region aktivieren
+@pe-18-43
+Welche zwei Services dienen IoT-Geräten und Edge Computing? (Wähle zwei.)
+=
+=
+=
+=
+AWS Budgets
+@pe-18-44
+Welcher Service erstellt und verwaltet AWS-Konten schnell und automatisiert?
+=
+Amazon Lightsail
+=
+=
+@pe-18-45
+Welche zwei Services helfen, eine Umgebung mit mehreren Konten zu steuern? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-18-46
+Wo meldet man, dass AWS-Ressourcen für bösartige Zwecke genutzt werden?
+AWS-Abuse-Team (Missbrauch)
+=
+AWS Developer Forums
+=
+@pe-18-47
+Welcher Service muss aktiviert sein, um alle Änderungen an Benutzerkonten in der Konsole zu verfolgen?
+=
+=
+=
+=
+@pe-18-48
+Was ist eine Best Practice für das Cloud-Design auf AWS?
+Hochverfügbarkeit
+Einzelner Ausfallpunkt
+Überdimensionierte Ressourcen
+Enge Kopplung der Komponenten
+@pe-18-49
+Warum ist AWS bei schwankender Rechenlast wirtschaftlicher als klassische Rechenzentren?
+Kunden behalten vollen Administratorzugriff auf ihre Instances.
+EC2-Instances lassen sich bei Bedarf starten.
+Kunden können dauerhaft genug Instances für die Spitzenlast betreiben.
+EC2-Kosten werden monatlich abgerechnet.
+@pe-18-50
+Welcher Service vereinfacht die Migration einer Datenbank nach AWS?
+=
+=
+=
+=

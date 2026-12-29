@@ -1,0 +1,628 @@
+@pe-3-1
+Wo kannst du in AWS Dateien speichern? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-3-2
+Mit welchem AWS-Service kann man Nachrichten in verteilten Systemen speichern und zuverlässig zustellen?
+=
+=
+=
+=
+@pe-3-3
+Welches Bezahlmodell bietet AWS Kunden, die sich für 1 oder 3 Jahre zur Nutzung von Amazon EC2 verpflichten, um die Gesamtkosten zu senken?
+Sparen durch Reservieren (Save when you reserve).
+Bezahlen nach Nutzung (Pay as you go).
+Weniger bezahlen durch mehr Nutzung.
+Weniger bezahlen, wenn AWS wächst.
+@pe-3-4
+Ein Unternehmen migriert seine Datenbank zu Amazon RDS. Was sollte es tun, um die RDS-Kosten minimal zu halten?
+Eine Multi-Region-Architektur (Aktiv-Passiv) nutzen.
+Vor und nach der Migration die richtige Größe wählen (Right-Sizing).
+On-Demand-Kapazitätsreservierungen mit Savings Plans kombinieren.
+Eine Multi-Region-Architektur (Aktiv-Aktiv) nutzen.
+@pe-3-5
+Welchen Speicherservice nutzen Amazon-RDS-Datenbankinstanzen hauptsächlich?
+=
+=
+=
+=
+@pe-3-6
+Ein Unternehmen entwickelt eine neue Anwendung mit Microservices. Sie hat Leistungs- und Latenzprobleme. Welcher AWS-Service sollte zur Fehlersuche genutzt werden?
+=
+=
+=
+=
+@pe-3-7
+Welche AWS-Services sind von Haus aus auf Fehlertoleranz über mehrere Availability Zones ausgelegt? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-3-8
+Welche Amazon-RDS-Funktionen verbessern die Verfügbarkeit deiner Datenbank? (Wähle ZWEI)
+Automatisches Patchen in AWS.
+Multi-AZ-Bereitstellung.
+Read Replicas (Lesereplikate).
+AWS-Regionen.
+Edge-Standorte.
+@pe-3-9
+Sarah hat eine Anwendung in der Region Nordkalifornien (us-west-1) bereitgestellt. Etwa 30 % des Datenverkehrs kommen aus Asien. Wie kann Sarah die Latenz für die Nutzer in Asien senken?
+Die Inhalte der Website neu erstellen.
+Mit CloudFront ein CDN einrichten, damit Inhalte an Edge-Standorten in und nahe Asien zwischengespeichert werden.
+Die Ressourcen über mehrere Availability Zones derselben Region replizieren.
+Die Anwendung zu einem Hosting-Anbieter in Asien umziehen.
+@pe-3-10
+Eine Organisation betreibt viele Systeme und nutzt viele AWS-Produkte. Womit kann sie steuern, wie jeder Entwickler mit diesen Produkten arbeitet?
+=
+=
+=
+=
+@pe-3-11
+Zu welchem Cloud-Computing-Modell gehört die Nutzung von Amazon EC2?
+=
+=
+IaaS & SaaS.
+=
+@pe-3-12
+Was ist eine Best Practice beim Entwickeln von Anwendungen auf AWS?
+Die physische Sicherheit durch das Prinzip der geringsten Berechtigung stärken.
+Sicherstellen, dass die Anwendung auf Hardware vertrauenswürdiger Hersteller läuft.
+Die Komponenten der Anwendung entkoppeln, damit sie unabhängig laufen.
+IAM-Richtlinien nutzen, um die Leistung zu halten.
+@pe-3-13
+Welcher serverlose Event-Bus-Service lässt Anwendungen mithilfe von Regeln auf Zustandsänderungen in AWS-Services, bei SaaS-Partnern und in eigenen Anwendungen reagieren?
+=
+=
+=
+=
+@pe-3-14
+Amazon Glacier ist eine S3-Speicherklasse, die sich zum Speichern von [...] und [...] eignet. (Wähle ZWEI)
+Aktive Archive.
+Dateien dynamischer Websites.
+Langfristige Analysedaten.
+Aktive Datenbanken.
+Zwischengespeicherte Daten.
+@pe-3-15
+Was bietet Amazon Elastic Beanstalk?
+Eine PaaS-Lösung, die die Bereitstellung von Anwendungen automatisiert.
+Eine Rechen-Engine für Amazon ECS.
+Einen NoSQL-Datenbankservice.
+Eine skalierbare Dateispeicherlösung für AWS und eigene Server.
+@pe-3-16
+Welcher AWS-Service prüft Amazon-EC2-Instances automatisch auf Schwachstellen im Netzwerk?
+=
+=
+=
+=
+@pe-3-17
+Welche Kontrollen übernehmen Kunden im Modell der geteilten Verantwortung vollständig von AWS? (Wähle ZWEI)
+Kontrollen zur Patch-Verwaltung.
+Sensibilisierung und Schulung.
+Physische Kontrollen.
+Umgebungsbezogene Kontrollen.
+Datenbankkontrollen.
+@pe-3-18
+Ein Unternehmen muss eine Datenbank mindestens drei Jahre lang in Amazon RDS betreiben. Was ist am kostengünstigsten?
+Spot-Instances.
+Reserved Instances ohne Vorauszahlung.
+On-Demand-Instances.
+Reserved Instances mit teilweiser Vorauszahlung.
+@pe-3-19
+Deine Anwendung ist weltweit stark gewachsen, und internationale Nutzer klagen über hohe Latenz. Welche AWS-Eigenschaft verbessert ihr Erlebnis?
+Elastizität.
+Datenhaltbarkeit.
+Weltweite Reichweite.
+Hohe Verfügbarkeit.
+@pe-3-20
+Für welche AWS-Rechenservices gibt es Savings Plans? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-3-21
+Ein Unternehmen hat geschäftskritische Workloads auf AWS und akzeptiert keinerlei Ausfallzeit. Was ist die empfohlene Best Practice, um sie bei einer unerwarteten Naturkatastrophe zu schützen?
+Zeitpunktbezogene Sicherungen in einem anderen Subnetz anlegen und im Notfall wiederherstellen.
+Ressourcen in einer weiteren AWS-Region bereitstellen und eine Aktiv-Aktiv-Strategie zur Notfallwiederherstellung umsetzen.
+Ressourcen über mehrere Availability Zones derselben Region bereitstellen.
+Daten auf weltweite Edge-Standorte replizieren und CloudFront automatisch umschalten lassen.
+@pe-3-22
+Welche Aussagen zu AWS-Service-Limits sind richtig? (Wähle ZWEI)
+Du kannst deine Service-Limits mit AWS Trusted Advisor überwachen.
+Amazon Simple Email Service verschickt E-Mails, wenn die Nutzung sich einem Limit nähert.
+Du kannst den AWS Support kontaktieren, um Limits zu erhöhen.
+Jeder IAM-Benutzer hat dasselbe Service-Limit.
+In AWS gibt es keine Service-Limits.
+@pe-3-23
+Mit welchem AWS-Werkzeug kannst du alle AWS-Services und Ressourcen per Skript verwalten?
+AWS-Konsole.
+=
+=
+=
+@pe-3-24
+Welche Verbindungsmöglichkeiten eignen sich für hybride Cloud-Architekturen? (Wähle ZWEI)
+=
+=
+Audit-Protokolle von AWS CloudTrail.
+=
+=
+@pe-3-25
+Ein Unternehmen betreibt eine neue Webanwendung auf mehreren EC2-Instances. Was verteilt den eingehenden HTTP-Verkehr gleichmäßig auf die Instances?
+Amazon EC2 Auto Recovery.
+=
+=
+=
+@pe-3-26
+Welcher MySQL-kompatible relationale Datenbankservice von AWS kann seine Kapazität je nach Bedarf automatisch skalieren?
+Amazon RDS für SQL Server.
+=
+=
+Amazon RDS für PostgreSQL.
+@pe-3-27
+Was hilft, deine EC2-Instances vor DDoS-Angriffen zu schützen? (Wähle ZWEI)
+=
+=
+=
+Netzwerk-Zugriffskontrolllisten (Network ACLs).
+AWS CloudHSM für alle produktiven AWS-Workloads.
+@pe-3-28
+Welcher Data-Warehouse-Service von AWS bietet hohe Abfrageleistung auf großen Datenmengen?
+=
+=
+=
+=
+@pe-3-29
+Was sollte man bei einer TCO-Analyse (Gesamtkosten) berücksichtigen, um AWS mit dem eigenen Rechenzentrum zu vergleichen?
+Geschäftsanalyse.
+Marktforschung.
+Physische Hardware.
+Anwendungsentwicklung.
+@pe-3-30
+Wie wird die Nutzung von Linux-basierten EC2-Instances abgerechnet?
+In Schritten von einer Stunde, mindestens ein Tag.
+In Schritten von einer Minute, mindestens eine Stunde.
+In Schritten von einem Tag, mindestens ein Monat.
+Sekundengenau, mindestens eine Minute.
+@pe-3-31
+Was beeinflusst den Preis einer EC2-Instance? (Wähle ZWEI)
+Instance-Typ.
+Lastverteilung.
+Anzahl privater IPs in allen verknüpften AWS-Organizations-Konten.
+Anzahl der Buckets.
+Die Availability Zone, in der die Instance bereitgestellt wird.
+@pe-3-32
+Ein Kunde hat viel Zeit in die Konfiguration einer neuen EC2-Instance gesteckt. Wegen höherer Last soll eine zweite Instance mit identischer Konfiguration her. Wie geht das?
+Einen EBS-Snapshot der alten Instance erstellen.
+Aus der alten Instance ein AMI erstellen und daraus eine neue Instance starten.
+Aus der alten Instance eine AWS-Config-Vorlage erstellen und daraus eine neue Instance starten.
+Aurora auf EC2 installieren und daraus eine neue Instance starten.
+@pe-3-33
+Ein Unternehmen verwaltet alle AWS-Konten mit AWS Organizations. Womit kann es einschränken, welche Services und Aktionen in jedem einzelnen Konto erlaubt sind?
+IAM-Richtlinien.
+=
+=
+IAM-Prinzipale (Identitäten).
+@pe-3-34
+Welche Aussage beschreibt die Agilität der AWS Cloud?
+Du kannst Ressourcen innerhalb von Minuten bereitstellen.
+AWS bietet anpassbare Hardware zu den niedrigsten Kosten.
+Du kannst Anwendungen in mehreren Regionen weltweit betreiben.
+Du kannst im Voraus bezahlen, um Kosten zu senken.
+@pe-3-35
+Welche Vorteile bietet der Amazon Relational Database Service? (Wähle ZWEI)
+Anpassbare Rechenkapazität.
+Geringerer Verwaltungsaufwand.
+Skaliert automatisch auf größere oder kleinere Instance-Typen.
+Vollständige Kontrolle über den zugrunde liegenden Host.
+Unterstützt Dokument- und Schlüssel-Wert-Datenstrukturen.
+@pe-3-36
+Welche Verbindung nutzt IPSec (Internet Protocol Security), um das eigene Netzwerk verschlüsselt mit der AWS Cloud zu verbinden?
+=
+=
+Dedizierte AWS-Direct-Connect-Verbindung.
+=
+@pe-3-37
+Welcher ist der niedrigste AWS-Support-Plan mit 24x7-Zugang zu Support-Technikern per Telefon und Chat?
+=
+=
+=
+=
+@pe-3-38
+Womit steuert man den Netzwerkverkehr in AWS? (Wähle ZWEI)
+=
+Schlüsselpaare (Key Pairs).
+Network Access Control Lists (NACLs).
+Zugriffsschlüssel (Access Keys).
+IAM-Richtlinien.
+@pe-3-39
+Ein Unternehmen hat eine Anwendung zur Medienumwandlung in AWS entwickelt, die sich schnell von Hardwareausfällen erholt. Welcher Instance-Typ ist am kostengünstigsten?
+On-Demand-Instances.
+=
+=
+Spot-Instances.
+@pe-3-40
+Welcher AWS-Service zeigt den aktuellen Status aller AWS-Services in allen Regionen?
+=
+=
+=
+=
+@pe-3-41
+Mit welchem AWS-Service oder welcher Funktion kann man AWS-Services aus verschiedenen Programmiersprachen aufrufen?
+=
+AWS Software Development Kit (SDK).
+=
+=
+@pe-3-42
+Mit welchem AWS-Service kann man einen neuen Domainnamen registrieren?
+=
+=
+=
+=
+@pe-3-43
+App-Entwicklungsfirmen wechseln zu AWS, um schneller am Markt zu sein. Welche AWS-Automatisierungswerkzeuge helfen ihnen, Anwendungen schneller bereitzustellen? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-3-44
+Welcher AWS-Service gibt Empfehlungen zur Kostenoptimierung?
+=
+=
+=
+=
+@pe-3-45
+Ein Unternehmen hat Hunderte VPCs in mehreren Regionen weltweit. Welcher Service vereinfacht die Verwaltung der Verbindungen zwischen den VPCs?
+=
+=
+=
+=
+@pe-3-46
+Nenne je einen Vorteil und einen Nachteil beim Kauf einer Reserved EC2-Instance. (Wähle ZWEI)
+AWS kann Instances jederzeit ohne Ankündigung abschalten.
+Reserved Instances eignen sich am besten für periodische Workloads.
+Für die Nutzung von Dedicated Instances fallen keine Zusatzkosten an.
+Reserved Instances bieten einen deutlichen Rabatt gegenüber On-Demand-Instances.
+Reserved Instances erfordern eine Preisbindung von mindestens einem Jahr.
+@pe-3-47
+Warum enthält jede AWS-Region mehrere Availability Zones?
+Sie ermöglichen Datenreplikation und weltweite Reichweite.
+Sie sind insgesamt billiger als der Betrieb in nur einer Availability Zone.
+Sie ermöglichen robuste und hochverfügbare Architekturen.
+Sie erhöhen die verfügbare Speicherkapazität der Region.
+@pe-3-48
+Welche Kaufoption ist am kostengünstigsten für EC2-Instances, die zwei Monate lang immer verfügbar sein müssen?
+Reserved Instances mit kompletter Vorauszahlung.
+Reserved Instances ohne Vorauszahlung.
+On-Demand-Instances.
+Spot-Instances.
+@pe-3-49
+Was ist ein Vorteil, wenn eine Anwendung in mehreren Availability Zones läuft?
+Die Verfügbarkeit der Anwendung steigt.
+Die Antwortzeit zwischen Servern und Nutzern weltweit sinkt.
+Man kann AWS-Service-Limits überschreiten.
+Die verfügbare Rechenkapazität steigt.
+@pe-3-50
+Datensicherheit hat bei AWS hohe Priorität. Was macht AWS mit alten Speichergeräten am Ende ihrer Lebensdauer?
+AWS schickt die alten Geräte zur Wiederaufbereitung.
+AWS zerstört die alten Geräte nach branchenüblichen Verfahren.
+AWS lagert die alten Geräte an einem sicheren Ort.
+AWS verkauft die alten Geräte an andere Hosting-Anbieter.
+@pe-4-1
+Ein Entwickler muss für die E-Commerce-Website eines Kunden ein SSL-Zertifikat einrichten, um HTTPS zu nutzen. Mit welchen AWS-Services kann man SSL-Serverzertifikate bereitstellen? (Wähle ZWEI)
+AWS ACM (AWS Certificate Manager).
+=
+=
+AWS Identity & Access Management (IAM).
+AWS Directory Service pro Konto.
+! Heute nutzt man ACM; das Hochladen in IAM ist nur noch ein Sonderfall.
+@pe-4-2
+Welche AWS-Services skalieren automatisch, ohne dein Zutun? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-4-3
+Ein Unternehmen will eine Anwendung von Amazon EC2 zu AWS Lambda (serverlos) migrieren. Wofür ist nach der Migration AWS verantwortlich? (Wähle ZWEI)
+Anwendungsverwaltung in AWS.
+Zugriffskontrolle.
+Datenverwaltung.
+Wartung des Betriebssystems.
+Kapazitätsverwaltung.
+@pe-4-4
+Wie verbessern Elastic Load Balancer die Zuverlässigkeit deiner Anwendung?
+Sie verteilen den Verkehr auf mehrere S3-Buckets.
+Sie sorgen dafür, dass nur gesunde Ziele Verkehr erhalten.
+Sie replizieren Daten in mehrere Availability Zones.
+Sie erstellen Read Replicas der Datenbank.
+@pe-4-5
+Ein Unternehmen migriert seine Website zu AWS. Aus Sicherheitsgründen muss sie auf Hardware laufen, die NICHT mit anderen AWS-Kunden geteilt wird. Welche EC2-Option erfüllt das?
+On-Demand-Instances in AWS.
+Dedicated Instances.
+Spot-Instances.
+Reserved Instances.
+@pe-4-6
+Ein Unternehmen will viele Archivdaten nach AWS migrieren. Sie müssen 5 Jahre aufbewahrt und innerhalb von 5 Stunden nach Anfrage abrufbar sein. Welcher Speicherservice ist am kostengünstigsten?
+=
+=
+=
+=
+@pe-4-7
+Mit welchem AWS-Service verwaltet man Benutzerberechtigungen?
+=
+=
+=
+=
+@pe-4-8
+Welcher Support-Plan enthält den AWS Support Concierge Service?
+=
+=
+=
+AWS Business Support.
+@pe-4-9
+Ein Unternehmen muss Änderungen an Ressourcen anhand des Verlaufs der API-Aufrufe verfolgen. Welcher AWS-Service hilft dabei?
+=
+=
+=
+=
+@pe-4-10
+Welche Vorteile hat ein von AWS verwalteter Service? (Wähle ZWEI)
+Volle Kontrolle über die virtuelle Infrastruktur.
+Weniger Komplexität im Betrieb.
+Entwickler steuern alle Patch-Aktivitäten selbst.
+Daten müssen nicht mehr verschlüsselt werden.
+Kunden können neue Lösungen schneller liefern.
+@pe-4-11
+Was sind Anwendungsfälle für Amazon S3? (Wähle ZWEI)
+Kostengünstiger Speicher für Datenbanken und Protokolle.
+Websites mit dauerhaft hoher CPU-Auslastung betreiben.
+Statische Websites hosten.
+Ein Medienspeicher für den CloudFront-Service.
+Datenströme in beliebiger Größe verarbeiten.
+@pe-4-12
+Was empfiehlt AWS zu Zugriffsschlüsseln (Access Keys)?
+Sie regelmäßig wechseln.
+Alle Access Keys löschen und stattdessen Passwörter nutzen.
+Sie im Anwendungscode speichern.
+Sie nur mit vertrauenswürdigen Personen teilen.
+@pe-4-13
+Welche IAM-Funktion bietet eine zusätzliche Sicherheitsebene über Benutzername und Passwort hinaus?
+=
+Zugriffsschlüssel (Access Keys).
+=
+Schlüsselpaar (Key Pair).
+@pe-4-14
+Was ist der Vorteil, AWS-Services über eine API zu nutzen?
+AWS-Ressourcen lassen sich per Programm verwalten.
+Ressourcen werden schneller bereitgestellt.
+Es werden weniger Entwickler gebraucht.
+Die Leistung der AWS-Ressourcen steigt.
+@pe-4-15
+Ein Unternehmen will eine Datenbank mit vielen Lese- und Schreibzugriffen zu AWS migrieren. Welcher Speicher ist am besten geeignet?
+=
+=
+=
+=
+@pe-4-16
+Wie können AWS-Kunden schlecht ausgelastete Reserved Instances verfolgen und Mehrausgaben vermeiden?
+Mit CloudTrail automatisch ungenutzte Reservierungen prüfen und Spartipps erhalten.
+Mit Amazon Neptune Nutzungsmuster analysieren und ungenutzte Reserved Instances auf dem Marketplace verkaufen.
+Mit AWS Budgets die Nutzung der Reserved Instances verfolgen und Warnungen einrichten, wenn sie unter einen Schwellenwert fällt.
+Alle Konten in eine AWS Organization aufnehmen, Consolidated Billing aktivieren und das Teilen von Reserved Instances abschalten.
+@pe-4-17
+Welcher AWS-Service bietet die fünffache Leistung einer Standard-MySQL-Datenbank?
+=
+=
+=
+=
+@pe-4-18
+Was bietet AWS Service Catalog?
+Entwickler können Infrastruktur mit gewohnten Programmiersprachen bereitstellen.
+Er vereinfacht das Organisieren und Steuern häufig genutzter IT-Services.
+Kunden können die verschiedenen Kataloge der AWS-Services durchsuchen.
+Kunden finden schnell Beschreibungen und Anwendungsfälle zu AWS-Services.
+@pe-4-19
+Wofür ist AWS bei verwalteten Services wie Amazon DynamoDB zuständig? (Wähle ZWEI)
+Zugriffsaktivitäten protokollieren.
+Die Datenbanksoftware patchen.
+Wartung des Betriebssystems.
+Anmeldedaten schützen.
+Zugriffsrichtlinien in AWS erstellen.
+@pe-4-20
+Welcher AWS-Service hilft bei der Planung einer Anwendungsmigration in die AWS Cloud?
+=
+AWS Snowball Migrationsservice.
+=
+=
+@pe-4-21
+Ein Unternehmen analysiert die Kosten seines AWS-Kontos. Was liefert die detailliertesten Daten zu Kosten und Nutzung?
+=
+=
+Amazon-CloudWatch-Überwachung.
+=
+@pe-4-22
+Welche Aussage beschreibt eine AWS-Region am besten?
+Ein geografischer Ort mit einer Sammlung von Edge-Standorten.
+Ein virtuelles Netzwerk für nur einen AWS-Kunden.
+Sie steht für das Land, in dem die AWS-Infrastruktur liegt.
+Ein geografischer Ort mit einer Sammlung von Availability Zones.
+@pe-4-23
+Mehrere S3-Buckets wurden gelöscht, aber unklar ist von wem. Womit lässt sich die Identität feststellen?
+CloudWatch Logs.
+CloudTrail-Protokolle.
+SQS-Protokolle.
+Protokolle von Amazon SNS.
+@pe-4-24
+Welche Faktoren bestimmen die passende Datenbanktechnologie für einen Workload? (Wähle ZWEI)
+Softwarefehler.
+Anzahl der Lese- und Schreibzugriffe pro Sekunde.
+Art der Abfragen.
+Datenhoheit.
+Availability Zones über mehrere Regionen.
+@pe-4-25
+Welche Vorteile hat eine Tagging-Strategie für AWS-Ressourcen? (Wähle ZWEI)
+Ressourcen eines bestimmten Projekts schnell erkennen.
+Gelöschte Ressourcen und ihre Metadaten schnell erkennen.
+AWS-Ausgaben über mehrere Ressourcen verfolgen.
+API-Aufrufe im AWS-Konto verfolgen.
+Softwarelösungen auf AWS schnell erkennen.
+@pe-4-26
+Ein Betriebsteam will jede Nacht um 0 Uhr UTC eine AWS-Lambda-Funktion auslösen. Welcher Service bietet zeitgesteuerte Regeln dafür?
+=
+=
+=
+=
+@pe-4-27
+Was sind gemeinsame Kontrollen (shared controls) bei AWS?
+Kontrollen, die allein der Kunde verantwortet, je nach Anwendung in AWS.
+Kontrollen, die ein Kunde von AWS übernimmt.
+Kontrollen, die sowohl für die Infrastrukturebene als auch für die Kundenebene gelten.
+Kontrollen, bei denen Kunde und AWS zusammenarbeiten, um die Infrastruktur zu sichern.
+! Die offizielle AWS-Definition entspricht eher Antwort C (gilt für Infrastruktur- und Kundenebene).
+@pe-4-28
+Was ist bei Amazon EC2 Aufgabe des Kunden? (Wähle ZWEI)
+Verwaltete Datenbanken einrichten und betreiben.
+Software von Drittanbietern installieren und konfigurieren.
+Sensible Daten schützen.
+Die zugrunde liegende Infrastruktur patchen.
+Einheitliche Hardwarekomponenten in AWS pflegen.
+@pe-4-29
+Warum würde sich eine Organisation für AWS statt für ein eigenes Rechenzentrum entscheiden? (Wähle ZWEI)
+Kostenlose Lizenzen für kommerzielle Software.
+Kostenloser technischer Support.
+Besuche vor Ort für Prüfungen.
+Elastische Ressourcen.
+Kosteneinsparungen.
+@pe-4-30
+Welche AWS-Services helfen bei Sicherheitsanalysen und Compliance-Prüfungen? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-4-31
+Was ist KEINE Eigenschaft von Amazon Elastic Compute Cloud (EC2)?
+Amazon EC2 macht Vorabinvestitionen in Hardware unnötig.
+Amazon EC2 bietet skalierbare Rechenleistung.
+Amazon EC2 kann beliebig viele oder wenige virtuelle Server starten.
+Amazon EC2 gilt als serverloser Webservice.
+@pe-4-32
+Welcher AWS-Rechenservice führt Code nur aus, wenn er durch Ereignisse ausgelöst wird?
+=
+=
+=
+=
+@pe-4-33
+AWS und klassische IT-Anbieter stellen virtuelle Server bereit. Wie heißen diese virtuellen Server in AWS?
+Amazon-EC2-Instances.
+=
+Amazon-EBS-Snapshots.
+=
+@pe-4-34
+Wie heißt das Framework von AWS Professional Services, das Organisationen hilft, einen Fahrplan für die Cloud-Einführung zu erstellen?
+=
+AWS CAF (Cloud Adoption Framework).
+=
+=
+@pe-4-35
+TYMO Cloud Corp will das gesamte eigene Rechenzentrum zu AWS migrieren. Welches Werkzeug eignet sich für eine Kosten-Nutzen-Analyse des Umzugs?
+=
+=
+=
+AWS Pricing Calculator für alle Workloads.
+! Der „TCO Calculator“ ist eingestellt; der Nachfolger Migration Evaluator ist gemeint.
+@pe-4-36
+Mit welchem verwalteten Container-Service kann ein Unternehmen Kubernetes-Workloads betreiben, ohne die Kubernetes-Steuerungsebene selbst zu installieren oder zu betreiben?
+=
+=
+=
+=
+@pe-4-37
+Warum ziehen viele Start-ups AWS klassischen Lösungen im eigenen Rechenzentrum vor? (Wähle ZWEI)
+Sie dürfen erst bezahlen, wenn das Geschäft erfolgreich ist.
+Sie kommen schneller auf den Markt, weil sie sich auf das Geschäft statt auf Rechenzentren konzentrieren.
+Sie ersetzen hohe Investitionsausgaben durch niedrige variable Kosten.
+AWS kann ganze Rechenzentren schneller bauen als jeder andere Cloud-Anbieter.
+AWS macht Betriebsausgaben überflüssig.
+@pe-4-38
+Welche Vorteile bietet DynamoDB? (Wähle ZWEI)
+Skaliert automatisch auf den benötigten Durchsatz.
+Bietet extrem niedrige Latenz (einstellige Millisekunden).
+Bietet Instances, deren Größe an den Bedarf angepasst werden kann.
+Unterstützt verbreitete NoSQL-Engines wie CouchDB und MongoDB.
+Unterstützt relationale und nicht relationale Datenmodelle.
+@pe-4-39
+Womit kann man ruhende Daten (at rest) in Amazon S3 schützen? (Wähle ZWEI)
+Berechtigungen.
+Deduplizierung.
+Konvertierung.
+Versionierung.
+Entschlüsselung.
+@pe-4-40
+Was stellt AWS im Migration Acceleration Program (MAP) bereit, um Unternehmen den Umstieg auf AWS zu beschleunigen? (Wähle ZWEI)
+=
+=
+=
+Serverlose Abfragen mit Amazon Athena.
+AWS-Partner.
+@pe-4-41
+AWS empfiehlt einiges, um unerwartete Kosten zu vermeiden. Was gehört NICHT dazu?
+Ungenutzte Elastic IPs nach dem Beenden einer EC2-Instance freigeben.
+Ungenutzte EBS-Volumes nach dem Beenden einer EC2-Instance löschen.
+Ungenutzte Auto-Scaling-Startkonfigurationen löschen.
+Ungenutzte Elastic Load Balancer löschen.
+@pe-4-42
+Mit welchem AWS-Werkzeug kann ein Unternehmen die AWS-Ausgaben der letzten Monate grafisch darstellen?
+=
+=
+=
+=
+@pe-4-43
+Wofür ist der Kunde bei einem Workload in AWS NICHT verantwortlich? (Wähle ZWEI)
+Audits und Einhaltung von Vorschriften.
+Penetrationstests durchführen.
+Sicherheit der Infrastruktur.
+Betrieb der Rechenzentren.
+Kapazität reservieren.
+@pe-4-44
+Mit welchem AWS-Service kann man Werbe-SMS in über 200 Länder verschicken?
+=
+=
+=
+=
+@pe-4-45
+Womit kann man neue RDS-Instances erstellen? (Wähle ZWEI)
+AWS Quick Starts.
+=
+=
+=
+=
+@pe-4-46
+Ein großer Vorteil von AWS ist die Kosteneinsparung. Was bietet AWS, um die Kosten laufender EC2-Instances zu senken?
+Günstiges Tagging von Instances.
+Niedrige monatliche Wartungskosten je Instance.
+Sekundengenaue Abrechnung.
+Niedrige Startgebühren.
+@pe-4-47
+Welche AWS-Gruppe hilft Kunden, ihre gewünschten Geschäftsergebnisse zu erreichen?
+AWS-Sicherheitsteam.
+=
+=
+AWS Concierge-Support-Team.
+@pe-4-48
+Mit welchem AWS-Service oder welcher Funktion verwaltet man die Schlüssel zum Verschlüsseln von Kundendaten?
+Mehr-Faktor-Authentifizierung (MFA).
+=
+=
+=
+@pe-4-49
+Bei welchem AWS-Service können Kunden AWS-SOC- und PCI-Berichte herunterladen?
+=
+=
+=
+=

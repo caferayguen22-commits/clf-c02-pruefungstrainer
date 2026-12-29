@@ -1,0 +1,631 @@
+@pe-19-1
+Über welches AWS-Angebot finden, kaufen und nutzen Kunden sofort Softwarelösungen in ihrer AWS-Umgebung?
+=
+=
+=
+=
+@pe-19-2
+Mit welchem Netzwerkservice erstellt ein Unternehmen ein virtuelles Netzwerk in AWS?
+Amazon Virtual Private Cloud (Amazon VPC).
+AWS Direct Connect über mehrere Regionen
+=
+=
+@pe-19-3
+Welche zwei Services dienen der Notfallwiederherstellung und zentralen Sicherung? (Wähle zwei.)
+=
+Amazon Athena
+=
+=
+=
+@pe-19-4
+Welche zwei Services helfen, eine Cloud-Migration zu bewerten und zu planen? (Wähle zwei.)
+=
+AWS WAF
+=
+=
+=
+@pe-19-5
+Wie fügt ein Administrator beim Anmelden an der AWS Management Console eine zusätzliche Sicherheitsebene hinzu?
+Mehr-Faktor-Authentifizierung aktivieren
+AWS CloudTrail aktivieren
+IAM-Rollen prüfen
+AWS Cloud Directory verwenden
+@pe-19-6
+Welcher Service zeigt, welcher Benutzer den API-Aufruf zum Beenden einer EC2-Instance gemacht hat?
+=
+=
+=
+=
+@pe-19-7
+Mit welchem Service verschickt man Warnungen aus Amazon-CloudWatch-Alarmen?
+=
+=
+=
+AWS Trusted Advisor
+@pe-19-8
+Wo findet ein Kunde Informationen zu verbotenen Handlungen auf der AWS-Infrastruktur?
+=
+=
+=
+=
+@pe-19-9
+Wie senkt der Umzug in die AWS Cloud die Vorabkosten?
+Indem Rechen- und Speicherleistung fest für die Spitzenlast bereitgestellt wird
+Indem große Investitionen durch niedrigere variable Kosten ersetzt werden
+Indem wiederholtes Skalieren durch ein festes Modell ersetzt wird
+Indem große variable Kosten durch niedrigere Investitionen ersetzt werden
+@pe-19-10
+Was erhöht bei einer dreischichtigen Webanwendung die Verfügbarkeit und verringert die Folgen von Ausfällen? (Wähle zwei.)
+Ressourcen auf mehrere Availability Zones verteilen
+Mit VPC-Subnetz-ACLs den Zustand eines Services prüfen
+Mit AWS Server Migration Service Instances in eine andere Region verschieben
+Ressourcen auf mehrere AWS-Präsenzpunkte verteilen
+AWS Auto Scaling für EC2-Instances
+@pe-19-11
+Welches Entwurfsprinzip entspricht den AWS-Best-Practices?
+Feste Abhängigkeiten zwischen Komponenten schaffen
+Die Rechenlast auf mehrere Ressourcen verteilen
+Anwendungen in nur einer Availability Zone bereitstellen
+Dienste auf einer einzigen Instance bündeln
+@pe-19-12
+Was wird beim Verwalten von IAM-Benutzern empfohlen? (Wähle zwei.)
+Passwortwechsel nach einer festgelegten Zeit verlangen
+Wiederverwendung alter Passwörter verhindern
+Dasselbe Passwort bei AWS und anderen Seiten empfehlen
+Passwörter im Klartext speichern lassen
+MFA für IAM-Benutzer deaktivieren
+@pe-19-13
+Ein Unternehmen migriert vom eigenen Rechenzentrum zu AWS und sucht praktische Hilfe. <br/> Wie bekommt es sie? (Wähle zwei.)
+Einen Partner aus dem AWS Partner Network (APN) wählen
+Beim AWS-Marketplace-Team ein Angebot für die Migration anfragen.
+Mit Amazon Connect eine Ausschreibung für Expertenhilfe erstellen.
+Beim AWS Support einen Fall eröffnen
+AWS Professional Services zur Beratung und zum Aufbau einer Landing Zone nutzen
+@pe-19-14
+Wie hilft das Concierge-Team des AWS Enterprise Support?
+Es beantwortet Fragen zu Abrechnung und Konto
+Es unterstützt die Anwendungsentwicklung
+Es berät zur Architektur
+Es beantwortet Fragen zu technischen Supportfällen
+@pe-19-15
+Eine Anwendung, die mehrere Availability Zones umfasst, gilt als?
+hochverfügbar
+weltweit erreichbar
+Größenvorteile nutzend
+elastisch
+@pe-19-16
+Ein neuer Service muss hochverfügbar sein, alle EC2-Instances müssen aber in einem Gebiet liegen. <br/> Die Instances gehören laut Best Practices in mindestens zwei?
+AWS-Regionen
+Availability Zones
+Subnetze
+Placement Groups
+@pe-19-17
+Mit welchem Werkzeug vergleicht man die Kosten im eigenen Rechenzentrum mit der AWS Cloud?
+=
+=
+=
+=
+! Fragwürdig: Gemeint ist ein TCO-Werkzeug (heute Migration Evaluator); der Pricing Calculator vergleicht nicht mit On-Premises.
+@pe-19-18
+Ein Unternehmen mit AWS Organizations will den Vorteil von Reserved Instances nur einem Konto geben. <br/> Was ist zu tun?
+Die Reserved Instances im Hauptkonto kaufen und das Teilen ausschalten.
+Das Teilen in der Billing-Konsole aktivieren.
+Abrechnungswarnungen aktivieren.
+Die Reserved Instances in den einzelnen Konten kaufen und das Teilen im Hauptkonto ausschalten.
+! Fragwürdig: Fachlich kauft man die RI im betreffenden Konto und schaltet das Teilen aus (eher Antwort D).
+@pe-19-19
+Was sollte dem AWS-Abuse-Team gemeldet werden?
+Ein Einbruchsversuch von einer AWS-IP-Adresse
+Probleme beim Zugriff auf einen S3-Bucket von einer AWS-IP
+Eine Störung in einer Availability Zone
+Ein Wechsel der Zahlungsart wegen eines Missbrauchs
+@pe-19-20
+Ein Online-Shop läuft in einer Region für Kunden weltweit. <br/> Welche Services sorgen für geringe Latenz und hohe Übertragungsraten? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-19-21
+Welcher Service ist serverlos?
+=
+=
+=
+Amazon-EC2-Instances
+@pe-19-22
+Welche sind Bestandteile von Amazon VPC? (Wähle zwei.)
+Access Key
+Buckets
+Subnetze
+Objekte
+Internet Gateways
+! Antwort E ist in der Quelle abgeschnitten.
+@pe-19-23
+Wofür kann man AWS Budgets nutzen?
+um einen Benutzer am Erstellen einer Ressource zu hindern
+um zu warnen, wenn die Auslastung der Reserved Instances unter einen Wert fällt
+um Ressourcenlimits gegen Mehrausgaben zu setzen
+um eine AWS-Rechnung auf mehrere Zahlungsarten aufzuteilen
+! Fragwürdig: Die Warnung bei sinkender RI-Auslastung (Antwort B) ist eine echte Budgets-Funktion.
+@pe-19-24
+Welche zwei Services helfen, Datenbankschemas umzuwandeln und Daten zu migrieren? (Wähle zwei.)
+=
+AWS Shield
+=
+=
+Amazon CloudFront
+@pe-19-25
+Wozu geben die Prüfungen von AWS Trusted Advisor Empfehlungen? (Wähle zwei.)
+Verfügbare Software-Patches
+Anzahl der Benutzer im Konto
+Mehr-Faktor-Authentifizierung
+Informationen zu Amazon S3
+AWS-Störungen
+@pe-19-26
+Was können Nutzer mit AWS KMS tun?
+Schlüssel für Mehr-Faktor-Authentifizierung verwalten
+Access Keys des Root-Benutzers verwalten
+Schlüssel zum Ver- und Entschlüsseln von Daten erstellen und verwalten
+Access Keys eines IAM-Benutzers verwalten
+@pe-19-27
+Welche zwei Services bieten zentrale Identitäten und Single Sign-on? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-19-28
+Welche zwei Services liefern detaillierte Abrechnungs- und Kostenzuordnungsdaten? (Wähle zwei.)
+=
+=
+=
+=
+Amazon GuardDuty
+@pe-19-29
+Ein Nutzer betreibt eine RDS-Instance in mehreren Availability Zones. <br/> Zu welcher Säule des Well-Architected Framework gehört das?
+Zuverlässigkeit
+Sicherheit
+Leistungseffizienz
+Kostenoptimierung
+@pe-19-30
+Welche Services verbinden die AWS Cloud mit Ressourcen im eigenen Rechenzentrum? (Wähle zwei.)
+=
+=
+=
+=
+=
+@pe-19-31
+Welche zwei Services helfen, Sicherheitsfunde zu untersuchen und sensible Daten in S3 zu schützen? (Wähle zwei.)
+=
+=
+AWS CodePipeline
+=
+=
+@pe-19-32
+Welche zwei Services bieten private Netzwerkverbindungen ohne das öffentliche Internet? (Wähle zwei.)
+Amazon CloudFront
+Amazon SES
+=
+=
+=
+@pe-19-33
+Mit welcher VPC-Funktion erfasst man Informationen zum IP-Verkehr an EC2-Instances?
+=
+=
+=
+=
+@pe-19-34
+Ein Unternehmen will mit YAML-Vorlagen identische AWS-Umgebungen in mehreren Konten automatisch erstellen. Welchen Service nutzt es?
+=
+=
+=
+=
+@pe-19-35
+Mit welchem Service fragt man Petabytes strukturierter Daten in einem spaltenbasierten Data Warehouse per SQL ab?
+=
+=
+=
+=
+@pe-19-36
+Ein Unternehmen will MySQL zu AWS migrieren, hat aber kein Budget für Datenbankadministratoren für Bereitstellung, Patches und Sicherungen. <br/> Welcher Service passt?
+=
+=
+=
+=
+@pe-19-37
+Eine Spielefirma braucht einen verwalteten, Redis-kompatiblen In-Memory-Speicher für Bestenlisten mit Latenz unter einer Millisekunde. Was passt?
+Amazon DynamoDB
+Amazon S3
+=
+=
+@pe-19-38
+Welcher Service bietet eine verwaltete GraphQL-API, die DynamoDB, Lambda und HTTP-Quellen verbindet?
+=
+=
+=
+=
+@pe-19-39
+Mit welchen Services kann man Schlüssel zum Verschlüsseln von Daten erzeugen? (Wähle zwei.)
+=
+=
+=
+=
+AWS Certificate Manager über mehrere Regionen
+@pe-19-40
+Ein Unternehmen will Push-Nachrichten, SMS und E-Mails gezielt an Nutzergruppen einer App senden. Welcher Service ist dafür gedacht?
+=
+=
+=
+=
+@pe-19-41
+Was hilft beim Bewerten, ob eine Anwendung in die Cloud migriert werden kann?
+=
+=
+Automatisierung mit AWS Systems Manager
+=
+=
+@pe-19-42
+Welcher Service hilft mit dedizierter Hardware in der Cloud, vertragliche und gesetzliche Vorgaben zur Datensicherheit zu erfüllen?
+=
+=
+=
+=
+@pe-19-43
+Was verwaltet der Kunde im Modell der geteilten Verantwortung?
+Ausmustern physischer Speichergeräte
+Konfiguration von Security Groups und ACLs
+Patchen des Betriebssystems einer RDS-Instance
+Physischen Zugang zu Rechenzentren kontrollieren
+Patchen des Betriebssystems einer EC2-Instance
+! Fragwürdig: Auch E ist Kundenaufgabe; die Quelle gibt nur B an.
+@pe-19-44
+Welcher Service eignet sich für ereignisgesteuerte Workloads?
+=
+=
+=
+=
+@pe-19-45
+Welcher Service hilft, serverlose Anwendungen mit einer Service Map der Anfragen und Folgeaufrufe zu debuggen?
+=
+=
+=
+=
+@pe-19-46
+Was ist eine Eigenschaft der regionsübergreifenden S3-Replikation?
+Der Besitzer des Quell-Buckets muss beide Regionen für sein Konto deaktiviert haben
+Quell- und Ziel-Bucket dürfen nicht in verschiedenen Regionen liegen
+Die Buckets können demselben oder verschiedenen Konten gehören
+Bei beiden Buckets muss die Versionierung ausgeschaltet sein
+@pe-19-47
+Wofür ist ein Nutzer verantwortlich, der eine Anwendung in der AWS Cloud betreibt?
+Liste der Personen mit Zutritt zum Rechenzentrum liefern
+Den zugrunde liegenden Hypervisor aktualisieren
+Physische Hardware verwalten
+Updates der Anwendungssoftware verwalten
+@pe-19-48
+Ein Online-Unternehmen will neue Funktionen schnell und schrittweise liefern. <br/> Welche Eigenschaft der AWS Cloud ermöglicht das?
+Hochverfügbarkeit
+Zuverlässigkeit
+Agilität
+Elastizität
+@pe-19-49
+Womit überwacht man Kosten und Ausgaben eines AWS-Kontos? (Wähle zwei.)
+AWS Price List API
+Abrechnungswarnungen und Amazon CloudWatch
+=
+=
+AWS-Produktseiten
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-19-50
+Was können Nutzer mit Amazon Route 53 tun?
+Daten bei der Übertragung verschlüsseln
+DNS-Domainnamen registrieren
+SSL-Zertifikate erzeugen und verwalten
+eine eigene Netzwerkverbindung zu AWS einrichten
+@pe-20-1
+Welcher Service erkennt bösartige oder unbefugte Aktivitäten in Konten und Workloads?
+=
+=
+=
+=
+@pe-20-2
+Ein Unternehmen will eine E-Commerce-Lösung eines Drittanbieters testen, bevor es sie dauerhaft nutzt. <br/> Welcher Service hilft?
+=
+=
+=
+=
+@pe-20-3
+Ein Unternehmen will erzwingen, dass neue S3-Buckets verschlüsselt sind, und gewarnt werden, wenn ein Bucket öffentlich wird. Welcher Service prüft solche Regeln?
+=
+=
+=
+=
+@pe-20-4
+Mit welchem Service richtet man einen Abrechnungsalarm ein?
+=
+=
+=
+=
+@pe-20-5
+Ein Unternehmen betreibt eine Webanwendung in einem Docker-Container auf EC2. <br/> Welche Aufgabe übernimmt AWS?
+Die mit Docker entwickelte Anwendung skalieren
+Das Gast-Betriebssystem verwalten, inklusive Updates und Patches
+Container auf Clustern bereitstellen, planen und verfügbar halten
+Hardwarewartung in den AWS-Gebäuden
+@pe-20-6
+Nutzer weltweit melden Latenz beim Zugriff auf eine Website. <br/> Welcher Service verbessert das Erlebnis?
+=
+=
+=
+=
+@pe-20-7
+Welche Handlungen sind Best Practices für AWS IAM? (Wähle zwei.)
+Keine IAM-Rollen zum Delegieren nutzen
+Access Keys regelmäßig wechseln
+Sich mit Access Keys an der Konsole anmelden
+Anmeldedaten unter Nutzern derselben Region teilen
+Eine strenge Passwortrichtlinie einrichten
+@pe-20-8
+Welcher Service zeigt an einer Stelle AWS-Health-Ereignisse, Störungen und geplante Wartungen?
+AWS Systems Manager
+Amazon CloudWatch Logs
+AWS Trusted Advisor
+=
+@pe-20-9
+Ein Unternehmen will Anwendungsendpunkte überwachen und Verkehr zu gesunden regionalen Endpunkten leiten. <br/> Welcher Service erfüllt das?
+=
+=
+=
+Amazon-CloudWatch-Überwachung
+@pe-20-10
+Welche Schritte im Änderungsmanagement sorgen laut Well-Architected Framework für Zuverlässigkeit? (Wähle zwei.)
+Mit Service-Limits das Erstellen oder Ändern von Ressourcen verhindern
+Mit AWS Config ein Inventar der Ressourcen erstellen
+Mit AWS Certificate Manager erlaubte Ressourcen freigeben
+Mit AWS CloudTrail API-Aufrufe in ein prüfbares Protokoll schreiben
+Mit Amazon GuardDuty Konfigurationsänderungen prüfen
+@pe-20-11
+Mit welchem Service überwacht man Konsolen-Anmeldungen des Root-Benutzers und bekommt Warnungen?
+=
+=
+=
+=
+@pe-20-12
+Welches Entwurfsprinzip sollte man in der AWS Cloud beachten?
+Server als dauerhafte Ressourcen betrachten
+Services synchron verbinden
+Lose gekoppelte Komponenten entwerfen
+Die am wenigsten erlaubenden Security-Group-Regeln setzen
+@pe-20-13
+Ein Batch-Job dauert 5 Stunden auf einer EC2-Instance. Datenmenge und Dauer verdoppeln sich monatlich. <br/> Welche Architektur ist am besten?
+Die Anwendung auf mehrere EC2-Instances verteilen und parallel ausführen.
+Eine größere EC2-Instance nutzen.
+Eine Bare-Metal-Instance nutzen.
+Zu einer besser passenden Instance-Familie wechseln.
+@pe-20-14
+Jede Abteilung hat ein eigenes AWS-Konto mit eigener Zahlungsart. Die Leitung will zentrale Steuerung und eine gemeinsame Zahlung. <br/> Wie geht das?
+Monatsrechnungen weiterleiten und IAM-Rollen für kontoübergreifenden Zugriff anlegen.
+Mit Cost Explorer die Kosten zusammenführen und IAM-Richtlinien kopieren.
+Ein neues Konto anlegen, AWS Organizations einrichten und alle Konten einladen.
+In jedem Konto AWS Organizations einrichten und alle verknüpfen.
+@pe-20-15
+EC2-Instances je nach Bedarf horizontal zu skalieren ist ein Beispiel für welches Konzept?
+Elastizität
+Agilität
+Hochverfügbarkeit
+Größenvorteile
+@pe-20-16
+Ein Online-Shop erwartet an zwei Einkaufstagen sehr viel Verkehr. <br/> Womit passt er die Ressourcen dynamisch an?
+Audit-Protokolle von AWS CloudTrail
+=
+=
+=
+@pe-20-17
+Mit welchem Service verbindet man sich sicher über das Internet mit AWS-Ressourcen?
+=
+=
+=
+=
+@pe-20-18
+Mit welchem Werkzeug prognostiziert man AWS-Ausgaben?
+=
+=
+=
+=
+@pe-20-19
+Ein Online-Shop in Europa will häufig genutzte statische Inhalte näher an Nutzern weltweit zwischenspeichern. <br/> Welcher Service passt?
+=
+=
+=
+=
+@pe-20-20
+Welches Preismodell spart bis zu 72 %, wenn man sich 1 oder 3 Jahre auf Instance-Familie und Region festlegt?
+=
+=
+=
+Standard Reserved Instances
+! Antwort D ist in der Quelle abgeschnitten.
+@pe-20-21
+Womit prüft man, ob eine Anwendung auf EC2 genug CPU-Kapazität hat?
+=
+=
+=
+Audit-Protokolle von AWS CloudTrail
+@pe-20-22
+Womit kann man Convertible Reserved Instances gegen andere Familie, Betriebssystem oder Tenancy tauschen?
+=
+=
+Convertible Reserved Instances
+=
+! Antwort C ist in der Quelle abgeschnitten.
+@pe-20-23
+Ein Unternehmen will eine E-Mail, wenn die Monatsausgaben voraussichtlich 1.000 $ übersteigen. Was richtet es ein?
+=
+=
+=
+=
+@pe-20-24
+Welche Aufgaben hat der Kunde im Modell der geteilten Verantwortung?
+Zutrittsverwaltung zu den Gebäuden
+Lebenszyklus der Cloud-Hardware
+Konfigurationsverwaltung der eigenen Anwendungen
+Schutz der Netzwerkinfrastruktur
+Konfiguration der Security Groups
+! Fragwürdig: „Wähle zwei“ fehlt; neben C ist auch E Kundenaufgabe.
+@pe-20-25
+Welcher Support-Plan ist für produktive Workloads mit 1 Stunde Antwortzeit und Zugang zu Infrastructure Event Management gedacht?
+=
+=
+=
+=
+@pe-20-26
+Mehrere EC2-Instances greifen gleichzeitig auf ein gemeinsames Dateisystem zu. <br/> Welcher Speicherservice passt?
+=
+=
+=
+=
+@pe-20-27
+Eine Webanwendung nutzt Elastic Load Balancer, EC2 und RDS. <br/> Welche Sicherheitsmaßnahmen sind Aufgabe von AWS? (Wähle zwei.)
+Security Group und NACL für EC2 konfigurieren
+Virenscan auf EC2-Instances ausführen
+Verbindung zwischen EC2 und Load Balancer verschlüsseln
+Die neuesten Sicherheitspatches auf der RDS-Instance einspielen
+Schutz vor IP-Spoofing und Packet Sniffing
+@pe-20-28
+Was ist der Vorteil von Elastizität in der AWS Cloud?
+Rechenkapazität automatisch anpassen, um die Leistung zu halten.
+AWS die günstigsten Services automatisch wählen lassen.
+Speicherkosten durch automatisches Archivieren senken.
+Verkehr automatisch auf mehrere Regionen verteilen.
+@pe-20-29
+Die laufenden Preissenkungen der AWS Cloud kommen durch?
+Größenvorteile (Economies of Scale)
+Pay-as-you-go-Preise
+Preise für reservierten Speicher
+die globale AWS-Infrastruktur
+@pe-20-30
+Die laufenden Preissenkungen der AWS Cloud kommen durch?
+Pay-as-you-go-Preise
+die globale AWS-Infrastruktur
+Größenvorteile (Economies of Scale)
+Preise für reservierten Speicher
+@pe-20-31
+Ein Cloud Practitioner findet im Cost and Usage Report ein Abrechnungsproblem. <br/> Was tun?
+Beim AWS Support einen Abrechnungsfall mit Details eröffnen.
+Eine Preisanwendung auf einer EC2-Instance bereitstellen.
+Daten zum Problem in einen privaten S3-Bucket hochladen.
+Ein neues Dashboard in Amazon QuickSight erstellen.
+@pe-20-32
+Was macht der AWS Simple Monthly Calculator?
+Er schätzt die Monatsrechnung nach erwarteter Nutzung
+Er vergleicht eigene Kosten mit Colocation
+Er schätzt die CPU-Auslastung
+Er schätzt den Stromverbrauch eigener Rechenzentren
+! Der Simple Monthly Calculator ist eingestellt; heute nutzt man den AWS Pricing Calculator.
+@pe-20-33
+Wer patcht bei Amazon RDS das Gast-Betriebssystem?
+Der Datenbankadministrator des Kunden
+Managed-Partner
+AWS Support
+Das AWS-Produktteam
+@pe-20-34
+Welche Services kann man mit AWS Auto Scaling skalieren? (Wähle zwei.)
+=
+Amazon DynamoDB
+=
+=
+=
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-20-35
+Welche Vorteile hat AWS Global Accelerator? (Wähle zwei.)
+Höhere Haltbarkeit der Daten
+Bessere Verfügbarkeit der Anwendungen
+Geringere Latenz beim Zugriff auf Anwendungen
+Niedrigere Kosten für Services
+Höhere Sicherheit der Daten
+@pe-20-36
+Wer Hilfe bei der Abrechnung braucht und ein gesperrtes Konto reaktivieren will, stellt die Anfrage an?
+einen AWS Solutions Architect
+AWS Abuse
+den AWS Support
+das AWS-Support-Forum
+@pe-20-37
+Welche Best Practice nutzt Elastizität und Agilität der Cloud?
+Die Anwendung in lose gekoppelte Komponenten zerlegen
+Dynamisch und vorausschauend nach Bedarf skalieren
+In einem Rechenzentrum mit physischem Zugang aufbauen
+Kapazität nach früherer Nutzung und theoretischen Spitzen bereitstellen
+@pe-20-38
+Was hilft Nutzern beim Umzug in die Cloud, Kosten zu optimieren?
+Hardware kaufen, bevor man sie braucht
+Nur zahlen, was man nutzt
+Cloud-Ressourcen von Hand bereitstellen
+Für die maximal mögliche Last kaufen
+@pe-20-39
+Welcher Service erfasst vor der Migration eigene Server, ihre Abhängigkeiten und Leistungswerte?
+=
+=
+AWS Application Discovery Service
+=
+! Antwort C ist in der Quelle abgeschnitten.
+@pe-20-40
+Was kann man mit den AWS-Kostenverwaltungswerkzeugen tun? (Wähle zwei.)
+S3-Daten in eine günstigere Speicherklasse verschieben.
+Bei Budgetüberschreitung alle Ressourcen automatisch beenden.
+Automatisch auf Reserved oder Spot wechseln.
+AWS-Kosten nach Tag, Service und verknüpftem Konto aufschlüsseln.
+Budgets anlegen und bei Überschreitung benachrichtigt werden.
+@pe-20-41
+Im Modell der geteilten Verantwortung liegt Sicherheit und Patchen des Gast-Betriebssystems bei?
+AWS Support
+dem Kunden
+AWS Config
+AWS Systems Manager
+@pe-20-42
+Mit welchem Service legt man kostenlos AWS-Benutzer und -Gruppen an und gibt ihnen sicheren Zugriff?
+=
+=
+AWS Firewall Manager
+=
+@pe-20-43
+Welcher Service zeigt zentral den Fortschritt von Anwendungsmigrationen über mehrere Werkzeuge?
+=
+=
+=
+=
+@pe-20-44
+Welcher Service wandelt Text in natürlich klingende Sprache um?
+=
+=
+=
+=
+@pe-20-45
+Was ist ein Grundprinzip für hochverfügbare Anwendungen in der AWS Cloud?
+Eine serverlose Architektur verwenden
+Alle Komponenten mit Open-Source-Code bauen
+Auto Scaling in jede Anwendung einbauen
+Davon ausgehen, dass jede Komponente ausfallen kann
+@pe-20-46
+Ein Nutzer braucht einen Bericht zu wichtigen Sicherheitsprüfungen: <br/> (S3-Bucket-Berechtigungen, MFA für den Root-Benutzer, Security Groups mit unbeschränktem Zugriff.) <br/> Wo steht das alles an einer Stelle?
+AWS-Trusted-Advisor-Bericht
+CloudTrail Trails
+IAM Credential Report
+Amazon-QuickSight-Dashboard
+@pe-20-47
+Welches EC2-Preismodell erfüllt Softwarelizenzen pro CPU-Kern?
+=
+=
+=
+=
+@pe-20-48
+Womit werden Kopien von Inhalten zwischengespeichert, um sie weltweit schneller zu liefern?
+AWS-Regionen
+Edge-Standorte
+Availability Zones
+Rechenzentren
+@pe-20-49
+Mit AWS Config Änderungen aufzeichnen und bewerten, um Nachverfolgbarkeit zu schaffen, gehört zu welcher Säule?
+Sicherheit
+Leistungseffizienz
+Betriebliche Exzellenz
+Kostenoptimierung

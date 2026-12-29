@@ -1,0 +1,623 @@
+@pe-9-1
+Ein Administrator muss eine verbreitete IT-Lösung schnell bereitstellen und sofort nutzen. Wo findet er Hilfe?
+Dokumentation zum AWS Well-Architected Framework.
+AWS Quick Start Referenzbereitstellungen.
+=
+=
+@pe-9-2
+Was ist ein Vorteil von Amazon RDS?
+Es skaliert Datenbanken automatisch bei Last.
+Es bietet 99,99999999999 % Zuverlässigkeit und Haltbarkeit.
+Es vereinfacht die Verwaltung relationaler Datenbanken.
+Nutzer können CPU und RAM dynamisch anpassen.
+@pe-9-3
+Auf welchem AWS-Service kann man eine selbst verwaltete relationale Datenbank betreiben?
+=
+=
+=
+=
+@pe-9-4
+Jemand will zwei zusätzliche EC2-Instances starten, um die Verfügbarkeit zu erhöhen. Was ist richtig?
+Als Spot-Instances in derselben Region, aber in verschiedenen Availability Zones starten.
+In mehreren Regionen, aber in derselben Availability Zone starten.
+Über mehrere Availability Zones einer Region verteilt starten.
+Als Reserved Instances in derselben Region und derselben Availability Zone starten.
+@pe-9-5
+Womit beschränkt man den Zugriff auf einen S3-Bucket auf bestimmte Benutzer?
+=
+=
+Ein Schlüsselpaar (öffentlich/privat) im AWS-Konto.
+IAM-Richtlinien (Policies).
+@pe-9-6
+Womit verbindet ein Unternehmen eine Amazon VPC mit dem eigenen Rechenzentrum? (Wähle ZWEI)
+=
+=
+=
+Amazon Redshift Data Warehouse.
+@pe-9-7
+Mit welchem AWS-Service oder welcher Funktion überwacht man die CPU-Auslastung?
+=
+=
+=
+=
+@pe-9-8
+Welche Aufgabe übernimmt AWS im Modell der geteilten Verantwortung?
+Die Firmware der EC2-Hosts aktualisieren.
+Daten bei der Übertragung verschlüsseln.
+Betriebssysteme aktualisieren.
+Personen und Services Zugriff gewähren.
+@pe-9-9
+Welche Sicherheitsangebote sind kostenlos?
+AWS Professional Services um einen Workshop bitten.
+Den AWS Support anrufen.
+Foren, Blogs und Whitepapers nutzen.
+AWS-Kurse an einer örtlichen Universität besuchen.
+@pe-9-10
+Welcher Speicherservice ist eine günstige Möglichkeit, statische Websites zu hosten?
+=
+=
+=
+=
+@pe-9-11
+Was ist laut Modell der geteilten Verantwortung allein Aufgabe von AWS?
+Anwendungssicherheit.
+Verwaltung der Edge-Standorte.
+Patch-Verwaltung.
+Daten auf Kundenseite.
+@pe-9-12
+Welche sind Säulen des AWS Well-Architected Framework? (Wähle ZWEI)
+Sicherheit (Security).
+Mehrere Availability Zones.
+Nutzung von Verschlüsselung.
+Leistungseffizienz (Performance Efficiency).
+Hohe Verfügbarkeit.
+@pe-9-13
+Welcher AWS-Service erkennt Security Groups, die uneingeschränkten Zugriff auf Ressourcen erlauben?
+=
+=
+Amazon-CloudWatch-Überwachung.
+=
+@pe-9-14
+Welche Entwurfsprinzipien werden empfohlen, wenn man eine große monolithische Anwendung neu aufbaut? (Wähle ZWEI)
+Lose Kopplung umsetzen.
+Von Hand überwachen.
+Auf einzelne Komponenten verlassen.
+Feste Server verwenden.
+Auf Skalierbarkeit auslegen.
+@pe-9-15
+Was ist ein zentrales Entwurfsprinzip für Cloud-Anwendungen?
+Elastizität umsetzen.
+Den Scrum-Entwicklungsprozess nutzen.
+Kapazität für die Spitzenlast bereitstellen.
+Die größtmögliche Instance verwenden.
+@pe-9-16
+Ein Unternehmen betreibt mehrere relationale Datenbanken auf EC2. Monatlich gibt es neue Sicherheitspatches des Herstellers. Wie spielt man sie am EFFIZIENTESTEN ein?
+Mit AWS Systems Manager das Patchen nach Zeitplan automatisieren.
+Automatisches Patchen für die Instances in der RDS-Konsole aktivieren.
+Sich monatlich mit jeder Instance verbinden und die Patches des Herstellers einspielen.
+In AWS Config eine Regel für die Instances und den geforderten Patch-Stand anlegen.
+@pe-9-17
+Womit können Entwickler aus Anwendungscode auf AWS-Services zugreifen?
+=
+=
+=
+AWS Management Console.
+@pe-9-18
+Welche AWS-Eigenschaft senkt die Gesamtkosten (TCO) des Kunden?
+Modell der geteilten Verantwortung.
+Elastisches Computing.
+Verschlüsselung.
+Eigene Hardware je Kunde (Single Tenancy).
+@pe-9-19
+Was ist ein Vorteil der AWS Cloud?
+Lockere Sicherheit nimmt den Verwaltungsaufwand ab.
+Man kann sich auf umsatzbringende Tätigkeiten konzentrieren.
+Kontrolle über die Netzwerkhardware der Cloud.
+Auswahl bestimmter Hardwarehersteller.
+@pe-9-20
+Welche sind Kategorien von AWS Trusted Advisor? (Wähle ZWEI)
+Speicherkapazität.
+Leistung (Performance).
+Infrastruktur.
+Instance-Nutzung.
+Fehlertoleranz (Fault Tolerance).
+@pe-9-21
+Was ist Amazon CloudWatch?
+Ein Code-Repository mit anpassbaren Build- und Commit-Funktionen.
+Ein Speicher für Sicherheitskonfigurationen mit Bedrohungsanalyse.
+Ein Metrik-Speicher mit anpassbaren Schwellenwerten und Benachrichtigungswegen.
+Ein Regelspeicher einer Web Application Firewall mit automatischer Schwachstellenabwehr.
+@pe-9-22
+Mit welchem verwalteten Service kommunizieren Milliarden vernetzter Geräte sicher über MQTT, HTTP oder WebSockets mit Cloud-Anwendungen?
+=
+=
+=
+=
+@pe-9-23
+Was ist eine gemeinsame Kontrolle (shared control) von Kunde und AWS?
+Sicherheit der Zonen.
+Prüfung der Rechenzentren.
+Physische Kontrollen.
+Patch-Verwaltung.
+@pe-9-24
+Mit welchem AWS-Service bezahlt man Rechnungen und überwacht Nutzung und Budget?
+=
+=
+=
+Consolidated Billing pro Konto.
+@pe-9-25
+Wie profitieren Kunden von den großen Größenvorteilen (Economies of Scale) von Amazon?
+Durch regelmäßige Preissenkungen dank Amazons Effizienz.
+Durch Hoch- und Herunterskalieren bei Bedarf.
+Durch zuverlässigere Hardware der EC2-Instances.
+Durch neue Instance-Typen mit neuester Hardware.
+@pe-9-26
+Welche AWS-Funktion lässt ein Unternehmen Mengenstaffeln über mehrere Mitgliedskonten nutzen?
+=
+Consolidated Billing (konsolidierte Abrechnung).
+Reserved Instances mit kompletter Vorauszahlung.
+=
+@pe-9-27
+Womit erweitert man eine eigene (On-Premises-)Architektur in die AWS Cloud? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-9-28
+Welcher Service skaliert automatisch mit steigendem Web-Verkehr?
+=
+=
+=
+=
+@pe-9-29
+Welcher Service bietet praktisch unbegrenzten, sehr haltbaren Objektspeicher?
+=
+=
+=
+=
+@pe-9-30
+Was sollte ein Kunde nutzen, um eine Anwendung hochverfügbar zu machen?
+Rechenzentren.
+=
+=
+=
+@pe-9-31
+Womit blockiert man bei einer Webanwendung Anfragen aus einem bestimmten Netzwerk? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-9-32
+Was ist ein Entwurfsprinzip für Cloud-Architekturen?
+Monolithische Systeme bauen.
+Kommerzielle Datenbanksoftware nutzen.
+Vertikal statt horizontal skalieren.
+Komponenten lose koppeln.
+@pe-9-33
+Welcher Service ermöglicht Risikoprüfungen, indem er Kontoaktivitäten laufend protokolliert, auch Aktionen in Konsole und SDKs?
+=
+=
+=
+=
+@pe-9-34
+Welcher Service bietet jederzeit Zugriff auf Dokumente zu AWS-Sicherheit und -Compliance?
+=
+=
+=
+=
+@pe-9-35
+Welche sind finanzielle Vorteile von AWS? (Wähle ZWEI)
+Niedrigere Gesamtkosten (TCO).
+Höhere Investitionsausgaben (CapEx).
+Niedrigere Betriebsausgaben (OpEx).
+Zahlungsaufschub für Start-ups.
+Geschäftskredite für Start-ups.
+@pe-9-36
+Welcher AWS-Service kann eine statische Website ausliefern?
+=
+=
+=
+=
+@pe-9-37
+Was bringt die AWS Cloud Unternehmen mit Kunden in vielen Ländern? (Wähle ZWEI)
+Anwendungen lassen sich in mehreren Regionen bereitstellen, um die Latenz zu senken.
+Amazon Translate übersetzt Websites von Drittanbietern automatisch.
+Amazon CloudFront hat viele Edge-Standorte weltweit, die die Latenz senken.
+Mit Amazon Comprehend antworten Anwendungen in vielen Sprachen.
+Elastic Load Balancing verteilt Web-Verkehr auf mehrere Regionen weltweit.
+@pe-9-38
+Was sind Hauptbestandteile der globalen AWS-Infrastruktur? (Wähle ZWEI)
+=
+=
+Regionen.
+Resource Groups.
+Availability Zones.
+@pe-9-39
+Wofür ist der Kunde im Modell der geteilten Verantwortung zuständig?
+Physische Zugangskontrollen.
+Datenverschlüsselung.
+Sichere Entsorgung von Speichergeräten.
+Umgang mit Umweltrisiken.
+@pe-9-40
+Jede Abteilung hat ein eigenes AWS-Konto. Wie aktiviert man die konsolidierte Abrechnung?
+Alle Rechnungen in einen S3-Bucket legen, nach Redshift laden und einen Bericht erstellen.
+Den AWS Support um eine Monatsrechnung bitten.
+Auf jedem Konto AWS Budgets nutzen und nur bis zum Budget zahlen.
+Vom zahlenden Konto aus eine AWS Organization erstellen und die anderen Konten einladen.
+@pe-9-41
+Welche Kosten gehören zum Vergleich der Gesamtkosten (TCO) von AWS und eigenem Rechenzentrum?
+Softwareentwicklung.
+Lizenzen für Antivirensoftware.
+Projektmanagement.
+Sicherheit des Rechenzentrums.
+@pe-9-42
+Was ist der Vorteil verwalteter Services wie ElastiCache und RDS?
+Sie sind leistungsfähiger als selbst verwaltete Services.
+Der Kunde muss Instance-Typ und -Größe nicht optimieren.
+Der Kunde muss ausfallende Instances überwachen und ersetzen.
+Sie vereinfachen das Patchen und Aktualisieren der Betriebssysteme.
+@pe-9-43
+Welche Services kann man in hybriden AWS-Architekturen nutzen? (Wähle ZWEI)
+=
+=
+Standardmetriken von Amazon CloudWatch.
+=
+=
+@pe-9-44
+Welche Aussage beschreibt Elastic Load Balancing am besten?
+Es verteilt eingehenden Anwendungsverkehr auf eine oder mehrere EC2-Instances.
+Es passt die Anzahl der EC2-Instances automatisch an den Verkehr an.
+Es übersetzt einen Domainnamen per DNS in eine IP-Adresse.
+Es sammelt Metriken der verbundenen EC2-Instances.
+@pe-9-45
+Welches ist ein schneller und zuverlässiger NoSQL-Datenbankservice?
+=
+=
+=
+=
+@pe-9-46
+Über welchen AWS-Service bekommst du Compliance-Berichte und Zertifikate?
+=
+=
+=
+=
+@pe-9-47
+Welche AWS-Services sind global statt regional? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-9-48
+Wie wendet man einfach gemeinsame Zugriffsregeln auf viele Benutzer an?
+Eine IAM-Richtlinie auf einen Amazon-Cognito-Benutzerpool anwenden.
+Eine IAM-Richtlinie auf eine IAM-Rolle anwenden.
+Allen IAM-Benutzern mit demselben Workload dieselbe Richtlinie geben.
+Eine IAM-Richtlinie auf eine IAM-Gruppe anwenden.
+@pe-9-49
+Was ist ein wichtiges Entwurfsprinzip für Cloud-Anwendungen?
+Mehrere Availability Zones nutzen.
+Eng gekoppelte Komponenten verwenden.
+Open-Source-Software nutzen.
+Zusätzliche Kapazität bereitstellen.
+@pe-9-50
+Mit welchem Service fasst ein Unternehmen die Nutzung mehrerer Konten zusammen, um Mengenrabatte zu erhalten?
+=
+=
+=
+=
+@pe-10-1
+Womit kann ein Kunde einen neuen Amazon-RDS-Cluster starten? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-10-2
+Welches Reserved-Instance-Preismodell spart im Schnitt am meisten gegenüber On-Demand?
+1 Jahr, keine Vorauszahlung, Standard RI.
+3 Jahre, komplette Vorauszahlung, Standard RI.
+3 Jahre, keine Vorauszahlung, Convertible RI.
+1 Jahr, komplette Vorauszahlung, Convertible RI.
+@pe-10-3
+Welche Funktionen hat Amazon CloudWatch Logs? (Wähle ZWEI)
+Zusammenfassungen durch Amazon SNS.
+Überwachung in Echtzeit.
+Kostenlose Analysen mit Amazon Elasticsearch Service.
+Einstellbare Aufbewahrungsdauer.
+Kostenlos.
+@pe-10-4
+Welches ist ein von AWS verwalteter Rechenservice?
+=
+=
+=
+=
+@pe-10-5
+Ein Unternehmen will weniger physische Rechner zum Ausführen von Code brauchen. Welcher Service ermöglicht serverlose Architekturen?
+=
+=
+=
+=
+@pe-10-6
+Was ist im Modell der geteilten Verantwortung Aufgabe des Kunden?
+Die zugrunde liegende Infrastruktur patchen.
+Physische Sicherheit.
+Amazon-EC2-Instances patchen.
+Die Netzwerkinfrastruktur patchen.
+@pe-10-7
+Wer ist laut Modell der geteilten Verantwortung für das Konfigurationsmanagement zuständig?
+Es gehört nicht zum Modell der geteilten Verantwortung.
+Allein AWS.
+AWS und Kunde gemeinsam.
+Allein der Kunde.
+@pe-10-8
+Welcher Sicherheitsservice erkennt und klassifiziert automatisch sensible Daten oder geistiges Eigentum auf AWS?
+=
+=
+=
+=
+@pe-10-9
+Was beschreibt das AWS-Preismodell am BESTEN? (Wähle ZWEI)
+Variable Kosten.
+Geplant.
+Colocation (angemieteter Rechenzentrumsplatz).
+Feste Laufzeit.
+Pay-as-you-go (Zahlen nach Nutzung).
+@pe-10-10
+Welcher Machine-Learning-Service liest automatisch Drucktext, Handschrift, Formulare und Tabellen aus gescannten Dokumenten aus?
+=
+=
+=
+=
+@pe-10-11
+Ein Kunde nutzt mehrere AWS-Konten mit getrennter Abrechnung. Wie bekommt er Mengenrabatte, ohne die Ressourcen stark zu ändern?
+Ein globales Konto anlegen und alle Ressourcen dorthin verschieben.
+Consolidated Billing von AWS Organizations nutzen.
+Reserved Instances für drei Jahre im Voraus kaufen.
+Den Enterprise Support Plan buchen, um Mengenrabatte zu bekommen.
+@pe-10-12
+Welches EC2-Preismodell bietet den GRÖSSTEN Rabatt gegenüber On-Demand?
+Reserved Instances, komplett im Voraus bezahlt, 3 Jahre.
+Reserved Instances, komplett im Voraus bezahlt, 1 Jahr.
+Reserved Instances ohne Vorauszahlung, 3 Jahre.
+Reserved Instances mit teilweiser Vorauszahlung, 1 Jahr.
+@pe-10-13
+Welche Services eignen sich zum Lesen und Schreiben sich ständig ändernder Daten? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-10-14
+Mit welchem AWS-Service sieht man, wie sich eine Ressource im Lauf der Zeit verändert hat?
+=
+=
+=
+=
+@pe-10-15
+Wie sollte eine Anwendung laut Best Practices für die AWS Cloud entworfen sein?
+Selten gekoppelte Komponenten verwenden.
+Lose gekoppelte Komponenten verwenden.
+Eng gekoppelte Komponenten verwenden.
+Häufig gekoppelte Komponenten verwenden.
+@pe-10-16
+Welche Leistungen enthält der AWS Business Support Plan? (Wähle ZWEI)
+24/7-Hilfe per Live-Chat oder Telefon.
+Betreuung durch einen eigenen Technical Account Manager.
+Unbegrenzte Anzahl von Fällen und Kontakten.
+15 Minuten Antwortzeit bei Ausfall des Produktivsystems.
+Jährliche Betriebsprüfungen mit AWS Solutions Architects.
+@pe-10-17
+Welches ist ein von AWS verwalteter DNS-Webservice?
+=
+=
+=
+=
+@pe-10-18
+Vorgaben zu Compliance und Softwarelizenzen verlangen einen physischen Server. Welches EC2-Preismodell erfüllt das?
+=
+=
+=
+=
+@pe-10-19
+Bei welchem RI-Modell kann man Eigenschaften ändern, solange der Tausch RIs mit gleichem oder höherem Wert ergibt?
+=
+=
+=
+=
+@pe-10-20
+Welcher Service speichert häufige Datenbankabfrage-Ergebnisse und entlastet so die Datenbank?
+=
+=
+=
+=
+@pe-10-21
+Wann sollte ein Unternehmen EC2 Spot-Instances nutzen? (Wähle ZWEI)
+Für sensible Datenbankanwendungen.
+Für fehlertolerante, flexible Anwendungen.
+Für nicht produktive Anwendungen.
+Für zustandsbehaftete Workloads.
+Für Anwendungen ohne Unterbrechung.
+@pe-10-22
+Welche AWS-Werkzeuge helfen beim Schätzen von Kosten? (Wähle drei)
+=
+=
+Detaillierter Abrechnungsbericht.
+Kostenzuordnungs-Tags.
+=
+! Fragwürdig: TCO Calculator und Simple Monthly Calculator sind eingestellt; heute nutzt man den AWS Pricing Calculator.
+@pe-10-23
+Ein Unternehmen will sich nicht um Rechenkapazität kümmern. Welcher Service fügt EC2-Instances je nach Bedarf automatisch hinzu oder entfernt sie?
+=
+=
+=
+=
+@pe-10-24
+Was ist der niedrigste Support-Plan, der Infrastructure Event Management ohne Aufpreis enthält?
+=
+=
+=
+=
+@pe-10-25
+Wofür werden Access Keys in AWS IAM verwendet?
+Zum Anmelden an der AWS Management Console.
+Für programmgesteuerte Aufrufe der AWS APIs.
+Zum Anmelden an EC2-Instances.
+Zum Authentifizieren an AWS-CodeCommit-Repositories.
+@pe-10-26
+Mit welchem Service fragt man Daten direkt in Amazon S3 mit Standard-SQL ab?
+=
+=
+=
+=
+@pe-10-27
+Wie verkürzt AWS die Bereitstellungszeit für IT-Ressourcen?
+Mit einer Online-Ticket-Plattform für Ressourcenanfragen.
+Ressourcen lassen sich per Programm bereitstellen.
+Durch Automatisieren der Anfragen aus der Lieferantenliste.
+Durch automatische Codeprüfung.
+@pe-10-28
+Womit kann man Informationen über Aktivitäten im AWS-Konto sammeln? (Wähle ZWEI)
+=
+=
+=
+=
+=
+@pe-10-29
+Was sind Eigenschaften von Amazon S3? (Wähle ZWEI)
+Ein Netzwerkdateisystem.
+Ein lokaler Dateispeicher.
+Ein Objektspeicher.
+Ein globales Dateisystem.
+Ein sehr haltbares Speichersystem.
+@pe-10-30
+Jemand will wissen, was beim Umzug vom eigenen Rechenzentrum zu AWS gespart werden kann. Welches Werkzeug passt?
+=
+=
+=
+=
+! Der TCO Calculator ist eingestellt; heute nutzt man Migration Evaluator.
+@pe-10-31
+Welcher Service gehört zur serverlosen AWS-Plattform?
+=
+=
+=
+=
+@pe-10-32
+Womit können Unternehmen Ausgaben detailliert verfolgen und kategorisieren?
+Kostenzuordnungs-Tags (Cost Allocation Tags).
+=
+Kosten- und Nutzungswarnungen von AWS Budgets.
+Consolidated Billing.
+@pe-10-33
+Was prüft AWS-Umgebungen auf Sparmöglichkeiten und bessere Systemleistung?
+Detaillierte Abrechnung.
+=
+=
+Consolidated Billing.
+@pe-10-34
+Webserver auf EC2 greifen auf eine alte Anwendung im Firmenrechenzentrum zu. Wie heißt dieses Modell?
+Hybride Architektur.
+Infrastructure as a Service.
+Cloud-native.
+Partnernetzwerk.
+@pe-10-35
+Welche Technik passt die Rechenkapazität an wechselnde Last an?
+Lastverteilung.
+Automatisches Failover.
+Round Robin (reihum verteilen).
+Auto Scaling.
+@pe-10-36
+Welcher AWS-Service ist eine verwaltete NoSQL-Datenbank?
+=
+=
+=
+Amazon RDS für MariaDB.
+@pe-10-37
+Welche Beziehung zwischen Regionen, Availability Zones und Edge-Standorten ist richtig?
+Edge-Standorte enthalten Regionen.
+Rechenzentren enthalten Regionen.
+Availability Zones enthalten Edge-Standorte.
+Regionen enthalten Availability Zones.
+@pe-10-38
+Welches Vorgehen zum Umwandeln vieler Videodateien entspricht den AWS-Architekturprinzipien?
+Dedizierte Hardware verwenden.
+Viele Instances parallel verwenden.
+Eine große Instance außerhalb der Stoßzeiten verwenden.
+Einen großen GPU-Instance-Typ verwenden.
+@pe-10-39
+Womit kann man eine Microsoft-SQL-Server-Datenbank betreiben? (Wähle ZWEI)
+=
+=
+=
+Amazon Redshift.
+=
+@pe-10-40
+Mit welcher IAM-Funktion greifen Entwickler über die AWS CLI auf Services zu?
+Benutzername und Passwort.
+API-Schlüssel.
+Zugriffsschlüssel (Access Keys).
+SSH-Schlüssel.
+@pe-10-41
+Wofür ist der Nutzer bei Workloads auf AWS voll verantwortlich?
+Die zugrunde liegende Infrastruktur warten.
+Kontrollen zum Lenken des Anwendungsverkehrs einrichten.
+Physische und Umgebungskontrollen pflegen.
+Die Infrastrukturkomponenten patchen.
+@pe-10-42
+Welcher Support-Plan enthält einen eigenen Technical Account Manager?
+=
+=
+=
+=
+@pe-10-43
+Wie spart Amazon Rekognition Zeit?
+Es kann Millionen Bilder automatisch verkleinern.
+Es erkennt automatisch Objekte auf Bildern.
+Es lässt Menschen über Mechanical Turk auf Erkennungsaufgaben bieten.
+Es versieht Bilder automatisch mit Wasserzeichen.
+@pe-10-44
+Womit skaliert man eine Anwendung automatisch, ohne Kapazität planen zu müssen?
+=
+=
+Audit-Protokolle von AWS CloudTrail.
+=
+! Fragwürdig: „ohne Kapazitätsplanung“ passt besser zu AWS Lambda (Antwort B) als zur angegebenen Lösung.
+@pe-10-45
+Welchen Vorteil hat Amazon RDS gegenüber klassischer Datenbankverwaltung?
+AWS verwaltet die Daten in den Tabellen.
+AWS übernimmt die Wartung des Betriebssystems.
+AWS verwaltet den Datenbanktyp.
+AWS vergrößert die Instance-Typen automatisch bei Bedarf.
+@pe-10-46
+In einer Web-Anwendung führt der Ausfall einer Komponente zum Ausfall der ganzen Anwendung. Welches Cloud-Entwurfsprinzip löst das?
+Die EC2-Ressourcen verdoppeln, um die Fehlertoleranz zu erhöhen.
+Elastizität umsetzen, um bei Bedarf zu skalieren.
+Komponenten entkoppeln und isolieren, damit jede auch ohne die anderen funktioniert.
+Mehrere EC2-Instances parallel für bessere Leistung betreiben.
+@pe-10-47
+Ein Kunde will einen neuen Workload auf AWS bauen, hat aber keine AWS-Fachkenntnisse im Haus. Welches AWS-Programm hilft?
+=
+AWS Partner Network Technology Partners.
+AWS Partner Network Consulting Partners.
+=
+@pe-10-48
+Welcher Service speichert Objekte, liefert sie sofort und bietet Versionierung und Lifecycle?
+=
+=
+=
+=
+@pe-10-49
+Workloads über mehrere Availability Zones zu verteilen unterstützt welches Entwurfsprinzip?
+Auf Agilität auslegen.
+Elastizität umsetzen.
+Automatisierung umsetzen.
+Auf Ausfälle auslegen (Design for Failure).
+@pe-10-50
+Mit welchem Service verwaltet ein Kunde mehrere AWS-Konten zentral?
+=
+=
+=
+=

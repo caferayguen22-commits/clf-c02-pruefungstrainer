@@ -53,10 +53,15 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:6px 4px;b
 </head>
 <body>
 <div class="wrap" id="app"></div>
-<div class="wrap"><p style="color:var(--mute);font-size:13px;margin:0 0 24px">Inoffizielles Lernmaterial / Unofficial study material. Selbst geschriebene Übungsfragen, keine echten AWS-Prüfungsfragen, ohne Gewähr. Not affiliated with or endorsed by AWS. Dein Fortschritt wird nur in deinem Browser gespeichert.</p></div>
+<div class="wrap"><p style="color:var(--mute);font-size:13px;margin:0 0 24px">Inoffizielles Lernmaterial / Unofficial study material. Keine echten AWS-Prüfungsfragen, ohne Gewähr. Prüfungen 1–23: <a href="https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes">kananinirav/AWS-Certified-Cloud-Practitioner-Notes</a> (MIT), deutsche Übersetzung KI-gestützt. Not affiliated with or endorsed by AWS. Dein Fortschritt wird nur in deinem Browser gespeichert.</p></div>
 <script src="fragen.js"></script>
+<script src="pruefungen.js"></script>
 <script>
 const DOM = {C:["Cloud-Konzepte","Cloud Concepts",24],S:["Sicherheit & Compliance","Security & Compliance",30],T:["Technologie & Services","Cloud Technology & Services",34],B:["Abrechnung & Support","Billing, Pricing & Support",12]};
+const PNAME = ["Prüfungssimulation","Practice exam"];
+const PMAP = {}; PRUEFUNGEN.forEach(p=>p.fragen.forEach(f=>{f.d="P";PMAP[f.id]=f;}));
+const frage = id => typeof id==="number" ? FRAGEN[id] : PMAP[id];
+const dname = (d,i) => d==="P" ? PNAME[i] : DOM[d][i];
 const $ = s => document.querySelector(s);
 const app = $("#app");
 const LS = {
@@ -90,8 +95,8 @@ function home(){
   clearInterval(timerId);
   S = null;
   const total = FRAGEN.length;
-  const seen = Object.keys(stats).length;
-  const wrongIds = Object.entries(stats).filter(([id,s])=>s.w>0 && s.w>=s.r).map(([id])=>+id);
+  const seen = Object.keys(stats).filter(k=>/^\d+$/.test(k)).length;
+  const wrongIds = Object.entries(stats).filter(([id,s])=>/^\d+$/.test(id) && s.w>0 && s.w>=s.r).map(([id])=>+id);
   const last = history.slice(-5).reverse();
   app.innerHTML = `
   <h1>CLF-C02 Prüfungstrainer</h1>
@@ -103,18 +108,19 @@ function home(){
     <div class="card"><button class="mode" onclick="startPractice('wrong')" ${wrongIds.length?"":"disabled"}><b>Nur meine Fehler (${wrongIds.length})</b><span>Fragen, die du öfter falsch als richtig hattest</span></button></div>
     <div class="card"><button class="mode" onclick="startPractice('new')" ${seen<total?"":"disabled"}><b>Noch nicht gesehen (${total-seen})</b><span>Nur Fragen, die du noch nie beantwortet hast</span></button></div>
   </div>
+  ${pruefKarte()}
   <div class="card"><h2>Üben nach Bereich</h2><div class="row">${Object.entries(DOM).map(([k,v])=>`<button onclick="startPractice('${k}')">${v[0]} (${FRAGEN.filter(q=>q.d===k).length})</button>`).join("")}</div></div>
-  <div class="card"><h2>Letzte Prüfungen</h2>${last.length?`<table><tr><th>Datum</th><th>Richtig</th><th>Punkte*</th><th>Ergebnis</th></tr>${last.map(h=>`<tr><td>${h.date}</td><td>${h.correct}/${h.total}</td><td>${h.score}</td><td class="${h.score>=700?"pass":"fail"}">${h.score>=700?"bestanden":"nicht bestanden"}</td></tr>`).join("")}</table>`:`<p class="hint">Noch keine Prüfung gemacht.</p>`}
+  <div class="card"><h2>Letzte Prüfungen</h2>${last.length?`<table><tr><th>Datum</th><th>Richtig</th><th>Punkte*</th><th>Ergebnis</th></tr>${last.map(h=>`<tr><td>${h.date}${h.name?" · "+h.name:""}</td><td>${h.correct}/${h.total}</td><td>${h.score}</td><td class="${h.score>=700?"pass":"fail"}">${h.score>=700?"bestanden":"nicht bestanden"}</td></tr>`).join("")}</table>`:`<p class="hint">Noch keine Prüfung gemacht.</p>`}
     <p class="hint">*Näherung. Die echte Skala (100–1000) wird anders berechnet. Das hier zeigt nur die Richtung.</p>
     <div class="row"><button onclick="resetStats()">Statistik zurücksetzen</button></div></div>
-  <p class="hint">Alles ist selbst geschrieben und keine echte Prüfungsfrage. Neue Fragen: unten in <code>fragen.js</code> anhängen. Die Antwort-Reihenfolge wird bei jeder Frage gemischt, damit du dich nicht auf „immer B“ verlässt.</p>`;
+  <p class="hint">Die ${total} Fragen oben sind selbst geschrieben. Neue Fragen: unten in <code>fragen.js</code> anhängen. Die Antwort-Reihenfolge wird bei jeder Frage gemischt, damit du dich nicht auf „immer B“ verlässt.</p>`;
 }
 function resetStats(){ if(confirm("Statistik und Verlauf wirklich löschen?")){stats={};history=[];LS.set("stats",stats);LS.set("history",history);home();} }
 
 // ---------- Sitzung ----------
 function build(ids, mode, secs){
   S = { mode, secs, left:secs, i:0, items: ids.map(id=>{
-    const q = FRAGEN[id]; const order = shuffle(q.o.map((_,k)=>k));
+    const q = frage(id); const nr = q.o.map((_,k)=>k); const order = PMAP[id] ? nr : shuffle(nr); // Prüfungen 1–23: Quellreihenfolge, damit Buchstaben in Hinweisen stimmen
     return { id, order, sel:[], done:false, flag:false };
   })};
   renderQ();
@@ -136,10 +142,10 @@ function startPractice(kind){
   build(shuffle(ids),"practice",0);
 }
 
-function isCorrect(it){ const q=FRAGEN[it.id]; return it.sel.length===q.a.length && q.a.every(a=>it.sel.includes(a)); }
+function isCorrect(it){ const q=frage(it.id); return it.sel.length===q.a.length && q.a.every(a=>it.sel.includes(a)); }
 
 function renderQ(){
-  const it = S.items[S.i], q = FRAGEN[it.id], exam = S.mode==="exam", multi = q.a.length>1;
+  const it = S.items[S.i], q = frage(it.id), exam = S.mode==="exam", multi = q.a.length>1;
   const answered = exam ? false : it.done;
   const opts = it.order.map((k,pos)=>{
     const sel = it.sel.includes(k), right = q.a.includes(k);
@@ -148,10 +154,10 @@ function renderQ(){
     return `<button class="${cls}" ${answered?"disabled":""} onclick="pick(${k})"><span class="k">${"ABCDEF"[pos]}</span><span>${txt(q.o[k])}</span>${(answered&&right)?'<span class="tag">✓ richtig / correct</span>':""}</button>`;
   }).join("");
   const nav = S.items.map((x,n)=>`<button class="${n===S.i?"cur ":""}${x.sel.length&&(exam||x.done)?"done ":""}${x.flag?"flag":""}" onclick="go(${n})">${n+1}</button>`).join("");
-  const exp = answered ? `<div class="expl"><b>${isCorrect(it)?"Richtig ✓":"Nicht ganz ✗"}</b><br>${txt(q.e)}</div>` : "";
+  const exp = answered ? `<div class="expl"><b>${isCorrect(it)?"Richtig ✓":"Nicht ganz ✗"}</b><br>${q.e?txt(q.e):""}${q.h?`<br>⚠️ ${esc(q.h)}`:""}</div>${kiBlock(it,S.i)}` : "";
   const nOk = S.items.filter(x=>x.done&&isCorrect(x)).length, nDone = S.items.filter(x=>x.done).length;
   app.innerHTML = `
-  <div class="row"><b>${exam?"Prüfung":"Üben"}</b><span class="pill">Frage ${S.i+1} / ${S.items.length}</span><span class="pill">${DOM[q.d][1]}</span>
+  <div class="row"><b>${exam?"Prüfung":"Üben"}</b><span class="pill">Frage ${S.i+1} / ${S.items.length}</span><span class="pill">${dname(q.d,1)}</span>
     <span class="sp"></span>${exam?`<span class="timer ${S.left<300?"low":""}" id="t">${fmt(S.left)}</span>`:`<span class="pill">${nOk}/${nDone} richtig</span>`}</div>
   <div class="bar" style="margin:8px 0"><i style="width:${(S.i+1)/S.items.length*100}%"></i></div>
   <div class="card">
@@ -168,7 +174,7 @@ function renderQ(){
   <div class="card"><div class="nav">${nav}</div></div>`;
 }
 function pick(k){
-  const it=S.items[S.i], q=FRAGEN[it.id];
+  const it=S.items[S.i], q=frage(it.id);
   if (S.mode!=="exam" && it.done) return;
   if (q.a.length>1){ const p=it.sel.indexOf(k); p>=0?it.sel.splice(p,1):(it.sel.length<q.a.length&&it.sel.push(k)); }
   else it.sel=[k];
@@ -189,7 +195,7 @@ function finish(manual){
   if (exam) S.items.forEach(it=>{ it.done=true; record(it); });
   const total=S.items.length, correct=S.items.filter(isCorrect).length;
   const score = Math.round(100 + 900*correct/total);
-  if (exam){ history.push({date:new Date().toLocaleDateString("de-DE"),correct,total,score}); LS.set("history",history); }
+  if (exam){ history.push({date:new Date().toLocaleDateString("de-DE"),name:S.name||"",correct,total,score}); LS.set("history",history); }
   window.__last = S;
   showResult();
 }
@@ -197,26 +203,64 @@ function showResult(){
   const exam = S.mode==="exam";
   const total=S.items.length, correct=S.items.filter(isCorrect).length;
   const score = Math.round(100 + 900*correct/total);
-  const byD={}; S.items.forEach(it=>{const d=FRAGEN[it.id].d;(byD[d]=byD[d]||{c:0,t:0});byD[d].t++;if(isCorrect(it))byD[d].c++;});
+  const byD={}; S.items.forEach(it=>{const d=frage(it.id).d;(byD[d]=byD[d]||{c:0,t:0});byD[d].t++;if(isCorrect(it))byD[d].c++;});
   const wrong = S.items.filter(it=>!isCorrect(it));
   app.innerHTML = `
   <h1>Ergebnis</h1>
   <div class="card"><div class="big ${score>=700?"pass":"fail"}">${exam?score+" / 1000":correct+" / "+total}</div>
     <p>${correct} von ${total} richtig (${Math.round(correct/total*100)} %)${exam?` · ${score>=700?"<b class=pass>bestanden</b>":"<b class=fail>nicht bestanden</b>"} (Näherung, bestanden ab 700)`:""}</p>
-    <table><tr><th>Bereich</th><th>Richtig</th><th>%</th></tr>${Object.entries(byD).map(([d,v])=>`<tr><td>${DOM[d][0]}</td><td>${v.c}/${v.t}</td><td>${Math.round(v.c/v.t*100)} %</td></tr>`).join("")}</table>
-    <div class="row" style="margin-top:12px"><button class="primary" onclick="home()">Zur Startseite</button><button onclick="startExam()">Neue Prüfung</button></div></div>
+    <table><tr><th>Bereich</th><th>Richtig</th><th>%</th></tr>${Object.entries(byD).map(([d,v])=>`<tr><td>${dname(d,0)}</td><td>${v.c}/${v.t}</td><td>${Math.round(v.c/v.t*100)} %</td></tr>`).join("")}</table>
+    <div class="row" style="margin-top:12px"><button class="primary" onclick="home()">Zur Startseite</button>${S.pruefung?`<button onclick="startPruefung(${S.pruefung},'${S.mode}')">Nochmal</button>`:`<button onclick="startExam()">Neue Prüfung</button>`}</div></div>
   <div class="card row"><b>Sprache:</b>${langBar().replace(/setLang\('(\w+)'\)/g,"setLang2('$1')")}</div>
   <h2>${wrong.length?`Falsch beantwortet (${wrong.length})`:"Alles richtig. Stark! 🎉"}</h2>
-  ${wrong.map(it=>reviewCard(it)).join("")}`;
+  ${wrong.map(it=>reviewCard(it,S.items.indexOf(it))).join("")}`;
   window.scrollTo(0,0);
 }
 function setLang2(l){ lang=l; LS.set("lang",l); S=window.__last; showResult(); }
-function reviewCard(it){
-  const q=FRAGEN[it.id];
+function reviewCard(it,n){
+  const q=frage(it.id);
   const o = it.order.map((k,pos)=>{ const sel=it.sel.includes(k), right=q.a.includes(k);
     const cls = right&&sel?"opt ok":sel?"opt bad":right?"opt miss":"opt";
     return `<div class="${cls}" style="cursor:default"><span class="k">${"ABCDEF"[pos]}</span><span>${txt(q.o[k])}</span>${right?'<span class="tag">✓ richtig / correct</span>':""}</div>`; }).join("");
-  return `<div class="card"><div class="q">${txt(q.q)}</div>${o}${it.sel.length?"":`<p class="hint">Nicht beantwortet.</p>`}<div class="expl">${txt(q.e)}</div></div>`;
+  return `<div class="card"><div class="q">${txt(q.q)}</div>${o}${it.sel.length?"":`<p class="hint">Nicht beantwortet.</p>`}${q.e||q.h?`<div class="expl">${q.e?txt(q.e):""}${q.h?`<br>⚠️ ${esc(q.h)}`:""}</div>`:""}${kiBlock(it,n)}</div>`;
+}
+// ---------- Prüfungen 1–23 ----------
+function pruefKarte(){
+  const done = PRUEFUNGEN.reduce((n,p)=>n+p.fragen.filter(f=>stats[f.id]).length,0);
+  const all = PRUEFUNGEN.reduce((n,p)=>n+p.fragen.length,0);
+  return `<div class="card"><h2>Prüfungen 1–${PRUEFUNGEN.length} (${all} Fragen, ${done} beantwortet)</h2>
+  <div class="row"><select id="pnr" style="font:inherit;padding:9px;border-radius:10px">${PRUEFUNGEN.map(p=>`<option value="${p.n}">Prüfung ${p.n} (${p.fragen.length} Fragen)</option>`).join("")}</select>
+  <button class="primary" onclick="startPruefung(+$('#pnr').value,'exam')">Simulieren (mit Zeit)</button>
+  <button onclick="startPruefung(+$('#pnr').value,'practice')">Üben (sofort Feedback)</button></div></div>`;
+}
+function startPruefung(n,mode){
+  const p = PRUEFUNGEN.find(x=>x.n===n);
+  build(p.fragen.map(f=>f.id), mode, mode==="exam"?Math.round(90*60*p.fragen.length/65):0);
+  S.pruefung=n; S.name="Prüfung "+n;
+}
+
+// ---------- KI fragen (lokal über LM Studio) ----------
+const KI_URL = "http://127.0.0.1:1234/v1";
+function kiBlock(it,n){
+  return `<div style="margin-top:10px"><button onclick="kiFragen(${n})">🤖 KI fragen</button><div id="ki${n}" class="hint" style="white-space:pre-wrap;margin-top:8px">${it.ki?esc(it.ki):""}</div></div>`;
+}
+async function kiFragen(n){
+  const sitz = S || window.__last, it = sitz.items[n], q = frage(it.id);
+  const zeige = t => { it.ki=t; const el=$("#ki"+n); if(el) el.textContent=t; };
+  zeige("Die KI überlegt …");
+  try{
+    const m = await (await fetch(KI_URL+"/models")).json();
+    const model = (m.data||[]).map(x=>x.id).find(id=>!/embed/i.test(id));
+    if (!model) return zeige("In LM Studio ist kein Modell geladen.");
+    const opts = it.order.map((k,pos)=>"ABCDEF"[pos]+") "+pair(q.o[k])[1]).join("\n");
+    const res = await fetch(KI_URL+"/chat/completions",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({model,temperature:0.2,max_tokens:600,messages:[
+      {role:"system",content:"Du bist Tutor für die Prüfung AWS CLF-C02. Antworte kurz auf Deutsch. Erkläre, warum die angegebene Lösung richtig ist und die anderen nicht. Wenn du die Lösung für falsch hältst, sag das deutlich."},
+      {role:"user",content:pair(q.q)[1]+"\n"+opts+"\nLösung laut Quelle: "+q.a.map(a=>"ABCDEF"[it.order.indexOf(a)]).sort().join(", ")}]})});
+    if (!res.ok) throw new Error("HTTP "+res.status);
+    const d = await res.json();
+    const t = (d.choices?.[0]?.message?.content||"").replace(/<think>[\s\S]*?<\/think>/g,"").trim();
+    zeige((t||"Keine Antwort erhalten.")+"\n\n(KI-Antworten können falsch sein.)");
+  }catch(e){ zeige("LM Studio nicht erreichbar. In LM Studio: Modell laden, unter „Developer“ den Server starten und „Enable CORS“ einschalten."); }
 }
 home();
 </script>

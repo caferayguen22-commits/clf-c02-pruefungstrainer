@@ -1,0 +1,605 @@
+@pe-15-1
+Welche für die Cloud gebaute relationale Datenbank (MySQL- und PostgreSQL-kompatibel) bietet bis zu 5-fachen Durchsatz von MySQL und 3-fachen von PostgreSQL?
+=
+=
+=
+=
+@pe-15-2
+Welche serverlose, verwaltete NoSQL-Datenbank (Schlüssel-Wert und Dokument) liefert Antworten im einstelligen Millisekundenbereich in jeder Größe?
+=
+=
+=
+=
+@pe-15-3
+Welche DynamoDB-Funktion ist ein Zwischenspeicher im Arbeitsspeicher und senkt Lesezeiten von Milli- auf Mikrosekunden?
+=
+=
+=
+Amazon CloudFront
+@pe-15-4
+Welches verwaltete Data Warehouse im Petabyte-Bereich ist für Online Analytical Processing (OLAP) und komplexe SQL-Analysen optimiert?
+=
+=
+=
+=
+@pe-15-5
+Welcher verwaltete In-Memory-Cache unterstützt Redis OSS, Valkey und Memcached?
+Amazon DynamoDB
+=
+=
+=
+@pe-15-6
+Welche verwaltete Graphdatenbank ist für stark vernetzte Daten wie soziale Netzwerke oder Betrugsringe optimiert?
+=
+=
+=
+=
+@pe-15-7
+Welcher Service migriert Datenbanken mit minimaler Ausfallzeit nach AWS, auch zwischen verschiedenen Datenbanktypen?
+=
+=
+=
+AWS Glue
+@pe-15-8
+Wozu dienen Amazon-RDS-Multi-AZ-Bereitstellungen hauptsächlich?
+Leselastige Workloads über Regionen skalieren
+Speicherkosten um 50 % senken
+NoSQL-Abfragen ausführen
+Hochverfügbarkeit und automatisches Failover
+@pe-15-9
+Wozu dienen Amazon RDS Read Replicas hauptsächlich?
+SQL-Schemas nach NoSQL umwandeln
+Datenbanksicherungen verschlüsseln
+Leselastige Datenbank-Workloads skalieren
+Automatisches synchrones Failover bieten
+@pe-15-10
+Mit welchem Service richtet man ein logisch isoliertes virtuelles Netzwerk ein, in dem man IP-Bereiche, Subnetze, Routentabellen und Gateways steuert?
+Amazon Route 53
+=
+=
+=
+@pe-15-11
+Welcher VPC-Baustein erlaubt Instances im privaten Subnetz ausgehenden IPv4-Verkehr ins Internet, blockt aber eingehende Verbindungen?
+=
+=
+=
+=
+@pe-15-12
+Welcher VPC-Baustein ist nötig, damit Ressourcen in einem öffentlichen Subnetz direkt mit dem Internet kommunizieren?
+=
+=
+=
+=
+@pe-15-13
+Welcher Service ist ein Content Delivery Network (CDN), das Webinhalte an Edge-Standorten weltweit zwischenspeichert?
+=
+=
+=
+=
+@pe-15-14
+Welcher Service ist ein hochverfügbarer DNS-Webservice mit Zustandsprüfungen und Routing-Richtlinien?
+=
+=
+=
+=
+@pe-15-15
+Welcher Service stellt eine eigene, private physische Netzwerkverbindung zwischen Rechenzentrum und AWS her, ohne das Internet?
+=
+=
+=
+=
+@pe-15-16
+Welcher Service ist ein zentraler Cloud-Router, der viele VPCs und eigene Netzwerke sternförmig (Hub-and-Spoke) verbindet?
+=
+=
+=
+AWS Transit Gateway
+! Antwort D ist in der Quelle abgeschnitten.
+@pe-15-17
+Welcher Service nutzt das globale AWS-Netz mit statischen Anycast-IP-Adressen, um TCP/UDP-Verkehr zu beschleunigen und verfügbarer zu machen?
+AWS Direct Connect
+Amazon Route 53
+=
+Amazon CloudFront
+@pe-15-18
+Mit welchem Service erstellt, veröffentlicht, überwacht und sichert man REST-, HTTP- und WebSocket-APIs?
+=
+=
+=
+=
+@pe-15-19
+Welcher serverlose Abfrageservice analysiert Daten direkt in Amazon S3 mit Standard-SQL?
+=
+=
+=
+=
+@pe-15-20
+Welcher serverlose ETL-Service findet, bereitet und verbindet Daten für Analysen und Machine Learning?
+=
+=
+=
+=
+@pe-15-21
+Welche verwaltete Big-Data-Plattform führt Frameworks wie Apache Spark, Hadoop und Hive auf AWS aus?
+=
+=
+=
+=
+@pe-15-22
+Welcher Service sammelt, verarbeitet und analysiert Echtzeit-Datenströme wie Klickdaten und IoT-Messwerte?
+=
+AWS Glue
+=
+Amazon Athena
+@pe-15-23
+Welcher verwaltete Service führt Apache-Flink-Anwendungen aus, um Datenströme in Echtzeit zu verarbeiten?
+=
+=
+=
+=
+@pe-15-24
+Welcher verwaltete Warteschlangenservice entkoppelt Microservices nach dem Abholprinzip (Pull)?
+=
+=
+=
+=
+@pe-15-25
+Welcher verwaltete Pub/Sub-Service schickt Benachrichtigungen an Abonnenten per HTTP, E-Mail, SMS, SQS oder Lambda?
+=
+=
+Amazon Simple Notification Service (SNS)
+=
+@pe-15-26
+Welcher Cloud-E-Mail-Service verschickt Transaktions- und Werbe-Mails aus Anwendungen in großem Umfang?
+=
+=
+=
+=
+@pe-15-27
+Welcher KI-Service analysiert Bilder und Videos und erkennt Objekte, Personen, Text, Szenen und unangemessene Inhalte?
+=
+=
+=
+Amazon Rekognition
+! Antwort D ist in der Quelle abgeschnitten.
+@pe-15-28
+Welcher Service für Sprachverarbeitung (NLP) findet Stimmungen, Entitäten und Schlüsselbegriffe in Texten?
+=
+Amazon Comprehend
+=
+=
+! Antwort B ist in der Quelle abgeschnitten.
+@pe-15-29
+Welcher Service bietet schnelle, gute maschinelle Übersetzung?
+=
+=
+=
+=
+@pe-15-30
+Mit welchem Service baut man Chatbots für Sprache und Text?
+=
+=
+=
+=
+@pe-15-31
+Welches Cloud-Contact-Center bietet Kundenservice per Telefon und Chat mit Aufgabenverteilung?
+=
+=
+=
+=
+@pe-15-32
+Welcher Infrastructure-as-Code-Service beschreibt und erstellt AWS-Ressourcen mit JSON- oder YAML-Vorlagen?
+=
+=
+=
+=
+@pe-15-33
+Mit welchem Open-Source-Framework definiert man Cloud-Infrastruktur in Programmiersprachen wie TypeScript oder Python?
+AWS CloudFormation
+AWS CodeBuild
+=
+=
+@pe-15-34
+Welcher Continuous-Delivery-Service automatisiert Build, Test und Bereitstellung im Release-Prozess?
+AWS CodeBuild
+=
+=
+AWS CodeDeploy
+@pe-15-35
+Welcher Service verwaltet und automatisiert zentral das Einspielen von Betriebssystem-Patches auf EC2-Instances?
+AWS Config
+Amazon Inspector
+AWS CloudTrail
+=
+@pe-15-36
+Mit welcher IAM-Funktion ordnet man mehreren Benutzern denselben Satz an Berechtigungen zu?
+Zugriffsschlüssel (Access Keys)
+Passwortrichtlinien
+Gruppen
+Mehr-Faktor-Authentifizierung
+@pe-15-37
+Welche sind Vorteile der AWS Cloud? (Wähle zwei.)
+Investitionsausgaben
+Agilität
+Colocation (angemieteter Rechenzentrumsplatz)
+Unbegrenzte Verfügbarkeit
+Elastizität
+@pe-15-38
+Womit kann ein Kunde Single Sign-on (SSO) für die AWS-Konsole einrichten?
+=
+=
+=
+=
+@pe-15-39
+Wie heißen die getrennten Standorte innerhalb einer AWS-Region, die mit latenzarmen Netzen verbunden sind?
+=
+=
+Availability Zones
+Edge-Standorte
+@pe-15-40
+Welche Vorteile bietet das AWS-Compliance-Programm Kunden? (Wähle zwei.)
+AWS pflegt die Dokumentation gängiger Compliance-Rahmenwerke.
+Es übernimmt neue Rahmenwerke, wenn sie für Kunden-Workloads wichtig werden.
+Es nutzt die Rahmenwerke, die auch andere Cloud-Anbieter verwenden.
+Es sichert zu, dass AWS physische Sicherheit und Datenschutz pflegt.
+Es bestätigt, dass gehostete Workloads automatisch alle Kontrollen erfüllen.
+@pe-15-41
+Welcher Service bietet jederzeit Zugriff auf AWS-Compliance-Berichte?
+=
+=
+=
+=
+@pe-15-42
+Welcher Service sammelt Überwachungsdaten (Protokolle, Metriken, Ereignisse) und löst Alarme aus?
+=
+=
+=
+=
+@pe-15-43
+Welche Ausgaben muss man beim TCO-Vergleich AWS gegen eigenes Rechenzentrum berücksichtigen? (Wähle zwei.)
+Softwareentwicklung
+Physische Server
+Projektmanagement
+Lizenz für Antivirensoftware
+Speicherhardware
+@pe-15-44
+Welcher Service hilft, verteilte Anwendungen wie Microservices mit durchgängigem Request-Tracing zu analysieren?
+=
+=
+=
+=
+@pe-15-45
+Welche Szenarien zeigen Elastizität auf AWS? (Wähle zwei.)
+Verkehr automatisch auf weniger ausgelastete EC2-Instances lenken.
+Mit AWS-Compliance-Dokumenten die Zertifizierung beschleunigen.
+Die Anzahl der EC2-Instances je nach Verkehr skalieren.
+Die Größe von RDS-Instances an neue Geschäftsanforderungen anpassen.
+Umgebungen per Code erstellen und steuern können.
+@pe-15-46
+Wann lohnt sich eine Spot-Instance?
+Bei geschäftskritischen Workloads.
+Wenn dedizierte Kapazität gebraucht wird.
+Wenn eine Instance nicht gestoppt werden darf.
+Wenn flexibel ist, wann die Anwendung läuft.
+@pe-15-47
+Welche Faktoren gehören in eine TCO-Analyse für den Umzug des Rechenzentrums zu AWS? (Wähle zwei.)
+Verfügbarkeit von EC2-Instances
+Arbeitskosten für den Austausch alter Server
+Kapazität der Datenbank-Engine
+Zeit der Anwendungsentwickler
+Stromverbrauch des Rechenzentrums
+@pe-15-48
+Wie rechnet AWS Lambda ab?
+Nach benötigtem dauerhaftem Speicher in Dateisystem oder Datenbank.
+Nach Anzahl der Anfragen und verbrauchten Rechenressourcen.
+Man wählt eine Vorauszahlung für 1, 3 oder 5 Jahre.
+Man bietet den höchsten Stundenpreis, den man zahlen will.
+@pe-15-49
+Welche Funktion haben Security Groups für die Sicherheit von EC2-Instances?
+Die EC2-Instance mit CloudFront schützen.
+AWS-Benutzerkonten mit IAM-Richtlinien absichern.
+DDoS-Schutz mit AWS Shield bieten.
+Als virtuelle Firewall für die EC2-Instance dienen.
+@pe-15-50
+Mit welchem Service legen Administratoren Kataloge genehmigter IT-Services an, die Nutzer selbst bereitstellen können?
+=
+=
+=
+AWS Organizations
+@pe-16-1
+Was hilft bei der Kosten-Nutzen-Analyse einer Migration in die AWS Cloud?
+AWS Simple Monthly Calculator
+=
+=
+=
+! TCO Calculator und Simple Monthly Calculator sind eingestellt; heute: Migration Evaluator und AWS Pricing Calculator.
+@pe-16-2
+Womit teilt man die Kostenvorteile von Reserved Instances über AWS-Konten hinweg?
+EC2-Instance-Nutzungsbericht zwischen Konten
+Verknüpfte Konten und konsolidierte Abrechnung
+AWS Cost Explorer zwischen Konten
+Bericht zur Auslastung der EC2 Reserved Instances
+@pe-16-3
+Ein Unternehmen mit mehreren AWS-Konten will die Abrechnung vereinfachen und zusammenführen. <br/>Welcher Service leistet das?
+=
+=
+=
+=
+@pe-16-4
+Eine Anwendung läuft in einer Region und hat Nutzer weltweit, die mit geringer Latenz auf die Daten zugreifen sollen. <br/> Welcher Service hilft?
+Amazon Route 53
+=
+=
+S3 Transfer Acceleration
+@pe-16-5
+Welches Bereitstellungsmodell lässt Kunden ihre IT-Investitionen vollständig in Betriebsausgaben umwandeln?
+Platform as a Service
+Cloud
+Hybrid
+On-Premises (eigenes Rechenzentrum)
+@pe-16-6
+Warum ist die Bestandsverwaltung auf AWS einfacher als im eigenen Rechenzentrum?
+Man kann Bestandsdaten zuverlässig mit wenigen API-Aufrufen sammeln.
+EC2 erstellt automatisch einen Bestandsbericht in einem S3-Bucket.
+AWS stellt eine Konfigurationsdatenbank bereit, die Nutzer pflegen.
+AWS führt Infrastruktur-Scans für den Kunden durch.
+@pe-16-7
+Welche Amazon-RDS-Funktion hilft, weltweit redundante Datenbanken aufzubauen?
+Regionsübergreifende Read Replicas
+Snapshots
+Automatisches Patchen und Aktualisieren
+Bereitgestellte IOPS
+@pe-16-8
+Mit IAM nur auf die Ressourcen Zugriff zu geben, die eine Aufgabe braucht, heißt?
+eingeschränkter Zugriff.
+Zugriff bei Bedarf.
+Zugriff mit geringsten Rechten (Least Privilege).
+Token-Zugriff.
+@pe-16-9
+Wie kann man AWS-Kosten nach Abteilungen erkennen? (Wähle zwei.)
+MFA für den Root-Benutzer aktivieren
+Rechnungen per Bestellnummer bezahlen.
+Möglichst Reserved Instances nutzen.
+Für jede Abteilung ein eigenes Konto anlegen.
+Mit Tags jede Instance zuordnen.
+@pe-16-10
+Über welchen digitalen Katalog findet, kauft und nutzt man Software und Datenprodukte von Drittanbietern auf AWS?
+=
+=
+=
+=
+@pe-16-11
+Welcher verwaltete Service gibt laufend Hinweise zu AWS-Sicherheits-Best-Practices?
+=
+=
+=
+=
+@pe-16-12
+Welche Funktion macht EC2 elastisch, um wechselnde Nachfrage zu bewältigen?
+Lifecycle-Richtlinien
+=
+=
+=
+@pe-16-13
+Wofür sind Kunden im Modell der geteilten Verantwortung zuständig? (Wähle zwei.)
+Gebäudeverwaltung
+Firewall-Verwaltung
+Verschlüsselungsverwaltung
+Hardwareverwaltung
+Virtualisierungsverwaltung
+@pe-16-14
+Welches EC2-Preismodell bietet bis zu 90 % Rabatt für zustandslose, fehlertolerante Workloads, die eine Unterbrechung mit 2 Minuten Vorwarnung vertragen?
+=
+=
+=
+=
+@pe-16-15
+Was ist im Modell der geteilten Verantwortung Aufgabe von AWS?
+Network ACLs anpassen, um verwundbare Ports zu sperren.
+Betriebssysteme auf EC2-Instances patchen.
+Die Firmware der zugrunde liegenden EC2-Hosts aktualisieren.
+Security-Group-Regeln anpassen, um verwundbare Ports zu sperren.
+@pe-16-16
+Welches Architekturprinzip wird genutzt, wenn man eine RDS-Instance im Multi-AZ-Modus betreibt?
+Lose Kopplung umsetzen.
+Services statt Server nutzen.
+Alles automatisieren, was geht.
+Auf Ausfälle auslegen (Design for Failure).
+@pe-16-17
+Was bedeutet es, IAM-Benutzern die geringsten Rechte (Least Privilege) zu geben?
+Nur die Rechte geben, die für die Aufgabe nötig sind.
+Rechte nur über IAM-Richtlinien vergeben.
+Vertrauenswürdigen Benutzern AdministratorAccess geben.
+Rechte nur an einen einzigen Benutzer vergeben.
+@pe-16-18
+Was ist ein Vorteil loser Kopplung als Architekturprinzip?
+Sie erleichtert Anfragen mit geringer Latenz.
+Sie erlaubt abhängige Abläufe.
+Sie verhindert, dass sich Ausfälle von Komponente zu Komponente fortpflanzen.
+Sie lässt Firmen sich auf ihr Rechenzentrum konzentrieren.
+@pe-16-19
+Ein Unternehmen greift übers Internet auf AWS zu und untersucht eine Hybrid-Architektur.<br/>Welcher Service ermöglicht eine private hybride Verbindung?
+Amazon VPC NAT Gateway
+AWS WAF
+S3 Transfer Acceleration
+=
+@pe-16-20
+Bei welchem Preismodell zahlt man Rechenleistung je Stunde oder Sekunde ohne Bindung und Vorauszahlung?
+=
+=
+=
+=
+@pe-16-21
+Mit welchem Werkzeug schätzt man die Monatskosten einer Architektur, bevor man etwas bereitstellt?
+=
+=
+=
+=
+@pe-16-22
+Mit welchem Service verwaltet man den AWS-Zugriff über mehrere Konten zentral?
+=
+=
+=
+=
+@pe-16-23
+Mit welchem Service richtet man eine Warnung ein, wenn das Konto sich einem Betrag nähert?
+=
+=
+=
+=
+@pe-16-24
+Welche Funktion von AWS Organizations fasst die Nutzung aller Konten für höhere Mengenrabatte zusammen?
+=
+=
+=
+=
+@pe-16-25
+Was ist der NIEDRIGSTE Support-Plan mit zugewiesenem Technical Account Manager?
+=
+=
+=
+=
+@pe-16-26
+Welches Entwurfsprinzip des Well-Architected Framework gehört zur Zuverlässigkeit?
+Betrieb als Code ausführen
+Sich von Ausfällen erholen können
+In nur einer Availability Zone bereitstellen
+Auf Kostenoptimierung auslegen
+@pe-16-27
+Welcher AWS-Speicher ist flüchtig und wird beim Stoppen oder Beenden der Instance gelöscht?
+=
+=
+=
+=
+@pe-16-28
+Was ist ein Vorteil der AWS Cloud gegenüber dem eigenen Rechenzentrum?
+Man muss den künftigen Kapazitätsbedarf nicht raten.
+Die Kosten bleiben fest, egal wie viel Verkehr es gibt.
+Mit AWS-Berichten kann man Audits vermeiden.
+Man kann vorhandene Hardwareverträge für Käufe nutzen.
+@pe-16-29
+Welcher Support-Plan ist das Mindestmaß für produktive Workloads, mit 24/7 Telefon, E-Mail, Chat und allen Trusted-Advisor-Prüfungen?
+=
+=
+=
+=
+@pe-16-30
+Welches ist ein wichtiges Architekturprinzip für Cloud-Anwendungen?
+Daten und Sicherungen in derselben Region speichern.
+Auf Ausfälle auslegen
+Multi-Threading vermeiden.
+Eng gekoppelte Komponenten entwerfen.
+@pe-16-31
+Welcher Support-Plan bietet eigenen Technical Account Manager, 15 Minuten Antwortzeit und Infrastructure Event Management?
+=
+=
+=
+=
+@pe-16-32
+Welches EC2-Preismodell ist am KOSTENGÜNSTIGSTEN für einen nicht unterbrechbaren Workload, der einmal im Jahr 24 Stunden läuft?
+=
+=
+=
+=
+@pe-16-33
+Welche MySQL-kompatible Datenbank vergrößert ihren Speicher bei Bedarf automatisch?
+=
+=
+=
+Amazon RDS für MySQL
+@pe-16-34
+Mit welcher VPC-Funktion verbindet man zwei VPCs?
+=
+=
+=
+=
+@pe-16-35
+Ein Unternehmen will die Kosten seines Workloads im eigenen Rechenzentrum mit AWS vergleichen. <br/>Welches Werkzeug eignet sich?
+=
+AWS Billing and Cost Management Konsole
+=
+=
+! Der TCO Calculator ist eingestellt; heute nutzt man Migration Evaluator.
+@pe-16-36
+Welcher Service prüft die AWS-Umgebung und empfiehlt zu Kosten, Leistung, Sicherheit, Fehlertoleranz und Service-Limits?
+=
+=
+=
+=
+@pe-16-37
+Welche Load-Balancer-Typen bietet Elastic Load Balancing? (Wähle zwei.)
+Öffentliche Load Balancer mit Application Auto Scaling
+Application Load Balancer
+F5 Big-IP und Citrix NetScaler
+Classic Load Balancer
+Zonenübergreifende Load Balancer mit öffentlichen und privaten IPs
+@pe-16-38
+Warum sollte ein Unternehmen AWS statt eines klassischen Rechenzentrums wählen?
+AWS begrenzt die Anzahl der Ressourcen nicht.
+AWS gibt volle Kontrolle über die zugrunde liegenden Ressourcen.
+AWS hat Edge-Standorte in jedem Land.
+AWS verlangt keine langfristigen Verträge und rechnet nach Nutzung ab.
+@pe-16-39
+Was liefert Nutzern in mehreren Regionen häufig genutzte Daten am SCHNELLSTEN?
+Ein Virtual Private Gateway über Direct Connect
+AWS CloudFormation in mehreren Regionen
+AWS CloudTrail in mehreren Availability Zones
+Amazon CloudFront an Edge-Standorten
+@pe-16-40
+Welcher Service bietet ein Selbstbedienungsportal für AWS-Compliance-Berichte?
+=
+=
+=
+=
+@pe-16-41
+Womit kann man eine selbst verwaltete Datenbank betreiben?
+=
+Amazon Route 53
+=
+=
+@pe-16-42
+Welchen Vorteil gibt es nur beim Enterprise Support?
+Zugang zu einem Cloud Support Engineer
+Zugang zu einem Technical Account Manager
+Zugang zu einem Solutions Architect
+Zugang zu einem Technical Project Manager
+@pe-16-43
+Welcher Service zeigt eine persönliche Sicht auf Zustand, geplante Wartungen und Ereignisse der eigenen AWS-Umgebung?
+Amazon CloudWatch
+AWS CloudTrail
+=
+AWS Trusted Advisor
+@pe-16-44
+Wie senkt AWS die Rechenkosten eines wachsenden Start-ups am BESTEN?
+Es automatisiert die Kundenpflege.
+Es setzt ein festes Monatsbudget.
+Es stellt bei Lastspitzen Ressourcen nach Bedarf bereit.
+Es automatisiert Entwicklerumgebungen.
+@pe-16-45
+Ein Start-up will schnell auf den Markt, die Anforderungen können sich bald ändern. <br/> Welche Eigenschaft der AWS Cloud hilft hier?
+Leistung
+Agilität
+Elastizität
+Zuverlässigkeit
+@pe-16-46
+Welche Support-Pläne bieten alle AWS-Trusted-Advisor-Prüfungen?
+Enterprise und Business
+Business und Basic
+Enterprise und Developer
+Business und Developer
+@pe-16-47
+Welche Datenübertragungen in AWS sind normalerweise kostenlos? (Wähle zwei.)
+Eingehende Daten aus dem Internet nach AWS
+Ausgehende Daten von EC2 ins Internet
+Daten zwischen S3 und CloudFront (Abruf vom Ursprung)
+Daten zwischen zwei Availability Zones derselben Region
+Daten zwischen verschiedenen Regionen
+! Die Quelle nennt drei Szenarien, verlangt aber zwei.
+@pe-16-48
+Welche Kosten gehören in ein TCO-Modell für Workloads auf AWS? (Wähle drei.)
+Speicherkosten
+Kosten für den Hardware-Lebenszyklus
+Gebäudekosten
+Kosten für Netzwerkinfrastruktur
+Datenübertragungskosten
+Rechenkosten
