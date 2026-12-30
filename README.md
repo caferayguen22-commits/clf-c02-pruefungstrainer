@@ -13,7 +13,7 @@ Kostenloser Übungstrainer für die AWS-Prüfung **Cloud Practitioner (CLF-C02)*
 
 1. In [LM Studio](https://lmstudio.ai) ein Modell laden (kein Embedding-Modell).
 2. Unter „Developer“ den Server starten (Port 1234) und „Enable CORS“ einschalten.
-3. Im Trainer eine Frage beantworten und „KI fragen“ klicken.
+3. Im Trainer eine Frage beantworten und „KI fragen“ klicken. Bei mehreren Modellen wählst du daneben aus.
 
 KI-Antworten können falsch sein.
 

@@ -241,25 +241,34 @@ function startPruefung(n,mode){
 
 // ---------- KI fragen (lokal über LM Studio) ----------
 const KI_URL = "http://127.0.0.1:1234/v1";
+let kiListe = [], kiGesucht = false;
+async function kiModelle(){
+  const m = await (await fetch(KI_URL+"/models")).json();
+  kiListe = (m.data||[]).map(x=>x.id).filter(id=>!/embed/i.test(id));
+  document.querySelectorAll("select.kim").forEach(el=>{ el.innerHTML=kiOptionen(); el.hidden=kiListe.length<2; });
+  return kiListe;
+}
+const kiOptionen = () => kiListe.map(id=>`<option${id===localStorage.getItem("kiModell")?" selected":""}>${esc(id)}</option>`).join("");
 function kiBlock(it,n){
-  return `<div style="margin-top:10px"><button onclick="kiFragen(${n})">🤖 KI fragen</button><div id="ki${n}" class="hint" style="white-space:pre-wrap;margin-top:8px">${it.ki?esc(it.ki):""}</div></div>`;
+  if (!kiGesucht){ kiGesucht = true; setTimeout(()=>kiModelle().catch(()=>{kiGesucht=false})); }
+  return `<div style="margin-top:10px"><button onclick="kiFragen(${n})">🤖 KI fragen</button> <select class="kim" aria-label="KI-Modell" style="font:inherit;padding:9px;border-radius:10px;max-width:100%" onchange="localStorage.setItem('kiModell',this.value)"${kiListe.length<2?" hidden":""}>${kiOptionen()}</select><div id="ki${n}" class="hint" style="white-space:pre-wrap;margin-top:8px">${it.ki?esc(it.ki):""}</div></div>`;
 }
 async function kiFragen(n){
   const sitz = S || window.__last, it = sitz.items[n], q = frage(it.id);
   const zeige = t => { it.ki=t; const el=$("#ki"+n); if(el) el.textContent=t; };
   zeige("Die KI überlegt …");
   try{
-    const m = await (await fetch(KI_URL+"/models")).json();
-    const model = (m.data||[]).map(x=>x.id).find(id=>!/embed/i.test(id));
+    const ids = await kiModelle(), wahl = localStorage.getItem("kiModell");
+    const model = ids.includes(wahl) ? wahl : ids[0];
     if (!model) return zeige("In LM Studio ist kein Modell geladen.");
     const opts = it.order.map((k,pos)=>"ABCDEF"[pos]+") "+pair(q.o[k])[1]).join("\n");
-    const res = await fetch(KI_URL+"/chat/completions",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({model,temperature:0.2,max_tokens:300,messages:[
+    const res = await fetch(KI_URL+"/chat/completions",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({model,temperature:0.2,max_tokens:300,reasoning_effort:"none",messages:[
       {role:"system",content:"Du bist Tutor für die Prüfung AWS CLF-C02. Antworte auf Deutsch in höchstens 80 Wörtern, als reiner Text ohne Markdown. Erst ein Satz, warum die Lösung richtig ist, dann je falscher Antwort eine sehr kurze Zeile mit ihrem Buchstaben. Wenn du die Lösung für falsch hältst, sag das deutlich."},
       {role:"user",content:pair(q.q)[1]+"\n"+opts+"\nLösung laut Quelle: "+q.a.map(a=>"ABCDEF"[it.order.indexOf(a)]).sort().join(", ")}]})});
     if (!res.ok) throw new Error("HTTP "+res.status);
     const d = await res.json();
     const t = (d.choices?.[0]?.message?.content||"").replace(/<think>[\s\S]*?<\/think>/g,"").replace(/\*\*|__|`|^#{1,6}\s*/gm,"").replace(/\n{3,}/g,"\n\n").trim();
-    zeige((t||"Keine Antwort erhalten.")+"\n\n(KI-Antworten können falsch sein.)");
+    zeige((t||"Keine Antwort erhalten.")+"\n\n("+model+", KI-Antworten können falsch sein.)");
   }catch(e){ zeige("LM Studio nicht erreichbar. In LM Studio: Modell laden, unter „Developer“ den Server starten und „Enable CORS“ einschalten."); }
 }
 home();
