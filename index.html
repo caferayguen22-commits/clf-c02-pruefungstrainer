@@ -253,12 +253,12 @@ async function kiFragen(n){
     const model = (m.data||[]).map(x=>x.id).find(id=>!/embed/i.test(id));
     if (!model) return zeige("In LM Studio ist kein Modell geladen.");
     const opts = it.order.map((k,pos)=>"ABCDEF"[pos]+") "+pair(q.o[k])[1]).join("\n");
-    const res = await fetch(KI_URL+"/chat/completions",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({model,temperature:0.2,max_tokens:600,messages:[
-      {role:"system",content:"Du bist Tutor für die Prüfung AWS CLF-C02. Antworte kurz auf Deutsch. Erkläre, warum die angegebene Lösung richtig ist und die anderen nicht. Wenn du die Lösung für falsch hältst, sag das deutlich."},
+    const res = await fetch(KI_URL+"/chat/completions",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({model,temperature:0.2,max_tokens:300,messages:[
+      {role:"system",content:"Du bist Tutor für die Prüfung AWS CLF-C02. Antworte auf Deutsch in höchstens 80 Wörtern, als reiner Text ohne Markdown. Erst ein Satz, warum die Lösung richtig ist, dann je falscher Antwort eine sehr kurze Zeile mit ihrem Buchstaben. Wenn du die Lösung für falsch hältst, sag das deutlich."},
       {role:"user",content:pair(q.q)[1]+"\n"+opts+"\nLösung laut Quelle: "+q.a.map(a=>"ABCDEF"[it.order.indexOf(a)]).sort().join(", ")}]})});
     if (!res.ok) throw new Error("HTTP "+res.status);
     const d = await res.json();
-    const t = (d.choices?.[0]?.message?.content||"").replace(/<think>[\s\S]*?<\/think>/g,"").trim();
+    const t = (d.choices?.[0]?.message?.content||"").replace(/<think>[\s\S]*?<\/think>/g,"").replace(/\*\*|__|`|^#{1,6}\s*/gm,"").replace(/\n{3,}/g,"\n\n").trim();
     zeige((t||"Keine Antwort erhalten.")+"\n\n(KI-Antworten können falsch sein.)");
   }catch(e){ zeige("LM Studio nicht erreichbar. In LM Studio: Modell laden, unter „Developer“ den Server starten und „Enable CORS“ einschalten."); }
 }
